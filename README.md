@@ -1,141 +1,56 @@
-# SignConnect 🤟
-### Breaking communication barriers through AI-powered sign language translation
+# SignConnect 2.3 pilot
 
-> 🔗 **🌐 LIVE WEBSITE: [Visit SignConnect](https://YOUR-VERCEL-URL.vercel.app)**
+SignConnect supports eight isolated Indian Sign Language signs through a browser-based camera, text and voice workspace. It continues the uploaded SignConnect 2.2 React/Vite project and keeps its Three.js avatar assets for private preview.
 
-SignConnect is an AI-powered, bidirectional communication platform designed to bridge the communication gap between sign-language users and people who communicate through speech or text.
+## Run and verify
 
-Our goal is to make everyday communication more accessible, inclusive, and independent.
-
-## ✨ Key Features
-
-- 🤟 **Sign to Text & Voice** — Converts supported sign-language inputs into readable text and spoken output.
-- 🗣️ **Text & Voice to Sign** — Converts text or voice input into corresponding sign animations using a 3D avatar for supported signs.
-- 🔄 **Bidirectional Communication** — Supports communication in both directions through a unified interface.
-- 🌐 **Multilingual Interface** — Designed to support English, Hindi, and Telugu.
-- 📹 **Camera-Based Input** — Uses camera input for sign recognition.
-- ♿ **Accessibility-Focused Design** — Simple interface designed to support inclusive communication.
-
-## 🎯 The Problem
-
-Deaf and hard-of-hearing people can face communication barriers in education, healthcare, public services, workplaces, and everyday social interactions.
-
-SignConnect aims to reduce these barriers by providing a digital platform that helps sign-language users and non-signers communicate more effectively.
-
-## 💡 Our Solution
-
-SignConnect brings two communication workflows together:
-
-**1. Sign Language → Text & Voice**
-- Capture signs through the camera.
-- Recognize supported gestures.
-- Display the corresponding text.
-- Generate spoken output.
-
-**2. Text & Voice → Sign Avatar**
-- Enter text or provide voice input.
-- Process the input.
-- Display corresponding sign animations through a 3D avatar for supported content.
-
-## 🛠️ Technology Stack
-
-| Component | Technologies |
-|---|---|
-| Frontend | React, TypeScript, Vite |
-| Styling | Tailwind CSS |
-| Backend / AI | Python-based services and sign-recognition models |
-| Hand Tracking | MediaPipe, OpenCV |
-| Machine Learning | TensorFlow |
-| Database / Authentication | Supabase |
-| Avatar Rendering | Three.js |
-| Deployment | Vercel |
-
-*The technologies listed reflect the intended project stack; individual components may vary between prototype versions.*
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js and npm
-- Git
-- Python, if running the AI backend locally
-- Supabase credentials, if required by your configuration
-
-### Installation
-
-**1. Clone the repository**
+Requirements are Node.js 22.12 or newer and npm. An HTTPS origin is required for device access outside localhost. The default web build needs no service keys or backend.
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd SignConnect
-```
-
-**2. Install dependencies**
-
-```bash
-npm install
-```
-
-**3. Configure environment variables**
-
-Create a `.env` file in the project root and add the variables required by your application.
-
-Example for a Vite frontend using Supabase:
-
-```env
-VITE_SUPABASE_URL=your_supabase_project_url
-VITE_SUPABASE_ANON_KEY=your_supabase_publishable_key
-```
-
-Use the variable names expected by your codebase. Never commit secret keys or private credentials.
-
-**4. Start the development server**
-
-```bash
+npm ci
 npm run dev
+npm run lint
+npm test
+npm run build
+npm run preview
 ```
 
-**5. Build for production**
+Use the localhost URL printed by Vite. For a reproducible browser check of the production output:
 
 ```bash
-npm run build
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r tests/browser-requirements.txt
+python -m playwright install chromium
+python tests/browser_smoke.py
 ```
 
-## ⚠️ Current Limitations
+The browser check also needs FFmpeg on PATH. To verify the opt-in preview, build with `VITE_ENABLE_AVATAR_PREVIEW=1 npm run build -- --outDir dist-avatar` then run `python tests/browser_smoke.py --avatar`. Use `CHROMIUM_EXECUTABLE=/path/to/chromium` to override the downloaded browser.
 
-- Sign recognition is limited to the vocabulary and gestures supported by the current model.
-- Recognition performance may vary with lighting, camera quality, background, and hand position.
-- Avatar output depends on the available sign animations.
-- Broader signer testing, accuracy evaluation, and language coverage improvements are needed.
+## Communication workflows
 
-SignConnect is a developing prototype and should not be treated as a certified or fully reliable sign-language interpreter.
+| Mode | How it works |
+| --- | --- |
+| Sign to text and speech | Start the camera. Capture one sign or enable live suggestions. Open “Recognize a local video clip” to process a recording without using the camera. Confirm the output before adding it to the conversation. Use the speak button to play it with an installed local voice. |
+| Text to sign | Pick English, Hindi or Telugu. Enter supported words or phrases and play the corresponding ISL videos. Unmatched words are shown below the controls. |
+| Voice to sign | Enable the browser speech service, speak and review or edit the transcript. Play the matching ISL videos. If speech is unavailable, enter text directly. |
+| 3D preview | Runs the inherited clips with sequential playback, adjustable speed and pause/resume. Use locally after confirming asset rights. The movements have not been validated as ISL. |
 
-## 🗺️ Future Roadmap
+The vocabulary includes hello, thank you, sorry, stop, study, today, welcome and night. These are fixed lexical equivalents. Natural ISL grammar, open-vocabulary speech translation and continuous sentence recognition are outside the current scope.
 
-- Expand the supported sign vocabulary.
-- Improve sentence-level sign recognition.
-- Enhance translation accuracy and response speed.
-- Develop richer 3D sign animations.
-- Conduct real-world testing with sign-language users.
-- Improve accessibility, privacy, and deployment reliability.
+Browser speech support varies by device, language and installed OS voices. SignConnect restricts synthesis to local voices. With your permission, the browser speech recognition service may process microphone audio off-device. Camera frames are processed on-device and conversation history stays in page memory.
 
-## 🤝 Contributing
+## Deploy
 
-Contributions, feedback, and ideas are welcome.
+- **Vercel** builds `dist` using the root `vercel.json`. The root of the repository is the project directory.
+- **Container** builds the same static site. Run `docker build -t signconnect:2.3.0 .` and `docker run --rm -p 8080:8080 signconnect:2.3.0`. Use an HTTPS reverse proxy for non-local access.
+- **Other hosts** can serve `dist/` over HTTPS. Apply the headers in `deploy/security.json`, serve MP4 with byte-range support and WebAssembly as `application/wasm`.
+- **Private 3D preview** uses `VITE_ENABLE_AVATAR_PREVIEW=1 npm run dev` or the same variable with `npm run build`. The default build excludes the inherited GLBs.
 
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Open a pull request describing your improvements.
+## Source and evidence
 
-## ❤️ Our Mission
-
-**Communication is a basic human need, not a privilege.**
-
-SignConnect aims to help create a world where communication barriers are reduced and more people can participate independently in everyday life.
-
----
-
-<p align="center">
-  Built with ❤️ to make communication more inclusive.
-</p>
+- [Engineering audit and verification](docs/release.md)
+- [Model evaluation and reproducibility](docs/evaluation.md)
+- [Dataset and asset attribution](public/ATTRIBUTION.md)
+- [Machine-readable evaluation](docs/model-evaluation.json)
+- [Browser model weights](public/models/isl.json)

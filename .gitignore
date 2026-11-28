@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Generated same-origin runtime assets
+/public/mediapipe/
+__pycache__/
+.venv/
+/public/avatar-previews/
+/dist-avatar/

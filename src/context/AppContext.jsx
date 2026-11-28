@@ -1,35 +1,19 @@
-import { createContext, useContext, useState } from "react";
-
-const AppContext = createContext(null);
+import { useCallback, useRef, useState } from 'react'
+import { AppContext } from './useApp'
 
 export function AppProvider({ children }) {
-  const [timeline, setTimeline] = useState([]);
+  const [timeline, setTimeline] = useState([])
+  const [language, setLanguage] = useState('en-IN')
+  const nextId = useRef(0)
 
-  const addToTimeline = (text, source = "sign") => {
-  const time = new Date().toLocaleTimeString();
-
-  setTimeline((prev) => [
-    ...prev,
-    {
-      text,
-      source,
-      time,
-    },
-  ]);
-};
-
+  const addToTimeline = useCallback((text, source, locale) => {
+    const entry = { id: nextId.current++, text, source, locale, time: new Date() }
+    setTimeline(previous => [...previous.slice(-99), entry])
+  }, [])
 
   return (
-    <AppContext.Provider value={{ timeline, addToTimeline }}>
+    <AppContext.Provider value={{ timeline, addToTimeline, clearTimeline: () => setTimeline([]), language, setLanguage }}>
       {children}
     </AppContext.Provider>
-  );
-}
-
-export function useApp() {
-  const ctx = useContext(AppContext);
-  if (!ctx) {
-    throw new Error("useApp must be used inside AppProvider");
-  }
-  return ctx;
+  )
 }

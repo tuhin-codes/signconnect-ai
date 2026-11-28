@@ -1,0 +1,182 @@
+"""Production-build browser checks. Camera input replays a real ISL recording."""
+import argparse
+import os
+import subprocess
+import tempfile
+from pathlib import Path
+from urllib.request import urlopen
+
+from playwright.sync_api import expect, sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+ORIGIN = 'http://127.0.0.1:4187'
+
+SPEECH_DOUBLE = """
+class TestSpeechRecognition {
+  start() {
+    window.recognitionLanguage = this.lang;
+    this.onstart?.();
+    setTimeout(() => {
+      this.onresult?.({ results: [[{ transcript: 'धन्यवाद' }]], resultIndex: 0 });
+      this.onend?.();
+    }, 80);
+  }
+  abort() { window.microphoneAbortCount = (window.microphoneAbortCount || 0) + 1; }
+}
+window.SpeechRecognition = TestSpeechRecognition;
+window.speechSynthesis.getVoices = () => [{localService: true, lang: 'hi-IN'}];
+window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
+window.speechSynthesis.speak = utterance => window.lastUtterance = utterance.text;
+"""
+
+
+def web_checks(browser):
+    context = browser.new_context(viewport={'width': 360, 'height': 780}, is_mobile=True, has_touch=True)
+    page = context.new_page()
+    errors = []
+    page.on('pageerror', lambda error: errors.append(str(error)))
+    page.add_init_script(SPEECH_DOUBLE)
+    page.add_init_script(path=ROOT / 'node_modules/axe-core/axe.min.js')
+    response = page.goto(ORIGIN)
+    assert "frame-ancestors 'none'" in response.headers['content-security-policy']
+    assert response.headers['x-content-type-options'] == 'nosniff'
+    expect(page.get_by_role('button', name='Start camera')).to_be_enabled()
+    assert page.evaluate('document.documentElement.scrollWidth === innerWidth')
+    audit = page.evaluate("async () => (await axe.run({runOnly: ['wcag2a', 'wcag2aa', 'wcag21aa']})).violations")
+    assert not audit, [(item['id'], [node['target'] for node in item['nodes']]) for item in audit]
+    page.keyboard.press('Tab')
+    expect(page.get_by_text('Skip to main content')).to_be_focused()
+    page.get_by_role('button', name='Text to sign Enter').click()
+    page.get_by_role('textbox').fill('hello thank you unsupported')
+    page.get_by_role('button', name='Play signs', exact=True).click()
+    expect(page.get_by_text('Unsupported input: unsupported')).to_be_visible()
+    expect(page.locator('.sign-video')).to_have_count(0)
+    page.get_by_role('button', name='Play matched signs only').click()
+    expect(page.get_by_text('Sign 1 of 2 Hello')).to_be_visible()
+    expect(page.get_by_text('Sign 2 of 2 Thank you')).to_be_visible(timeout=10_000)
+    expect(page.get_by_text('Finished Thank you')).to_be_visible(timeout=10_000)
+    page.get_by_role('button', name='Add message to conversation').click()
+    expect(page.locator('.timeline')).to_contain_text('hello thank you unsupported')
+
+    page.get_by_label('Language', exact=True).select_option('te-IN')
+    page.get_by_role('textbox').fill('నమస్తే')
+    page.get_by_role('button', name='సంకేతాలను చూపించు').click()
+    expect(page.get_by_text('Sign 1 of 1 నమస్తే')).to_be_visible()
+    page.get_by_role('button', name='Stop', exact=True).click()
+    expect(page.locator('.sign-video')).to_have_count(0)
+
+    page.get_by_label('Language', exact=True).select_option('hi-IN')
+    page.get_by_role('button', name='Voice to sign Speak').click()
+    expect(page.get_by_role('button', name='Start microphone')).to_be_disabled()
+    page.get_by_role('checkbox').check()
+    page.get_by_role('button', name='Start microphone').click()
+    expect(page.get_by_role('textbox')).to_have_value('धन्यवाद')
+    assert page.evaluate('window.recognitionLanguage') == 'hi-IN'
+    page.get_by_role('button', name='संकेत चलाएँ').click()
+    expect(page.get_by_text('Sign 1 of 1 धन्यवाद')).to_be_visible()
+    page.get_by_role('button', name='Clear history').click()
+    expect(page.locator('.timeline')).to_be_empty()
+    assert not errors, errors
+    context.close()
+    print('PASS mobile layout, keyboard focus, axe checks, sequential video, Telugu text, Hindi speech adapter and private history')
+
+
+def camera_check(browser):
+    context = browser.new_context(permissions=['camera'])
+    page = context.new_page()
+    violations = []
+    requests = []
+    page.on('console', lambda message: violations.append(message.text)
+            if 'Content Security Policy' in message.text else None)
+    page.on('request', lambda request: requests.append(request.url))
+    page.add_init_script(SPEECH_DOUBLE)
+    page.goto(ORIGIN)
+    page.get_by_label('Language', exact=True).select_option('hi-IN')
+    page.get_by_text('Recognize a local video clip').click()
+    expect(page.locator('input[type=file]')).to_be_enabled()
+    page.locator('input[type=file]').set_input_files(ROOT / 'public/signs/SORRY.mp4')
+    expect(page.get_by_text('Review the suggested sign.')).to_be_visible(timeout=60_000)
+    expect(page.locator('.result strong')).to_have_text('माफ़ कीजिए')
+    page.get_by_role('button', name='परिणाम सुनें').click()
+    assert page.evaluate('window.lastUtterance') == 'माफ़ कीजिए'
+    page.get_by_role('button', name='Add to conversation').click()
+    expect(page.locator('.timeline')).to_contain_text('माफ़ कीजिए')
+
+    page.get_by_role('button', name='Start camera').click()
+    expect(page.get_by_text('Camera ready.', exact=False)).to_be_visible(timeout=40_000)
+    handle = page.locator('video').evaluate_handle('video => video.srcObject')
+    page.get_by_role('button', name='Capture sign').click()
+    page.get_by_role('button', name='Finish capture').click()
+    expect(page.get_by_text('No confident match.', exact=False)).to_be_visible(timeout=10_000)
+    page.get_by_role('button', name='Text to sign Enter').click()
+    assert handle.evaluate("stream => stream.getTracks().every(track => track.readyState === 'ended')")
+    assert not violations, violations
+    assert all(url.startswith((ORIGIN, 'blob:', 'data:')) for url in requests), requests
+    context.close()
+    print('PASS actual WASM tracking and recognition on a local ISL clip, camera startup and abstention, localized result, speech adapter and camera cleanup')
+
+
+def avatar_check(browser):
+    context = browser.new_context(viewport={'width': 390, 'height': 820})
+    page = context.new_page()
+    errors = []
+    page.on('pageerror', lambda error: errors.append(str(error)))
+    page.goto(ORIGIN)
+    page.get_by_role('button', name='Text to sign Enter').click()
+    page.get_by_label('Display', exact=True).select_option('avatar')
+    page.get_by_role('textbox').fill('Hello')
+    with page.expect_response(lambda response: response.url.endswith('/avatar-previews/HELLO.glb')) as asset:
+        page.get_by_role('button', name='Play signs', exact=True).click()
+    assert asset.value.ok
+    expect(page.locator('.avatar canvas')).to_be_visible()
+    expect(page.get_by_text('Finished Hello')).to_be_visible(timeout=40_000)
+    expect(page.locator('.avatar canvas')).to_have_count(0)
+    assert not errors, errors
+    context.close()
+    print('PASS opt-in avatar asset load, WebGL rendering, animation completion and disposal')
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--avatar', action='store_true', help='Check the separate dist-avatar build')
+    args = parser.parse_args()
+    with tempfile.TemporaryDirectory() as temp:
+        fixture = Path(temp) / 'sign.y4m'
+        subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', str(ROOT / 'public/signs/SORRY.mp4'),
+                        '-vf', 'scale=640:360,fps=24', '-pix_fmt', 'yuv420p', str(fixture)], check=True)
+        with (Path(temp) / 'preview.log').open('w+') as log, sync_playwright() as playwright:
+            command = ['node', 'node_modules/vite/bin/vite.js', 'preview',
+                       '--host', '127.0.0.1', '--port', '4187', '--strictPort']
+            if args.avatar:
+                command += ['--outDir', 'dist-avatar']
+            server = subprocess.Popen(command, cwd=ROOT, stdout=log, stderr=log)
+            browser = None
+            try:
+                from time import sleep
+                for _ in range(50):
+                    try:
+                        with urlopen(ORIGIN, timeout=.3):
+                            break
+                    except OSError:
+                        sleep(.1)
+                else:
+                    log.seek(0)
+                    raise RuntimeError(log.read())
+                browser = playwright.chromium.launch(
+                    executable_path=os.environ.get('CHROMIUM_EXECUTABLE'),
+                    args=['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream',
+                          f'--use-file-for-fake-video-capture={fixture}'])
+                if args.avatar:
+                    avatar_check(browser)
+                else:
+                    web_checks(browser)
+                    camera_check(browser)
+            finally:
+                if browser:
+                    browser.close()
+                server.terminate()
+                server.wait(timeout=10)
+
+
+if __name__ == '__main__':
+    main()

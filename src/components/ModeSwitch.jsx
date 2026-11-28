@@ -1,32 +1,17 @@
+const modes = [
+  { id: 'sign', title: 'Sign to text & speech', detail: 'Recognize an isolated sign with your camera' },
+  { id: 'text', title: 'Text to sign', detail: 'Enter a supported word or phrase' },
+  { id: 'voice', title: 'Voice to sign', detail: 'Speak, then review your transcript' },
+]
+
 export default function ModeSwitch({ mode, setMode }) {
   return (
-    <div className="mode-row">
-      <div
-        className={`mode-card ${mode === "sign" ? "active" : ""}`}
-        onClick={() => setMode("sign")}
-      >
-        <div className="mode-icon">✋</div>
-        <h4>Sign → Text / Voice</h4>
-        <p>Use camera to detect sign language</p>
-      </div>
-
-      <div
-        className={`mode-card ${mode === "voice" ? "active" : ""}`}
-        onClick={() => setMode("voice")}
-      >
-        <div className="mode-icon">🎤</div>
-        <h4>Voice → Sign</h4>
-        <p>Speak and see sign animation</p>
-      </div>
-
-      <div
-        className={`mode-card ${mode === "text" ? "active" : ""}`}
-        onClick={() => setMode("text")}
-      >
-        <div className="mode-icon">⌨</div>
-        <h4>Text → Sign</h4>
-        <p>Type text and view sign avatar</p>
-      </div>
-    </div>
-  );
+    <nav className="mode-row" aria-label="Communication modes">
+      {modes.map(({ id, detail, title }) => (
+        <button className="mode-card" key={id} type="button" aria-pressed={mode === id} onClick={() => setMode(id)}>
+          <strong>{title}</strong><span>{detail}</span>
+        </button>
+      ))}
+    </nav>
+  )
 }

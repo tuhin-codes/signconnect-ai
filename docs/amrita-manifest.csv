@@ -1,0 +1,232 @@
+file,label,signer,split
+27.Night/0403(74).mp4,NIGHT,camera-0403,train
+27.Night/0403(75).mp4,NIGHT,camera-0403,train
+27.Night/0403(76).mp4,NIGHT,camera-0403,train
+27.Night/KrishnarajNight1.mp4,NIGHT,krishnaraj,test
+27.Night/KrishnarajNight2.mp4,NIGHT,krishnaraj,test
+27.Night/KrishnarajNight3.mp4,NIGHT,krishnaraj,test
+27.Night/Night -1.mp4,NIGHT,space-dash,train
+27.Night/Night -2.mp4,NIGHT,space-dash,train
+27.Night/Night -3.mp4,NIGHT,space-dash,train
+27.Night/Night1.mov,NIGHT,mov,test
+27.Night/Night2.mov,NIGHT,mov,test
+27.Night/Night3.mov,NIGHT,mov,test
+27.Night/manideepnight-1.mp4,NIGHT,manideep,validation
+27.Night/manideepnight-2.mp4,NIGHT,manideep,validation
+27.Night/manideepnight-3.mp4,NIGHT,manideep,validation
+30.sleep/KrishnarajSleep1.mp4,BACKGROUND,krishnaraj,test
+30.sleep/KrishnarajSleep2.mp4,BACKGROUND,krishnaraj,test
+30.sleep/KrishnarajSleep3.mp4,BACKGROUND,krishnaraj,test
+30.sleep/Sleep -1.mp4,BACKGROUND,space-dash,train
+30.sleep/Sleep -2.mp4,BACKGROUND,space-dash,train
+30.sleep/Sleep -3.mp4,BACKGROUND,space-dash,train
+30.sleep/Sleep1.mov,BACKGROUND,mov,test
+30.sleep/Sleep2.mov,BACKGROUND,mov,test
+30.sleep/Sleep3.mov,BACKGROUND,mov,test
+30.sleep/manideepsleep-1.mp4,BACKGROUND,manideep,validation
+30.sleep/manideepsleep-2.mp4,BACKGROUND,manideep,validation
+30.sleep/manideepsleep-3.mp4,BACKGROUND,manideep,validation
+31.sit/0403(53).mp4,BACKGROUND,camera-0403,train
+31.sit/0403(54).mp4,BACKGROUND,camera-0403,train
+31.sit/0403(55).mp4,BACKGROUND,camera-0403,train
+31.sit/KrishnarajSit1.mp4,BACKGROUND,krishnaraj,test
+31.sit/KrishnarajSit2.mp4,BACKGROUND,krishnaraj,test
+31.sit/KrishnarajSit3.mp4,BACKGROUND,krishnaraj,test
+31.sit/Sit1.mov,BACKGROUND,mov,test
+31.sit/Sit2.mov,BACKGROUND,mov,test
+31.sit/Sit3.mov,BACKGROUND,mov,test
+31.sit/manideepsit-1.mp4,BACKGROUND,manideep,validation
+31.sit/manideepsit-2.mp4,BACKGROUND,manideep,validation
+31.sit/manideepsit-3.mp4,BACKGROUND,manideep,validation
+32.sorry/0403(59).mp4,SORRY,camera-0403,train
+32.sorry/0403(60).mp4,SORRY,camera-0403,train
+32.sorry/0403(61).mp4,SORRY,camera-0403,train
+32.sorry/KrishnarajSorry1.mp4,SORRY,krishnaraj,test
+32.sorry/KrishnarajSorry2.mp4,SORRY,krishnaraj,test
+32.sorry/KrishnarajSorry3.mp4,SORRY,krishnaraj,test
+32.sorry/SORRY 1.mp4,SORRY,uppercase,train
+32.sorry/SORRY 2.mp4,SORRY,uppercase,train
+32.sorry/SORRY 3.mp4,SORRY,uppercase,train
+32.sorry/Sorry -1.mp4,SORRY,space-dash,train
+32.sorry/Sorry -2.mp4,SORRY,space-dash,train
+32.sorry/Sorry -3.mp4,SORRY,space-dash,train
+32.sorry/Sorry1.mov,SORRY,mov,test
+32.sorry/Sorry2.mov,SORRY,mov,test
+32.sorry/Sorry3.mov,SORRY,mov,test
+32.sorry/manideepsorry-1.mp4,SORRY,manideep,validation
+32.sorry/manideepsorry-2.mp4,SORRY,manideep,validation
+32.sorry/manideepsorry-3.mp4,SORRY,manideep,validation
+33.stand/0403(68).mp4,BACKGROUND,camera-0403,train
+33.stand/0403(69).mp4,BACKGROUND,camera-0403,train
+33.stand/0403(70).mp4,BACKGROUND,camera-0403,train
+33.stand/KrishnarajStand1.mp4,BACKGROUND,krishnaraj,test
+33.stand/KrishnarajStand2.mp4,BACKGROUND,krishnaraj,test
+33.stand/KrishnarajStand3.mp4,BACKGROUND,krishnaraj,test
+33.stand/STAND 1.mp4,BACKGROUND,uppercase,train
+33.stand/STAND 2.mp4,BACKGROUND,uppercase,train
+33.stand/STAND 3.mp4,BACKGROUND,uppercase,train
+33.stand/Stand -1.mp4,BACKGROUND,space-dash,train
+33.stand/Stand -2.mp4,BACKGROUND,space-dash,train
+33.stand/Stand -3.mp4,BACKGROUND,space-dash,train
+33.stand/Stand1.mov,BACKGROUND,mov,test
+33.stand/Stand2.mov,BACKGROUND,mov,test
+33.stand/Stand3.mov,BACKGROUND,mov,test
+33.stand/manideepstand-1.mp4,BACKGROUND,manideep,validation
+33.stand/manideepstand-2.mp4,BACKGROUND,manideep,validation
+33.stand/manideepstand-3.mp4,BACKGROUND,manideep,validation
+34.stop/0403(65).mp4,STOP,camera-0403,train
+34.stop/0403(66).mp4,STOP,camera-0403,train
+34.stop/0403(67).mp4,STOP,camera-0403,train
+34.stop/KrishnarajStop1.mp4,STOP,krishnaraj,test
+34.stop/KrishnarajStop2.mp4,STOP,krishnaraj,test
+34.stop/KrishnarajStop3.mp4,STOP,krishnaraj,test
+34.stop/STOP 1.mp4,STOP,uppercase,train
+34.stop/STOP 2.mp4,STOP,uppercase,train
+34.stop/STOP 3.mp4,STOP,uppercase,train
+34.stop/Stop -1.mp4,STOP,space-dash,train
+34.stop/Stop -2.mp4,STOP,space-dash,train
+34.stop/Stop -3.mp4,STOP,space-dash,train
+34.stop/Stop1.mov,STOP,mov,test
+34.stop/Stop2.mov,STOP,mov,test
+34.stop/Stop3.mov,STOP,mov,test
+34.stop/manideepstop-1.mp4,STOP,manideep,validation
+34.stop/manideepstop-2.mp4,STOP,manideep,validation
+34.stop/manideepstop-3.mp4,STOP,manideep,validation
+36.study/0403(104).mp4,STUDY,camera-0403,train
+36.study/0403(105).mp4,STUDY,camera-0403,train
+36.study/0403(106).mp4,STUDY,camera-0403,train
+36.study/KrishnarajStudy1.mp4,STUDY,krishnaraj,test
+36.study/KrishnarajStudy2.mp4,STUDY,krishnaraj,test
+36.study/KrishnarajStudy3.mp4,STUDY,krishnaraj,test
+36.study/STUDY 2.mp4,STUDY,uppercase,train
+36.study/STUDY 3.mp4,STUDY,uppercase,train
+36.study/Study -1.mp4,STUDY,space-dash,train
+36.study/Study -2.mp4,STUDY,space-dash,train
+36.study/Study -3.mp4,STUDY,space-dash,train
+36.study/Study1.mov,STUDY,mov,test
+36.study/Study2.mov,STUDY,mov,test
+36.study/Study3.mov,STUDY,mov,test
+36.study/manideepstudy-1.mp4,STUDY,manideep,validation
+36.study/manideepstudy-2.mp4,STUDY,manideep,validation
+36.study/manideepstudy-3.mp4,STUDY,manideep,validation
+38.thankyou/0403(110).mp4,THANKS,camera-0403,train
+38.thankyou/0403(111).mp4,THANKS,camera-0403,train
+38.thankyou/0403(112).mp4,THANKS,camera-0403,train
+38.thankyou/KrishnarajThankyou1.mp4,THANKS,krishnaraj,test
+38.thankyou/KrishnarajThankyou2.mp4,THANKS,krishnaraj,test
+38.thankyou/KrishnarajThankyou3.mp4,THANKS,krishnaraj,test
+38.thankyou/THANKYOU 1.mp4,THANKS,uppercase,train
+38.thankyou/THANKYOU 2.mp4,THANKS,uppercase,train
+38.thankyou/THANKYOU 3.mp4,THANKS,uppercase,train
+38.thankyou/ThankYou1.mov,THANKS,mov,test
+38.thankyou/ThankYou2.mov,THANKS,mov,test
+38.thankyou/ThankYou3.mov,THANKS,mov,test
+38.thankyou/Thankyou -1.mp4,THANKS,space-dash,train
+38.thankyou/Thankyou -2.mp4,THANKS,space-dash,train
+38.thankyou/Thankyou -3.mp4,THANKS,space-dash,train
+38.thankyou/manideepthankyou-1.mp4,THANKS,manideep,validation
+38.thankyou/manideepthankyou-2.mp4,THANKS,manideep,validation
+38.thankyou/manideepthankyou-3.mp4,THANKS,manideep,validation
+39.today/0403(116).mp4,TODAY,camera-0403,train
+39.today/0403(117).mp4,TODAY,camera-0403,train
+39.today/0403(118).mp4,TODAY,camera-0403,train
+39.today/TODAY 1.mp4,TODAY,uppercase,train
+39.today/TODAY 2.mp4,TODAY,uppercase,train
+39.today/TODAY 3.mp4,TODAY,uppercase,train
+39.today/Today -1.mp4,TODAY,space-dash,train
+39.today/Today -2.mp4,TODAY,space-dash,train
+39.today/Today -3.mp4,TODAY,space-dash,train
+39.today/Today1.mov,TODAY,mov,test
+39.today/Today2.mov,TODAY,mov,test
+39.today/Today3.mov,TODAY,mov,test
+39.today/krishnarajtoday_1.mp4,TODAY,krishnaraj,test
+39.today/krishnarajtoday_2.mp4,TODAY,krishnaraj,test
+39.today/krishnarajtoday_3.mp4,TODAY,krishnaraj,test
+39.today/manideeptoday-1.mp4,TODAY,manideep,validation
+39.today/manideeptoday-2.mp4,TODAY,manideep,validation
+39.today/manideeptoday-3.mp4,TODAY,manideep,validation
+41.welcome/0403(122).mp4,WELCOME,camera-0403,train
+41.welcome/0403(123).mp4,WELCOME,camera-0403,train
+41.welcome/0403(124).mp4,WELCOME,camera-0403,train
+41.welcome/WELCOME 1.mp4,WELCOME,uppercase,train
+41.welcome/WELCOME 2.mp4,WELCOME,uppercase,train
+41.welcome/WELCOME 3.mp4,WELCOME,uppercase,train
+41.welcome/Welcome -1.mp4,WELCOME,space-dash,train
+41.welcome/Welcome -2.mp4,WELCOME,space-dash,train
+41.welcome/Welcome -3.mp4,WELCOME,space-dash,train
+41.welcome/Welcome1.mov,WELCOME,mov,test
+41.welcome/Welcome2.mov,WELCOME,mov,test
+41.welcome/Welcome3.mov,WELCOME,mov,test
+41.welcome/krishnarajwelcome_1.mp4,WELCOME,krishnaraj,test
+41.welcome/krishnarajwelcome_2.mp4,WELCOME,krishnaraj,test
+41.welcome/krishnarajwelcome_3.mp4,WELCOME,krishnaraj,test
+41.welcome/manideepwelcome-1.mp4,WELCOME,manideep,validation
+41.welcome/manideepwelcome-2.mp4,WELCOME,manideep,validation
+41.welcome/manideepwelcome-3.mp4,WELCOME,manideep,validation
+42.work/0403(125).mp4,BACKGROUND,camera-0403,train
+42.work/0403(126).mp4,BACKGROUND,camera-0403,train
+42.work/0403(127).mp4,BACKGROUND,camera-0403,train
+42.work/WORK 1.mp4,BACKGROUND,uppercase,train
+42.work/WORK 2.mp4,BACKGROUND,uppercase,train
+42.work/WORK 3.mp4,BACKGROUND,uppercase,train
+42.work/Work -1.mp4,BACKGROUND,space-dash,train
+42.work/Work -2.mp4,BACKGROUND,space-dash,train
+42.work/Work -3.mp4,BACKGROUND,space-dash,train
+42.work/Work1.mov,BACKGROUND,mov,test
+42.work/Work2.mov,BACKGROUND,mov,test
+42.work/Work3.mov,BACKGROUND,mov,test
+42.work/krishnarajwork_1.mp4,BACKGROUND,krishnaraj,test
+42.work/krishnarajwork_2.mp4,BACKGROUND,krishnaraj,test
+42.work/krishnarajwork_3.mp4,BACKGROUND,krishnaraj,test
+42.work/manideepwork-1.mp4,BACKGROUND,manideep,validation
+42.work/manideepwork-2.mp4,BACKGROUND,manideep,validation
+42.work/manideepwork-3.mp4,BACKGROUND,manideep,validation
+44.teeth/0403(134).mp4,BACKGROUND,camera-0403,train
+44.teeth/0403(135).mp4,BACKGROUND,camera-0403,train
+44.teeth/0403(136).mp4,BACKGROUND,camera-0403,train
+44.teeth/KrishnarajTeeth1.mp4,BACKGROUND,krishnaraj,test
+44.teeth/KrishnarajTeeth2.mp4,BACKGROUND,krishnaraj,test
+44.teeth/KrishnarajTeeth3.mp4,BACKGROUND,krishnaraj,test
+44.teeth/TEETH 1.mp4,BACKGROUND,uppercase,train
+44.teeth/TEETH 2.mp4,BACKGROUND,uppercase,train
+44.teeth/TEETH 3.mp4,BACKGROUND,uppercase,train
+44.teeth/Teeth -1.mp4,BACKGROUND,space-dash,train
+44.teeth/Teeth -2.mp4,BACKGROUND,space-dash,train
+44.teeth/Teeth1.mov,BACKGROUND,mov,test
+44.teeth/Teeth2.mov,BACKGROUND,mov,test
+44.teeth/Teeth3.mov,BACKGROUND,mov,test
+44.teeth/manideepteeth-1.mp4,BACKGROUND,manideep,validation
+44.teeth/manideepteeth-2.mp4,BACKGROUND,manideep,validation
+44.teeth/manideepteeth-3.mp4,BACKGROUND,manideep,validation
+45.hand/0403(128).mp4,BACKGROUND,camera-0403,train
+45.hand/0403(129).mp4,BACKGROUND,camera-0403,train
+45.hand/0403(130).mp4,BACKGROUND,camera-0403,train
+45.hand/HAND 1.mp4,BACKGROUND,uppercase,train
+45.hand/HAND 2.mp4,BACKGROUND,uppercase,train
+45.hand/HAND 3.mp4,BACKGROUND,uppercase,train
+45.hand/Hand -1.mp4,BACKGROUND,space-dash,train
+45.hand/Hand -3.mp4,BACKGROUND,space-dash,train
+45.hand/Hand1.mov,BACKGROUND,mov,test
+45.hand/Hand2.mov,BACKGROUND,mov,test
+45.hand/Hand3.mov,BACKGROUND,mov,test
+45.hand/krishnarajhand3.mp4,BACKGROUND,krishnaraj,test
+45.hand/krishnarajhand_1.mp4,BACKGROUND,krishnaraj,test
+45.hand/krishnarajhand_2.mp4,BACKGROUND,krishnaraj,test
+45.hand/manideephand-1.mp4,BACKGROUND,manideep,validation
+45.hand/manideephand-2.mp4,BACKGROUND,manideep,validation
+45.hand/manideephand-3.mp4,BACKGROUND,manideep,validation
+9.hello/0403(18).mp4,HELLO,camera-0403,train
+9.hello/0403(19).mp4,HELLO,camera-0403,train
+9.hello/0403(20).mp4,HELLO,camera-0403,train
+9.hello/Hello -1.mp4,HELLO,space-dash,train
+9.hello/Hello -2.mp4,HELLO,space-dash,train
+9.hello/Hello -3.mp4,HELLO,space-dash,train
+9.hello/NachikethHello1.mp4,HELLO,nachiketh,train
+9.hello/NachikethHello2.mp4,HELLO,nachiketh,train
+9.hello/Nachikethhello3.mp4,HELLO,nachiketh,train
+9.hello/krishnarajhello.mp4,HELLO,krishnaraj,test
+9.hello/krishnarajhello_1.mp4,HELLO,krishnaraj,test
+9.hello/krishnarajhello_2.mp4,HELLO,krishnaraj,test
+9.hello/manideephello-1.mp4,HELLO,manideep,validation
+9.hello/manideephello-2.mp4,HELLO,manideep,validation
+9.hello/manideephello-3.mp4,HELLO,manideep,validation
