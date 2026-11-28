@@ -42,7 +42,7 @@ def verify(browser):
     page.on('pageerror', lambda error: errors.append(str(error)))
     page.on('request', lambda request: predict_requests.append(request) if '/predict' in request.url else None)
     page.goto(ORIGIN)
-    page.get_by_label('Recognition processing').select_option('server')
+    page.get_by_label('Recognition model').select_option('server')
     consent = page.get_by_role('checkbox', name='Allow the SignConnect server', exact=False)
     expect(consent).to_be_enabled(timeout=20_000)
     expect(consent).not_to_be_checked()
@@ -61,11 +61,15 @@ def verify(browser):
     file_control = page.locator('input[type=file]')
     file_control.set_input_files(ROOT / 'public/signs/FISH.mp4')
     expect(page.locator('.result strong')).to_have_text('मछली', timeout=30_000)
-    page.get_by_role('button', name='परिणाम सुनें').click()
-    assert page.evaluate('window.lastUtterance') == 'मछली'
+    assert page.evaluate('window.lastUtterance === undefined')
+    expect(page.get_by_role('button', name='Speak draft')).to_be_disabled()
     page.get_by_label('Language', exact=True).select_option('te-IN')
     expect(page.locator('.result strong')).to_have_text('చేప')
-    page.get_by_role('button', name='Add to conversation').click()
+    page.get_by_role('button', name='Confirm and add to draft').click()
+    expect(page.get_by_label('Entry 1', exact=True)).to_have_value('చేప')
+    page.get_by_role('button', name='Speak draft').click()
+    assert page.evaluate('window.lastUtterance') == 'చేప'
+    page.get_by_role('button', name='Save message').click()
     expect(page.locator('.timeline')).to_contain_text('చేప')
     print('PASS consent, real saved-video FISH inference, localized output and speech adapter', flush=True)
 
@@ -75,7 +79,7 @@ def verify(browser):
     with page.expect_response(lambda r: r.url.endswith('/api/recognition/predict'), timeout=45_000) as event:
         auto.check()
     payload = event.value.json()
-    assert event.value.ok and 'prediction' in payload, payload
+    assert event.value.ok and 'prediction' in payload and 'candidates' in payload, payload
     # Report what the real model returned on this particular streamed replay.
     print('CAMERA_REPLAY', payload, flush=True)
     consent.uncheck()
@@ -83,6 +87,27 @@ def verify(browser):
     assert page.evaluate("window.cameraTracks.length && window.cameraTracks.every(t => t.readyState === 'ended')")
     assert page.evaluate("document.querySelector('[aria-label^=Server]').srcObject === null")
     assert len(predict_requests) >= 2
+    # This controlled response tests the review UI independently of model accuracy.
+    captured = {'id': 27, 'className': '3.Fish', 'score': .88}
+    other = {'id': 29, 'className': '5.Cow', 'score': .10}
+    page.route('**/api/recognition/predict', lambda route: route.fulfill(json={
+        'prediction': captured, 'candidates': [captured, other], 'latencyMs': 1,
+    }))
+    consent.check()
+    file_control.set_input_files(ROOT / 'public/signs/FISH.mp4')
+    review = page.get_by_role('form', name='Review recognition')
+    expect(review.get_by_role('radio', name='ఆవు')).to_be_visible()
+    before = page.evaluate('window.lastUtterance')
+    review.get_by_role('radio', name='ఆవు').check()
+    expect(page.get_by_role('button', name='Speak draft')).to_be_disabled()
+    review.get_by_role('button', name='Confirm and add to draft').click()
+    expect(page.get_by_label('Entry 1', exact=True)).to_have_value('ఆవు')
+    assert page.evaluate('window.lastUtterance') == before
+    page.get_by_label('Entry 1', exact=True).fill('పాలు')
+    expect(page.locator('.message-preview')).to_have_text('పాలు')
+    page.get_by_role('button', name='Clear draft').click()
+    expect(page.get_by_role('button', name='Save message')).to_be_disabled()
+    print('PASS controlled alternative selection, correction, clearing and no automatic speech', flush=True)
     assert not errors, errors
     print('PASS genuine automatic camera request, response, and track cleanup on consent revocation', flush=True)
     context.close()

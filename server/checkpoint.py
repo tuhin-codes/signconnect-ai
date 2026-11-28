@@ -13,13 +13,13 @@ WEIGHTS = ('include_lstm.zip', '22e3b923fa066dd37c7ae44899fe00dacc737df61f00c730
 METADATA = ('include_metadata.zip', 'f4d229aaf56cc85266feb9d8526407513382113294dbe75fc3772f881d0fc6e3')
 
 
-def archive(spec, archives):
+def archive(spec, archives, max_bytes=25_000_000):
     name, digest = spec
     if archives:
         chunk = (archives / name).read_bytes()
     else:
         with urlopen(f'{RELEASE}/{name}', timeout=90) as result:
-            chunk = result.read(25_000_001)
+            chunk = result.read(max_bytes + 1)
     if hashlib.sha256(chunk).hexdigest() != digest:
         raise ValueError(f'Official checkpoint archive digest mismatch: {name}')
     return ZipFile(io.BytesIO(chunk))
@@ -59,5 +59,8 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('target', type=Path)
     parser.add_argument('--archives', type=Path, help='Directory containing official ZIP files with unchanged names')
+    parser.add_argument('--reuse', action='store_true', help='Reuse this deployment’s existing installed files')
     args = parser.parse_args()
-    install(args.target, args.archives)
+    ready = all((args.target / name).is_file() for name in ('include-state.pt', 'include-classes.json'))
+    if not (args.reuse and ready):
+        install(args.target, args.archives)

@@ -4,6 +4,7 @@ import WorkspaceError from './WorkspaceError'
 
 const SignCamera = lazy(() => import('./RecognitionWorkspace'))
 const TextToSign = lazy(() => import('./TextToSign'))
+const SignLibrary = lazy(() => import('./SignLibrary'))
 const VoiceToSign = lazy(() => import('./VoiceToSign'))
 
 export default function MainBox({ mode }) {
@@ -15,6 +16,7 @@ export default function MainBox({ mode }) {
           {mode === 'sign' && <SignCamera />}
           {mode === 'text' && <TextToSign key={language} />}
           {mode === 'voice' && <VoiceToSign key={language} />}
+          {mode === 'library' && <SignLibrary />}
         </Suspense>
       </WorkspaceError>
     </section>

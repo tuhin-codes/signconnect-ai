@@ -134,9 +134,14 @@ class Engine:
         start = time.perf_counter()
         logits = self.logits(decode(data))
         result = None
+        candidates = []
         if logits is not None:
             probabilities = torch.from_numpy(logits).softmax(0)
-            best, order = probabilities.topk(2)
+            best, order = probabilities.topk(3)
+            candidates = [
+                {'id': int(index), 'className': self.labels[int(index)], 'score': float(value)}
+                for value, index in zip(best, order) if value >= .08
+            ]
             if best[0] >= score and best[0] - best[1] >= margin:
-                result = {'id': int(order[0]), 'className': self.labels[int(order[0])], 'score': float(best[0])}
-        return {'prediction': result, 'latencyMs': round((time.perf_counter() - start) * 1000, 1)}
+                result = candidates[0]
+        return {'prediction': result, 'candidates': candidates, 'latencyMs': round((time.perf_counter() - start) * 1000, 1)}

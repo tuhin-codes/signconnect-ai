@@ -31,7 +31,7 @@ export async function requestRecognition(clip, signal) {
   })
   const payload = await response.json()
   if (!response.ok) throw new Error(typeof payload.detail === 'string' ? payload.detail : 'Recognition is unavailable.')
-  return payload.prediction
+  return payload
 }
 
 export function cameraRecorder(stream, onClip, onError) {

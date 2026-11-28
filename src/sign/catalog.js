@@ -1,3 +1,4 @@
+import expansion from './library-v30.json' with { type: 'json' }
 import recordedEntries from './expanded-recordings.json' with { type: 'json' }
 
 export const languages = {
@@ -8,6 +9,7 @@ export const languages = {
 
 // The inherited avatar files are demonstrators. Their ISL fidelity is unverified.
 export const catalog = {
+  ...Object.fromEntries(Object.entries(expansion).map(([id, entry]) => [id, entry.labels])),
   ...Object.fromEntries(Object.entries(recordedEntries).map(([key, entry]) =>
     [key, [...entry.slice(0, 3), key === 'ANGRY' ? 'ANGRY' : undefined]])),
   HELLO: ['Hello|Hi', 'नमस्ते|नमस्कार', 'నమస్తే|నమస్కారం', 'HELLO'],

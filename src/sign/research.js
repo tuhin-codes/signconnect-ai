@@ -136,7 +136,7 @@ function withinSupport(profiles, label, pooled, scale, radius) {
   })
 }
 
-function predict(samples, model) {
+function predict(samples, model, review) {
   const features = makeFeatures(samples, 'temporal', model.anchor ?? .35)
   if (!features) return null
   const [, legacyScore, legacyMargin, legacyRadius] = model.parameters ?? []
@@ -145,27 +145,33 @@ function predict(samples, model) {
     distance: legacyRadius < 1e6 ? legacyRadius : null, energy: null,
   }
   const logits = researchLogits(features, model).map(value => value / policy.temperature)
-  const [first, second] = normalizedExp(logits).map((score, index) => ({ score, index }))
-    .sort((a, b) => b.score - a.score)
-  if (!first.index || first.score < policy.score || first.score - second.score < policy.margin) return null
+  const ranking = normalizedExp(logits).map((score, index) => ({ score, index })).sort((a, b) => b.score - a.score)
+  const [first, second] = ranking
+  const labels = model.labels ?? researchLabels
+  const alternatives = review && first.index
+    ? ranking.filter(item => item.index !== 0 && item.score >= .08).slice(0, 3)
+      .map(item => ({ label: labels[item.index], score: item.score }))
+    : []
+  const unknown = review ? { label: null, alternatives } : null
+  if (!first.index || first.score < policy.score || first.score - second.score < policy.margin) return unknown
   if (policy.energy !== null) {
     const known = logits.slice(1)
     const max = Math.max(...known)
     const energy = (max + Math.log(known.reduce((sum, value) => sum + Math.exp(value - max), 0))) * policy.temperature
-    if (energy < policy.energy) return null
+    if (energy < policy.energy) return unknown
   }
   if (policy.distance !== null) {
     const profiles = model.profiles ?? [{
       label: first.index, center: model.centers[first.index], spread: model.spread[first.index],
     }]
-    if (!withinSupport(profiles, first.index, features.slice(-204), model.support_scale, policy.distance)) return null
+    if (!withinSupport(profiles, first.index, features.slice(-204), model.support_scale, policy.distance)) return unknown
   }
-  return { label: (model.labels ?? researchLabels)[first.index], score: first.score }
+  return { label: labels[first.index], score: first.score, ...(review ? { alternatives } : {}) }
 }
 
-export function classifyResearch(samples, model) {
+export function classifyResearch(samples, model, { review = false } = {}) {
   const start = performance.now()
-  const result = predict(samples, model)
+  const result = predict(samples, model, review)
   performance.measure('SignConnect classifier', { start, end: performance.now() })
   performance.clearMeasures('SignConnect classifier')
   return result

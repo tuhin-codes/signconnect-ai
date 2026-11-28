@@ -36,13 +36,13 @@ export function liveRecognizer(model) {
       if (ended) reset()
       return null
     }
-    const result = classifyResearch(samples, model)
-    const repeat = result && result.label === lastLabel
+    const result = classifyResearch(samples, model, { review: true })
+    const repeat = result?.label && result.label === lastLabel
     lastCheck = time
     lastLabel = result?.label
     if (ended || repeat) {
       reset()
-      return model.version === 26 && !repeat ? null : result
+      return !result?.label || (model.version === 26 && !repeat) ? null : result
     }
     return null
   }

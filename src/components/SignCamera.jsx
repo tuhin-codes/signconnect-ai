@@ -1,11 +1,12 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { useApp } from '../context/useApp'
-import { labelFor, languages } from '../sign/catalog'
+import { labelFor } from '../sign/catalog'
 import { sampleInterval } from '../sign/temporal'
 import { classifyResearch, researchLabels, validateResearchModel } from '../sign/research'
-import { speak, trackRecording } from '../sign/media'
+import { trackRecording } from '../sign/media'
 import { createTracker } from '../sign/tracker'
 import { liveRecognizer } from '../sign/live'
+import PredictionReview from './PredictionReview'
 
 function cameraError(error) {
   switch (error.name) {
@@ -16,8 +17,8 @@ function cameraError(error) {
   }
 }
 
-export default function SignCamera() {
-  const { language, addToTimeline } = useApp()
+export default function SignCamera({ profile }) {
+  const { language } = useApp()
   const video = useRef(null)
   const replay = useRef(null)
   const [processingClip, setProcessingClip] = useState(false)
@@ -26,15 +27,19 @@ export default function SignCamera() {
   const reviewPending = useRef(false)
   const [live, setLive] = useState(false)
   const [experiment, setExperiment] = useState(false)
-  const [profile, setProfile] = useState('cross-dataset')
   const [model, setModel] = useState(null)
   const [enabled, setEnabled] = useState(false)
   const [ready, setReady] = useState(false)
   const [capturing, setCapturing] = useState(false)
   const [result, setResult] = useState(null)
   const [status, setStatus] = useState('The recognition experiment is off.')
-  const [speechError, setSpeechError] = useState('')
-  const [confirmed, setConfirmed] = useState(false)
+  const reviewId = useRef(0)
+
+  const showSuggestion = useCallback(prediction => {
+    reviewPending.current = true
+    setResult({ ...prediction, id: ++reviewId.current })
+    setStatus(prediction?.label ? 'Review the suggested sign.' : 'No confident match.')
+  }, [])
 
   useEffect(() => () => {
     const active = replay.current
@@ -154,20 +159,13 @@ export default function SignCamera() {
     }
 
     function finishCapture() {
-      const prediction = classifyResearch(recording.current.frames, model)
+      const prediction = classifyResearch(recording.current.frames, model, { review: true })
       recording.current = null
       setCapturing(false)
       detect.reset()
       showSuggestion(prediction)
     }
 
-    function showSuggestion(prediction) {
-      reviewPending.current = Boolean(prediction)
-      setResult(prediction)
-      setConfirmed(false)
-      setSpeechError('')
-      setStatus(prediction ? 'Review the suggested sign.' : 'No confident match. Try one supported sign.')
-    }
 
     open()
     return () => {
@@ -181,7 +179,7 @@ export default function SignCamera() {
       tracker?.close()
       globalThis.speechSynthesis?.cancel()
     }
-  }, [enabled, model])
+  }, [enabled, model, showSuggestion])
 
   function toggleCamera() {
     if (enabled) {
@@ -211,14 +209,11 @@ export default function SignCamera() {
     replay.current = controller
     setProcessingClip(true)
     setResult(null)
-    setConfirmed(false)
     setStatus('Reading the local clip…')
     try {
       const frames = await trackRecording(file, controller.signal)
       if (controller.signal.aborted) return
-      const prediction = classifyResearch(frames, model)
-      setResult(prediction)
-      setStatus(prediction ? 'Review the suggested sign.' : 'No confident match. Try one supported sign.')
+      showSuggestion(classifyResearch(frames, model, { review: true }))
     } catch (error) {
       if (!controller.signal.aborted) setStatus(error.message || 'The clip could not be processed.')
     } finally {
@@ -236,17 +231,14 @@ export default function SignCamera() {
     setStatus('Stopping clip analysis…')
   }
 
-  const resultText = result && labelFor(result.label, language)
+  const candidates = result ? (result.alternatives ?? []).map(({ label }) => ({
+    text: labelFor(label, language), locale: language,
+  })) : []
   return (
     <div>
       <h2>Sign to text & speech</h2>
       <p className="muted">Recognition experiments can miss signs or suggest the wrong word.</p>
       <div className="actions">
-        <label htmlFor="recognition-model">Recognition model</label>
-        <select id="recognition-model" value={profile} disabled={experiment} onChange={event => setProfile(event.target.value)}>
-          <option value="cross-dataset">V2.6 cross-dataset, four signs</option>
-          <option value="legacy">V2.5 legacy, eight signs</option>
-        </select>
         <button type="button" aria-pressed={experiment} onClick={() => {
           if (experiment) {
             replay.current?.abort()
@@ -259,7 +251,6 @@ export default function SignCamera() {
             setCapturing(false)
             setModel(null)
             setResult(null)
-            setSpeechError('')
             setStatus('The recognition experiment is off.')
           } else {
             setStatus('Loading recognition model…')
@@ -280,8 +271,6 @@ export default function SignCamera() {
           }
           recording.current = { frames: [], deadline: performance.now() + 3200, finish: false }
           setCapturing(true)
-          setConfirmed(false)
-          setSpeechError('')
           setResult(null)
           setStatus('Capturing for up to 3.2 seconds. Perform one sign now.')
         }}>{capturing ? 'Finish capture' : 'Capture sign'}</button>
@@ -303,27 +292,13 @@ export default function SignCamera() {
       </details>
       <p role="status">{status}</p>
       {result && (
-        <div className="result">
-          <strong lang={language}>{resultText}</strong>
-          <div className="actions">
-            <button type="button" disabled={confirmed} onClick={() => {
-              addToTimeline(resultText, 'Sign', language)
-              setConfirmed(true)
-            }}>{confirmed ? 'Added' : 'Add to conversation'}</button>
-            <button type="button" lang={language} className="secondary" onClick={() => {
-              setSpeechError('')
-              speak(resultText, language, setSpeechError)
-            }}>{languages[language].speak}</button>
-            <button type="button" className="secondary" onClick={() => {
-              reviewPending.current = false
-              setResult(null)
-              setSpeechError('')
-              setStatus(ready ? 'Camera ready.' : 'Camera is off.')
-            }}>Dismiss suggestion</button>
-          </div>
-        </div>
+        <PredictionReview key={result.id} accepted={Boolean(result.label)} candidates={candidates}
+          onClose={message => {
+            reviewPending.current = false
+            setResult(null)
+            setStatus(message)
+          }} />
       )}
-      {speechError && <p role="alert">{speechError}</p>}
       {model && <p className="muted" lang={language}>Vocabulary: {(model.labels ?? researchLabels).filter(label => label !== 'BACKGROUND')
         .map(label => labelFor(label, language)).join(' · ')}</p>}
     </div>

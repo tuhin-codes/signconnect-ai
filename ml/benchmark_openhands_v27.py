@@ -54,9 +54,9 @@ def summary(records):
             'cpu_latency_ms': {'median': float(np.median(timing)), 'p95': float(np.quantile(timing, .95))}}
 
 
-def run(args):
+def run(args, engine_factory=Engine):
     torch.set_num_threads(2)
-    engine = Engine(args.model)
+    engine = engine_factory(args.model)
     inventory = {key(label) for label in engine.labels}
     records = []
     try:

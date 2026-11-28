@@ -1,11 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { useApp } from '../context/useApp'
 import { cameraRecorder, formatBackendLabel, maxUpload, requestRecognition } from '../sign/backend'
-import { languages } from '../sign/catalog'
-import { speak } from '../sign/media'
+import PredictionReview from './PredictionReview'
 
 export default function ServerRecognition() {
-  const { language, addToTimeline } = useApp()
+  const { language } = useApp()
   const preview = useRef(null)
   const media = useRef(null)
   const recorder = useRef(null)
@@ -19,9 +18,8 @@ export default function ServerRecognition() {
   const [capturing, setCapturing] = useState(false)
   const [automatic, setAutomatic] = useState(false)
   const [prediction, setPrediction] = useState(null)
-  const [confirmed, setConfirmed] = useState(false)
   const [status, setStatus] = useState('Checking the optional recognition service…')
-  const [speechError, setSpeechError] = useState('')
+  const reviewId = useRef(0)
 
   useEffect(() => {
     const controller = new AbortController()
@@ -78,15 +76,13 @@ export default function ServerRecognition() {
     request.current = controller
     setBusy(true)
     setPrediction(null)
-    setConfirmed(false)
-    setSpeechError('')
     setStatus('Analyzing this video on the SignConnect server…')
     const timeout = setTimeout(() => controller.abort(new Error('Recognition request timed out.')), 26000)
     try {
       const suggestion = await requestRecognition(clip, controller.signal)
       if (request.current !== controller) return
-      setPrediction(suggestion)
-      setStatus(suggestion ? 'Review the suggested sign.' : 'No confident match. Try one isolated sign.')
+      setPrediction({ ...suggestion, id: ++reviewId.current })
+      setStatus(suggestion.prediction ? 'Review the suggested sign.' : 'No confident match.')
     } catch (error) {
       if (request.current === controller) {
         setAutomatic(false)
@@ -177,7 +173,8 @@ export default function ServerRecognition() {
     }
   }
 
-  const result = prediction ? formatBackendLabel(prediction.className, language) : null
+  const candidates = (prediction?.candidates ?? []).map(item => formatBackendLabel(item.className, language))
+    .filter((item, index, all) => all.findIndex(other => item.text === other.text && item.locale === other.locale) === index)
   return (
     <div>
       <h2>Server sign to text & speech</h2>
@@ -228,28 +225,13 @@ export default function ServerRecognition() {
         {busy && <button type="button" className="secondary" onClick={() => stop('Video analysis stopped.')}>Cancel video analysis</button>}
       </details>
       <p role="status">{status}</p>
-      {result && (
-        <div className="result">
-          <strong lang={result.locale}>{result.text}</strong>
-          {result.locale !== language && <p className="muted">English label</p>}
-          <div className="actions">
-            <button type="button" disabled={confirmed} onClick={() => {
-              addToTimeline(result.text, 'Sign', result.locale)
-              setConfirmed(true)
-            }}>{confirmed ? 'Added' : 'Add to conversation'}</button>
-            <button type="button" lang={language} className="secondary" onClick={() => {
-              setSpeechError('')
-              speak(result.text, result.locale, setSpeechError)
-            }}>{languages[language].speak}</button>
-            <button type="button" className="secondary" onClick={() => {
-              setPrediction(null)
-              setSpeechError('')
-              setStatus(camera ? 'Camera ready.' : 'Choose another video.')
-            }}>Dismiss suggestion</button>
-          </div>
-        </div>
+      {prediction && (
+        <PredictionReview key={prediction.id} candidates={candidates} accepted={Boolean(prediction.prediction)}
+          onClose={message => {
+            setPrediction(null)
+            setStatus(message)
+          }} />
       )}
-      {speechError && <p role="alert">{speechError}</p>}
     </div>
   )
 }

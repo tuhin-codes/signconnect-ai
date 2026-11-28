@@ -1,12 +1,12 @@
-# SignConnect V2.7
+# SignConnect V3.0
 
-A prototype for Indian Sign Language communication with **50 recorded isolated-sign glosses** and English, Hindi and Telugu input. The optional 3D display uses inherited preview animations. The on-device and OpenHands recognition paths are experimental and disabled until explicitly enabled.
+An Indian Sign Language communication prototype. Browse 103 licensed isolated-sign glosses and play sequences from English, Hindi or Telugu typed or transcribed input. Use the reviewed message builder to assemble, edit, save and speak text.
+
+The on-device and Python recognition engines are experimental. The application starts with recognition disabled and requires confirmation before adding a result to the draft. The optional avatar is a preview of inherited animations.
 
 - [Start here](START-HERE.md)
-- [Build and deployment](docs/deployment-v27.md)
-- [Evaluation and replication](docs/evaluation-v27.md)
-- [Release and verification](docs/release-v27.md)
-- [Dataset and checkpoint licenses](docs/sources-v27.md)
-- [Variant alignment](docs/variant-alignment-v27.md)
-- [Independent recording protocol](docs/collection-protocol-v27.md)
-- [V2.6 release documentation](docs/README-v26.md)
+- [Startup, backend, tests and deployment](docs/deployment-v30.md)
+- [Demonstration](docs/demo-v30.md)
+- [Pretrained comparison and dataset provenance](docs/research-v30.md)
+- [Verification and limitations](docs/release-v30.md)
+- [30-signer protocol](docs/collection-protocol-v27.md)

@@ -28,7 +28,10 @@ class TestSpeechRecognition {
 window.SpeechRecognition = TestSpeechRecognition;
 window.speechSynthesis.getVoices = () => ['en-IN', 'hi-IN', 'te-IN'].map(lang => ({localService: true, lang}));
 window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
-window.speechSynthesis.speak = utterance => window.lastUtterance = utterance.text;
+window.speechSynthesis.speak = utterance => {
+  window.lastUtterance = utterance.text;
+  (window.spokenParts ??= []).push([utterance.lang, utterance.text]);
+};
 """
 
 
@@ -49,7 +52,7 @@ def web_checks(browser):
     page.keyboard.press('Tab')
     expect(page.get_by_text('Skip to main content')).to_be_focused()
     page.get_by_role('button', name='Text to sign Enter').click()
-    page.get_by_role('textbox').fill('hello thank you unsupported')
+    page.get_by_role('region', name='Communication workspace').get_by_role('textbox').fill('hello thank you unsupported')
     page.get_by_role('button', name='Play signs', exact=True).click()
     expect(page.get_by_text('Unsupported input: unsupported')).to_be_visible()
     expect(page.locator('.sign-video')).to_have_count(0)
@@ -67,14 +70,14 @@ def web_checks(browser):
     page.wait_for_function("() => document.querySelector('.recording-example').paused")
 
     page.get_by_label('Language', exact=True).select_option('te-IN')
-    page.get_by_role('textbox').fill('నమస్తే')
+    page.get_by_role('region', name='Communication workspace').get_by_role('textbox').fill('నమస్తే')
     page.get_by_role('button', name='సంకేతాలను చూపించు').click()
     expect(page.get_by_text('Sign 1 of 1 నమస్తే')).to_be_visible()
     page.get_by_role('button', name='Stop', exact=True).click()
     expect(page.locator('.sign-video')).to_have_count(0)
 
     page.get_by_label('Language', exact=True).select_option('hi-IN')
-    page.get_by_role('textbox').fill('शुभ रात्रि')
+    page.get_by_role('region', name='Communication workspace').get_by_role('textbox').fill('शुभ रात्रि')
     with page.expect_response(lambda response: response.url.endswith('/signs/GOODNIGHT.mp4')) as asset:
         page.get_by_role('button', name='संकेत चलाएँ').click()
     assert asset.value.ok
@@ -83,7 +86,7 @@ def web_checks(browser):
     expect(page.get_by_role('button', name='Start microphone')).to_be_disabled()
     page.get_by_role('checkbox').check()
     page.get_by_role('button', name='Start microphone').click()
-    expect(page.get_by_role('textbox')).to_have_value('धन्यवाद')
+    expect(page.get_by_role('region', name='Communication workspace').get_by_role('textbox')).to_have_value('धन्यवाद')
     assert page.evaluate('window.recognitionLanguage') == 'hi-IN'
     page.get_by_role('button', name='संकेत चलाएँ').click()
     expect(page.get_by_text('Sign 1 of 1 धन्यवाद')).to_be_visible()
@@ -91,8 +94,31 @@ def web_checks(browser):
         page.get_by_label('Language', exact=True).select_option(locale)
         page.get_by_role('checkbox').check()
         page.get_by_role('button', name='Start microphone').click()
-        expect(page.get_by_role('textbox')).to_have_value(spoken)
+        expect(page.get_by_role('region', name='Communication workspace').get_by_role('textbox')).to_have_value(spoken)
         assert page.evaluate('window.recognitionLanguage') == locale
+    page.get_by_role('button', name='Sign dictionary Search').click()
+    page.get_by_label('Search English, Hindi or Telugu').fill('ఆసుపత్రి')
+    expect(page.get_by_text('1 recording found')).to_be_visible()
+    with page.expect_response(lambda response: response.url.endswith('/signs/HOSPITAL.mp4')) as asset:
+        page.get_by_role('button', name='Hospital', exact=True).click()
+    assert asset.value.ok
+    expect(page.get_by_role('heading', name='Hospital')).to_be_visible()
+    page.get_by_role('button', name='Close recording').click()
+    expect(page.get_by_label('Dictionary recording: Hospital')).to_have_count(0)
+    page.get_by_role('button', name='Text to sign Enter').click()
+    page.get_by_text('Supported words').click()
+    page.get_by_label('Search English, Hindi or Telugu').fill('bus')
+    page.get_by_role('button', name='Bus', exact=True).click()
+    page.get_by_role('button', name='Insert into input').click()
+    expect(page.get_by_role('region', name='Communication workspace').get_by_role('textbox')).to_have_value('Bus')
+    page.get_by_label('Add text manually').fill('Hello')
+    page.get_by_role('button', name='Add text to draft').click()
+    page.get_by_label('Language', exact=True).select_option('te-IN')
+    page.get_by_label('Add text manually').fill('ధన్యవాదాలు')
+    page.get_by_role('button', name='Add text to draft').click()
+    page.get_by_role('button', name='Speak draft').click()
+    assert page.evaluate('window.spokenParts.slice(-2)') == [['en-IN', 'Hello'], ['te-IN', 'ధన్యవాదాలు']]
+    page.get_by_role('button', name='Clear draft').click()
     page.get_by_role('button', name='Clear history').click()
     expect(page.locator('.timeline')).to_be_empty()
     assert not errors, errors
@@ -127,14 +153,13 @@ def camera_check(browser):
     page.locator('input[type=file]').set_input_files(ROOT / 'public/signs/SORRY.mp4')
     expect(page.get_by_text('Review the suggested sign.')).to_be_visible(timeout=60_000)
     expect(page.locator('.result strong')).to_have_text('माफ़ कीजिए')
-    page.get_by_role('button', name='परिणाम सुनें').click()
+    assert page.evaluate('window.lastUtterance === undefined')
+    expect(page.get_by_role('button', name='Speak draft')).to_be_disabled()
+    page.get_by_role('button', name='Confirm and add to draft').click()
+    expect(page.get_by_label('Entry 1', exact=True)).to_have_value('माफ़ कीजिए')
+    page.get_by_role('button', name='Speak draft').click()
     assert page.evaluate('window.lastUtterance') == 'माफ़ कीजिए'
-    for locale, button, spoken in [('te-IN', 'ఫలితాన్ని వినండి', 'క్షమించండి'), ('en-IN', 'Speak result', 'Sorry')]:
-        page.get_by_label('Language', exact=True).select_option(locale)
-        page.get_by_role('button', name=button).click()
-        assert page.evaluate('window.lastUtterance') == spoken
-    page.get_by_label('Language', exact=True).select_option('hi-IN')
-    page.get_by_role('button', name='Add to conversation').click()
+    page.get_by_role('button', name='Save message').click()
     expect(page.locator('.timeline')).to_contain_text('माफ़ कीजिए')
 
     page.get_by_role('button', name='Start camera').click()
@@ -143,6 +168,7 @@ def camera_check(browser):
     page.get_by_role('button', name='Capture sign').click()
     page.get_by_role('button', name='Finish capture').click()
     expect(page.get_by_text('No confident match.', exact=False)).to_be_visible(timeout=10_000)
+    page.get_by_role('button', name='Skip sign').click()
     page.get_by_role('checkbox', name='Offer live suggestions').check()
     expect(page.locator('.result strong')).to_have_text('माफ़ कीजिए', timeout=25_000)
     print('PASS automatic live result from a replayed camera stream', flush=True)
@@ -184,13 +210,19 @@ def cross_dataset_check(browser):
     assert not any('/models/isl-v2' in url for url in requests)
     page.get_by_role('button', name='Enable recognition experiment').click()
     expect(page.get_by_role('button', name='Start camera')).to_be_enabled(timeout=20_000)
-    expect(page.get_by_label('Recognition model')).to_be_disabled()
+    expect(page.get_by_label('Recognition model')).to_be_enabled()
     page.get_by_text('Recognize a local video clip').click()
     clip = page.locator('input[type=file]')
     clip.set_input_files(ROOT / 'public/signs/HELLO.mp4')
     expect(page.locator('.result strong')).to_have_text('Hello', timeout=40_000)
     clip.set_input_files(ROOT / 'public/signs/SORRY.mp4')
     expect(page.get_by_text('No confident match.', exact=False)).to_be_visible(timeout=40_000)
+    expect(page.get_by_role('heading', name='Unknown sign')).to_be_visible()
+    expect(page.get_by_role('button', name='Confirm and add to draft')).to_be_disabled()
+    page.get_by_label('Corrected sign or text').fill('Sorry')
+    page.get_by_role('button', name='Confirm and add to draft').click()
+    expect(page.get_by_label('Entry 1', exact=True)).to_have_value('Sorry')
+    page.get_by_role('button', name='Remove entry 1').click()
     page.get_by_role('button', name='Start camera').click()
     expect(page.get_by_text('Camera ready.', exact=False)).to_be_visible(timeout=30_000)
     stream = page.locator('video').evaluate_handle('video => video.srcObject')
@@ -226,7 +258,7 @@ def avatar_check(browser):
     page.goto(ORIGIN)
     page.get_by_role('button', name='Text to sign Enter').click()
     page.get_by_label('Display', exact=True).select_option('avatar')
-    page.get_by_role('textbox').fill('Hello')
+    page.get_by_role('region', name='Communication workspace').get_by_role('textbox').fill('Hello')
     with page.expect_response(lambda response: response.url.endswith('/avatar-previews/HELLO.glb')) as asset:
         page.get_by_role('button', name='Play signs', exact=True).click()
     assert asset.value.ok

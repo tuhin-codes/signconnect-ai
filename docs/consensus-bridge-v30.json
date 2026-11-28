@@ -1,0 +1,478 @@
+{
+  "policy": "Both independent heads must accept the same label",
+  "summary": {
+    "known": 2,
+    "known_correct": 0,
+    "known_abstained": 2,
+    "unsupported": 36,
+    "false_accepts": 0,
+    "abstentions": 38,
+    "per_class": {
+      "hello": {
+        "total": 1,
+        "correct": 0
+      },
+      "night": {
+        "total": 1,
+        "correct": 0
+      }
+    },
+    "macro_f1": 0.0,
+    "axes": [
+      "ABSTAIN",
+      "UNSUPPORTED",
+      "hello",
+      "night"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        36,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "cpu_latency_ms": {
+      "median": 5388.536141000259,
+      "p95": 9260.927457849537
+    }
+  },
+  "records": [
+    {
+      "file": "bridge/0000.parquet-0-71.mp4",
+      "group": "unreported",
+      "observed": "abarim mountains",
+      "expected": null,
+      "prediction": null,
+      "candidate": "fish",
+      "score": 1.0,
+      "margin": 0.9999999994201465,
+      "latency_ms": 10228.214873999605
+    },
+    {
+      "file": "bridge/0000.parquet-0-83.mp4",
+      "group": "unreported",
+      "observed": "or (2)",
+      "expected": null,
+      "prediction": null,
+      "candidate": "brown",
+      "score": 0.9286491870880127,
+      "margin": 0.8573055639863014,
+      "latency_ms": 4206.376281999837
+    },
+    {
+      "file": "bridge/0001.parquet-1-55.mp4",
+      "group": "unreported",
+      "observed": "tonight",
+      "expected": null,
+      "prediction": null,
+      "candidate": "secretary",
+      "score": 0.8825215101242065,
+      "margin": 0.8071842044591904,
+      "latency_ms": 4716.903108000224
+    },
+    {
+      "file": "bridge/0001.parquet-1-51.mp4",
+      "group": "unreported",
+      "observed": "heard",
+      "expected": null,
+      "prediction": null,
+      "candidate": "secretary",
+      "score": 0.8169770240783691,
+      "margin": 0.7403624206781387,
+      "latency_ms": 6181.252207000398
+    },
+    {
+      "file": "bridge/0001.parquet-1-91.mp4",
+      "group": "unreported",
+      "observed": "ruled",
+      "expected": null,
+      "prediction": null,
+      "candidate": "pant",
+      "score": 0.841814398765564,
+      "margin": 0.7142808735370636,
+      "latency_ms": 4929.453650001051
+    },
+    {
+      "file": "bridge/0001.parquet-1-67.mp4",
+      "group": "unreported",
+      "observed": "adonijah",
+      "expected": null,
+      "prediction": null,
+      "candidate": "bedroom",
+      "score": 0.993226945400238,
+      "margin": 0.9869611468166113,
+      "latency_ms": 7902.869900000951
+    },
+    {
+      "file": "bridge/0001.parquet-2-16.mp4",
+      "group": "unreported",
+      "observed": "ticketed",
+      "expected": null,
+      "prediction": null,
+      "candidate": "kitchen",
+      "score": 0.9666425585746765,
+      "margin": 0.9342510141432285,
+      "latency_ms": 4079.9408570001106
+    },
+    {
+      "file": "bridge/0001.parquet-0-39.mp4",
+      "group": "unreported",
+      "observed": "arrested",
+      "expected": null,
+      "prediction": null,
+      "candidate": "job",
+      "score": 0.8962015509605408,
+      "margin": 0.7924032658338547,
+      "latency_ms": 9011.84139399993
+    },
+    {
+      "file": "bridge/0001.parquet-0-57.mp4",
+      "group": "unreported",
+      "observed": "face",
+      "expected": null,
+      "prediction": null,
+      "candidate": "expensive",
+      "score": 0.801307201385498,
+      "margin": 0.6612508893013,
+      "latency_ms": 5795.069617000081
+    },
+    {
+      "file": "bridge/0001.parquet-0-51.mp4",
+      "group": "unreported",
+      "observed": "escaped",
+      "expected": null,
+      "prediction": null,
+      "candidate": "sick",
+      "score": 0.9999105930328369,
+      "margin": 0.9998212448117556,
+      "latency_ms": 4200.326754998969
+    },
+    {
+      "file": "bridge/0002.parquet-2-78.mp4",
+      "group": "unreported",
+      "observed": "mirror",
+      "expected": null,
+      "prediction": null,
+      "candidate": "secretary",
+      "score": 0.9999644756317139,
+      "margin": 0.9999444800068886,
+      "latency_ms": 4378.977442999712
+    },
+    {
+      "file": "bridge/0002.parquet-0-31.mp4",
+      "group": "unreported",
+      "observed": "talked (3)",
+      "expected": null,
+      "prediction": null,
+      "candidate": "secretary",
+      "score": 0.9973887801170349,
+      "margin": 0.9948570129927248,
+      "latency_ms": 5648.952092999934
+    },
+    {
+      "file": "bridge/0002.parquet-0-81.mp4",
+      "group": "unreported",
+      "observed": "ziph",
+      "expected": null,
+      "prediction": null,
+      "candidate": "cow",
+      "score": 1.0,
+      "margin": 0.9999999999964979,
+      "latency_ms": 7931.652045000192
+    },
+    {
+      "file": "bridge/0002.parquet-0-73.mp4",
+      "group": "unreported",
+      "observed": "village",
+      "expected": null,
+      "prediction": null,
+      "candidate": "fish",
+      "score": 0.8915185928344727,
+      "margin": 0.7837020680308342,
+      "latency_ms": 4339.69112000068
+    },
+    {
+      "file": "bridge/0003.parquet-1-39.mp4",
+      "group": "unreported",
+      "observed": "sisters",
+      "expected": null,
+      "prediction": null,
+      "candidate": "card",
+      "score": 0.9999653100967407,
+      "margin": 0.9999340450267482,
+      "latency_ms": 5356.4438860003065
+    },
+    {
+      "file": "bridge/0003.parquet-1-18.mp4",
+      "group": "unreported",
+      "observed": "manson",
+      "expected": null,
+      "prediction": null,
+      "candidate": "skirt",
+      "score": 0.9970486760139465,
+      "margin": 0.9942160896025598,
+      "latency_ms": 5878.294012999504
+    },
+    {
+      "file": "bridge/0003.parquet-1-78.mp4",
+      "group": "unreported",
+      "observed": "buildings 2",
+      "expected": null,
+      "prediction": null,
+      "candidate": "fish",
+      "score": 0.9990828037261963,
+      "margin": 0.9981661210767925,
+      "latency_ms": 5715.684051000608
+    },
+    {
+      "file": "bridge/0004.parquet-1-78.mp4",
+      "group": "unreported",
+      "observed": "stop",
+      "expected": null,
+      "prediction": null,
+      "candidate": "horse",
+      "score": 0.7061065435409546,
+      "margin": 0.5510611832141876,
+      "latency_ms": 3893.7447939997583
+    },
+    {
+      "file": "bridge/0004.parquet-1-70.mp4",
+      "group": "unreported",
+      "observed": "smiled",
+      "expected": null,
+      "prediction": null,
+      "candidate": "thankyou",
+      "score": 0.9979802966117859,
+      "margin": 0.9970790075021796,
+      "latency_ms": 3732.3773399994025
+    },
+    {
+      "file": "bridge/0004.parquet-2-8.mp4",
+      "group": "unreported",
+      "observed": "goodbye",
+      "expected": null,
+      "prediction": null,
+      "candidate": "death",
+      "score": 1.0,
+      "margin": 0.9999999993456938,
+      "latency_ms": 9090.951495999434
+    },
+    {
+      "file": "bridge/0004.parquet-2-86.mp4",
+      "group": "unreported",
+      "observed": "depended",
+      "expected": null,
+      "prediction": null,
+      "candidate": "page",
+      "score": 0.9984923601150513,
+      "margin": 0.9977939863456413,
+      "latency_ms": 5198.827277999953
+    },
+    {
+      "file": "bridge/0004.parquet-2-70.mp4",
+      "group": "unreported",
+      "observed": "thirsty",
+      "expected": null,
+      "prediction": null,
+      "candidate": "secretary",
+      "score": 0.8902877569198608,
+      "margin": 0.8183252811431885,
+      "latency_ms": 4293.780146000245
+    },
+    {
+      "file": "bridge/0004.parquet-2-31.mp4",
+      "group": "unreported",
+      "observed": "thorn",
+      "expected": null,
+      "prediction": null,
+      "candidate": "we",
+      "score": 0.9999997615814209,
+      "margin": 0.9999995626955211,
+      "latency_ms": 8179.0878970005
+    },
+    {
+      "file": "bridge/0004.parquet-0-13.mp4",
+      "group": "unreported",
+      "observed": "rounded",
+      "expected": null,
+      "prediction": null,
+      "candidate": "family",
+      "score": 0.9632092714309692,
+      "margin": 0.941850483417511,
+      "latency_ms": 5420.628396000211
+    },
+    {
+      "file": "bridge/0004.parquet-0-71.mp4",
+      "group": "unreported",
+      "observed": "shur",
+      "expected": null,
+      "prediction": null,
+      "candidate": "mouse",
+      "score": 0.8137668371200562,
+      "margin": 0.7403895482420921,
+      "latency_ms": 6956.787411000732
+    },
+    {
+      "file": "bridge/0005.parquet-0-18.mp4",
+      "group": "unreported",
+      "observed": "travel",
+      "expected": null,
+      "prediction": null,
+      "candidate": "short",
+      "score": 0.5503050088882446,
+      "margin": 0.1267993152141571,
+      "latency_ms": 4592.755697999564
+    },
+    {
+      "file": "bridge/0005.parquet-0-10.mp4",
+      "group": "unreported",
+      "observed": "birthday",
+      "expected": null,
+      "prediction": null,
+      "candidate": "summer",
+      "score": 0.9999979734420776,
+      "margin": 0.9999971870026343,
+      "latency_ms": 6169.414265000341
+    },
+    {
+      "file": "bridge/0005.parquet-0-2.mp4",
+      "group": "unreported",
+      "observed": "dog (1)",
+      "expected": null,
+      "prediction": null,
+      "candidate": "year",
+      "score": 0.9997803568840027,
+      "margin": 0.9996650836401386,
+      "latency_ms": 3798.802901000272
+    },
+    {
+      "file": "bridge/0005.parquet-1-71.mp4",
+      "group": "unreported",
+      "observed": "horesh",
+      "expected": null,
+      "prediction": null,
+      "candidate": "dream",
+      "score": 0.9981840252876282,
+      "margin": 0.9965133022051305,
+      "latency_ms": 7829.844519998915
+    },
+    {
+      "file": "bridge/0005.parquet-2-56.mp4",
+      "group": "unreported",
+      "observed": "goal",
+      "expected": null,
+      "prediction": null,
+      "candidate": "job",
+      "score": 0.9999983310699463,
+      "margin": 0.9999975126403342,
+      "latency_ms": 8129.595189999236
+    },
+    {
+      "file": "bridge/0006.parquet-1-83.mp4",
+      "group": "unreported",
+      "observed": "hello",
+      "expected": "hello",
+      "prediction": null,
+      "candidate": "monday",
+      "score": 0.9997506737709045,
+      "margin": 0.9996081487188349,
+      "latency_ms": 5348.858510999889
+    },
+    {
+      "file": "bridge/0006.parquet-1-36.mp4",
+      "group": "unreported",
+      "observed": "taanach",
+      "expected": null,
+      "prediction": null,
+      "candidate": "fish",
+      "score": 1.0,
+      "margin": 0.9999999999996712,
+      "latency_ms": 5974.015836000035
+    },
+    {
+      "file": "bridge/0006.parquet-1-93.mp4",
+      "group": "unreported",
+      "observed": "certificate",
+      "expected": null,
+      "prediction": null,
+      "candidate": "brown",
+      "score": 0.9997197985649109,
+      "margin": 0.9994408620405011,
+      "latency_ms": 4143.633499999851
+    },
+    {
+      "file": "bridge/0006.parquet-1-92.mp4",
+      "group": "unreported",
+      "observed": "rock of etam",
+      "expected": null,
+      "prediction": null,
+      "candidate": "technology",
+      "score": 1.0,
+      "margin": 0.999999982434387,
+      "latency_ms": 6232.251011999324
+    },
+    {
+      "file": "bridge/0007.parquet-0-86.mp4",
+      "group": "unreported",
+      "observed": "night",
+      "expected": "night",
+      "prediction": null,
+      "candidate": "child",
+      "score": 0.40326645970344543,
+      "margin": 0.08494627475738525,
+      "latency_ms": 4853.322979999575
+    },
+    {
+      "file": "bridge/0007.parquet-0-34.mp4",
+      "group": "unreported",
+      "observed": "others",
+      "expected": null,
+      "prediction": null,
+      "candidate": "we",
+      "score": 1.0,
+      "margin": 0.9999999977141028,
+      "latency_ms": 4349.586063000061
+    },
+    {
+      "file": "bridge/0007.parquet-0-42.mp4",
+      "group": "unreported",
+      "observed": "axe",
+      "expected": null,
+      "prediction": null,
+      "candidate": "deep",
+      "score": 0.5645290613174438,
+      "margin": 0.12906131148338318,
+      "latency_ms": 10224.124575000133
+    },
+    {
+      "file": "bridge/0007.parquet-0-2.mp4",
+      "group": "unreported",
+      "observed": "late (2)",
+      "expected": null,
+      "prediction": null,
+      "candidate": "pant",
+      "score": 0.9985535740852356,
+      "margin": 0.9973536304896697,
+      "latency_ms": 5155.998975999864
+    }
+  ]
+}

@@ -1,10 +1,13 @@
 import { useState } from 'react'
+import ConversationBuilder from './components/ConversationBuilder'
+import { useApp } from './context/useApp'
 import ConversationTimeline from './components/ConversationTimeline'
 import Header from './components/Header'
 import MainBox from './components/MainBox'
 import ModeSwitch from './components/ModeSwitch'
 
 export default function App() {
+  const { playbackSpeed, setPlaybackSpeed } = useApp()
   const [mode, setMode] = useState('sign')
   return (
     <>
@@ -15,11 +18,23 @@ export default function App() {
           <h1>Indian Sign Language</h1>
           <p>Isolated signs in English, Hindi and Telugu.</p>
         </div>
+        <details className="onboarding">
+          <summary>Getting started</summary>
+          <p>Choose a language and find an example in the dictionary. Use the message builder to edit and speak text. To try recognition, enable an experiment, show one sign, and confirm or correct the result before it enters your draft.</p>
+        </details>
         <ModeSwitch mode={mode} setMode={setMode} />
         <MainBox mode={mode} />
+        <ConversationBuilder />
         <ConversationTimeline />
         <details className="privacy">
-          <summary>Privacy and device support</summary>
+          <summary>Settings, privacy and device support</summary>
+          <label className="stack">Default playback speed
+            <select value={playbackSpeed} onChange={event => setPlaybackSpeed(Number(event.target.value))}>
+              <option value={1}>1×</option>
+              <option value={.75}>0.75×</option>
+              <option value={.5}>0.5×</option>
+            </select>
+          </label>
           <p>On-device recognition processes camera frames in this browser. Conversation history stays in memory until you clear it or close the page.</p>
           {import.meta.env.VITE_ENABLE_SERVER_RECOGNITION === '1' && (
             <p>The optional server experiment receives short videos after you enable it and consent. The SignConnect service processes videos in memory and discards them after inference. Only use a deployment you trust.</p>

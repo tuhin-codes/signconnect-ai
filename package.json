@@ -1,7 +1,7 @@
 {
   "name": "signconnect",
   "private": true,
-  "version": "2.7.0",
+  "version": "3.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "predev": "node scripts/prepare-assets.mjs",
     "prebuild": "node scripts/prepare-assets.mjs",
-    "test": "node --test tests/*.test.js"
+    "test": "node --test tests/*.test.js",
+    "start": "node scripts/start.mjs"
   },
   "dependencies": {
     "@mediapipe/tasks-vision": "0.10.21",

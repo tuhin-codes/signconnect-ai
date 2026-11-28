@@ -8,7 +8,7 @@ SignConnect used a subset of the data to train the included classifier. The 44 A
 
 ### INCLUDE recordings
 
-Sridhar et al. (2020), INCLUDE, AI4Bharat. [Dataset record](https://zenodo.org/records/4010759) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). SignConnect resized and re-encoded six additional glosses and an alternate Hello example, discarding audio and original container metadata. Exact member names and hashes appear in `docs/playback-provenance-v27.json` in the source archive.
+Sridhar et al. (2020), INCLUDE, AI4Bharat. [Dataset record](https://zenodo.org/records/4010759) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). SignConnect resized and re-encoded 59 INCLUDE glosses and an alternate Hello example, discarding audio and original container metadata. V3.0’s 53 additional examples are listed by archive member and original and encoded hashes in `src/sign/library-v30.json`. Exact member names and hashes appear in `docs/playback-provenance-v27.json` in the source archive.
 
 The playback labels follow the publishers' glosses. These recordings illustrate isolated signs.
 

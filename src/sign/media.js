@@ -1,27 +1,6 @@
 import { createTracker } from './tracker.js'
 import { sampleInterval } from './temporal.js'
 
-export function speak(text, locale, onError) {
-  const synth = globalThis.speechSynthesis
-  const available = synth?.getVoices().filter(voice => voice.localService) ?? []
-  const prefix = locale.split('-')[0].toLowerCase()
-  const voice = available.find(voice => voice.lang.toLowerCase() === locale.toLowerCase()) ??
-    available.find(voice => voice.lang.toLowerCase().split(/[-_]/)[0] === prefix)
-  if (!voice || !globalThis.SpeechSynthesisUtterance) {
-    onError('No local voice is available for this language. Install a voice in your device settings.')
-    return false
-  }
-  const utterance = new SpeechSynthesisUtterance(text)
-  utterance.voice = voice
-  utterance.lang = voice.lang
-  utterance.onerror = ({ error }) => {
-    if (error !== 'canceled' && error !== 'interrupted') onError('The selected voice could not play.')
-  }
-  synth.cancel()
-  synth.speak(utterance)
-  return true
-}
-
 function videoEvent(video, event, signal, change) {
   return new Promise((resolve, reject) => {
     if (signal.aborted) {

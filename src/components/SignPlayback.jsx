@@ -2,19 +2,19 @@ import { lazy, Suspense, useRef, useState } from 'react'
 import { useApp } from '../context/useApp'
 import { catalog, labelFor, languages, planSigns } from '../sign/catalog'
 import { recordedSigns, recordingUrl } from '../sign/recordings'
+import SignLibrary from './SignLibrary'
 
 const AvatarPlayer = import.meta.env.VITE_ENABLE_AVATAR_PREVIEW === '1'
   ? lazy(() => import('./Avatar/AvatarPlayer')) : null
 const avatarSigns = new Set(Object.keys(catalog).filter(sign => catalog[sign][3]))
 
 export default function SignPlayback({ text, setText, source, children }) {
-  const { language, addToTimeline } = useApp()
+  const { language, addToTimeline, playbackSpeed: speed, setPlaybackSpeed: setSpeed } = useApp()
   const video = useRef(null)
   const [output, setOutput] = useState('recording')
   const [job, setJob] = useState(null)
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
-  const [speed, setSpeed] = useState(1)
   const [error, setError] = useState('')
   const [finished, setFinished] = useState(false)
   const [allowPartial, setAllowPartial] = useState(false)
@@ -103,7 +103,12 @@ export default function SignPlayback({ text, setText, source, children }) {
       </form>
       <details className="vocabulary">
         <summary>Supported words</summary>
-        <p lang={language}>{[...available].map(key => labelFor(key, language)).join(' · ')}</p>
+        {output === 'recording'
+          ? <SignLibrary onUse={label => {
+            setJob(null)
+            setText(`${text.trim()} ${label}`.trim().slice(0, 300))
+          }} />
+          : <p lang={language}>{[...available].map(key => labelFor(key, language)).join(' · ')}</p>}
       </details>
       {output === 'recording' && (
         <details className="vocabulary" onToggle={event => {

@@ -1,0 +1,54 @@
+# ID	Publisher folder	English	Hindi	Telugu	Category
+HOSPITAL	Places/30. Hospital	Hospital	अस्पताल	ఆసుపత్రి	Places
+SCHOOL	Places/24. School	School	स्कूल|विद्यालय	పాఠశాల|బడి	Places
+OFFICE	Places/25. Office	Office	दफ़्तर|कार्यालय	కార్యాలయం	Places
+LIBRARY	Places/29. Library	Library	पुस्तकालय	గ్రంథాలయం	Places
+PARK	Places/27. Park	Park	उद्यान|पार्क	ఉద్యానవనం|పార్కు	Places
+MARKET	Places/32. Market	Market	बाज़ार|बाजार	మార్కెట్	Places
+HOUSE	Places/19. House	House|Home	घर	ఇల్లు	Places
+BANK	Places/35. Bank	Bank	बैंक	బ్యాంకు	Places
+RESTAURANT	Places/22. Restaurant	Restaurant	रेस्तराँ	రెస్టారెంట్	Places
+INDIA	Places/33. India	India	भारत	భారతదేశం	Places
+DOCTOR	Jobs/87. Doctor	Doctor	डॉक्टर|चिकित्सक	డాక్టర్|వైద్యుడు	People
+PATIENT	Jobs/88. Patient	Patient	मरीज़|रोगी	రోగి	People
+POLICE	Jobs/92. Police	Police	पुलिस	పోలీసు	People
+SISTER	People/67. Sister	Sister	बहन	అక్క|చెల్లి|సోదరి	People
+FAMILY	People/68. Family	Family	परिवार	కుటుంబం	People
+BABY	People/63. Baby	Baby	शिशु|नन्हा बच्चा	శిశువు	People
+CHILD	People/79. Child	Child	बच्चा	చిన్నారి	People
+TABLE	Home/24. Table	Table	मेज़|मेज	బల్ల	Objects
+CHAIR	Home/25. Chair	Chair	कुर्सी	కుర్చీ	Objects
+DOOR	Home/29. Door	Door	दरवाज़ा|दरवाजा	తలుపు	Objects
+WINDOW	Home/28. Window	Window	खिड़की	కిటికీ	Objects
+BOOK	Home/37. Book	Book	किताब|पुस्तक	పుస్తకం	Objects
+PENCIL	Home/33. Pencil	Pencil	पेंसिल	పెన్సిల్	Objects
+SOAP	Home/36. Soap	Soap	साबुन	సబ్బు	Objects
+BAG	Home/45. Bag	Bag	बैग|थैला	సంచి|బ్యాగు	Objects
+KEY	Home/39. Key	Key	चाबी	తాళంచెవి	Objects
+CLOCK	Electronics/51. Clock	Clock	घड़ी	గడియారం	Objects
+CAMERA	Electronics/58. Camera	Camera	कैमरा	కెమెరా	Objects
+COMPUTER	Electronics/55. Computer	Computer	कंप्यूटर	కంప్యూటర్	Objects
+PHONE	Electronics/54. Cell phone	Cell phone|Mobile phone	मोबाइल फ़ोन|मोबाइल फोन	మొబైల్ ఫోన్	Objects
+MEDICINE	Society/3. Medicine	Medicine	दवा	మందు	Everyday
+MONEY	Society/4. Money	Money	पैसे|धन	డబ్బు	Everyday
+EXERCISE	Society/18. Exercise	Exercise	व्यायाम	వ్యాయామం	Everyday
+CAR	Means_of_Transportation/11. Car	Car	कार	కారు	Travel
+TRAIN	Means_of_Transportation/9. Train	Train	रेलगाड़ी|ट्रेन	రైలు	Travel
+BUS	Means_of_Transportation/14. Bus	Bus	बस	బస్సు	Travel
+BICYCLE	Means_of_Transportation/13. Bicycle	Bicycle	साइकिल	సైకిలు	Travel
+PLANE	Means_of_Transportation/10. Plane	Plane|Airplane	हवाई जहाज़|विमान	విమానం	Travel
+BLUE	Colours/49. Blue	Blue	नीला|नीली	నీలం	Colours
+GREEN	Colours/48. Green	Green	हरा|हरी	ఆకుపచ్చ	Colours
+RED	Colours/47. Red	Red	लाल	ఎరుపు	Colours
+YELLOW	Colours/50. Yellow	Yellow	पीला|पीली	పసుపు రంగు	Colours
+WHITE	Colours/55. White	White	सफ़ेद|सफेद	తెలుపు	Colours
+HAPPY	Adjectives/3. happy	Happy	खुश|प्रसन्न	సంతోషం	Everyday
+SAD	Adjectives/4. sad	Sad	उदास	విచారం	Everyday
+CLEAN	Adjectives/29. clean	Clean	साफ़|साफ	శుభ్రం	Everyday
+SICK	Adjectives/98. sick	Sick	बीमार	అనారోగ్యం	Everyday
+MONDAY	Days_and_Time/67. Monday	Monday	सोमवार	సోమవారం	Time
+FRIDAY	Days_and_Time/71. Friday	Friday	शुक्रवार	శుక్రవారం	Time
+WEEK	Days_and_Time/76. Week	Week	सप्ताह|हफ़्ता	వారం	Time
+TIME	Days_and_Time/86. Time	Time	समय|वक़्त	సమయం	Time
+SUMMER	Seasons/61. Summer	Summer	गर्मी का मौसम|ग्रीष्म ऋतु	వేసవి కాలం|వేసవి	Time
+WINTER	Seasons/63. Winter	Winter	सर्दी का मौसम|शीत ऋतु	చలికాలం	Time

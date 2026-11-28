@@ -22,10 +22,10 @@ test('the selected display vocabulary limits the available output', () => {
     { signs: ['THANKS'], unknown: ['Yes'] })
 })
 
-test('recorded library covers 50 glosses with playable files and localized aliases', async () => {
+test('recorded library covers 103 glosses with playable files and localized aliases', async () => {
   const { recordedSigns } = await import('../src/sign/recordings.js')
   const { stat } = await import('node:fs/promises')
-  assert.equal(recordedSigns.size, 50)
+  assert.equal(recordedSigns.size, 103)
   assert.deepEqual(planSigns('शुभ रात्रि रात', 'hi-IN', recordedSigns), { signs: ['GOODNIGHT', 'NIGHT'], unknown: [] })
   for (const sign of recordedSigns) {
     const file = await stat(new URL(`../public/signs/${sign}.mp4`, import.meta.url))
@@ -42,4 +42,15 @@ test('server labels preserve English fallback language and localize mapped gloss
   assert.deepEqual(formatBackendLabel('3.Fish', 'hi-IN'), { text: 'मछली', locale: 'hi-IN' })
   assert.deepEqual(formatBackendLabel('89.Waiter', 'hi-IN'), { text: 'Waiter', locale: 'en-IN' })
   assert.deepEqual(formatBackendLabel('85.Night', 'hi-IN'), { text: 'रात', locale: 'hi-IN' })
+})
+
+test('dictionary finds publisher recordings by localized alias and category', async () => {
+  const { searchLibrary, library } = await import('../src/sign/library.js')
+  assert.equal(library.length, 103)
+  for (const query of ['hospital', 'अस्पताल', 'ఆసుపత్రి']) {
+    assert.deepEqual(searchLibrary(query, 'Places', 'en-IN').map(entry => entry.id), ['HOSPITAL'])
+  }
+  assert.deepEqual(searchLibrary('hospital', 'Objects', 'en-IN'), [])
+  assert.deepEqual(planSigns('डॉक्टर बस', 'hi-IN', new Set(library.map(item => item.id))),
+    { signs: ['DOCTOR', 'BUS'], unknown: [] })
 })
