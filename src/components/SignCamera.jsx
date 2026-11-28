@@ -1,11 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { useApp } from '../context/useApp'
 import { labelFor, languages } from '../sign/catalog'
-import { frameFeatures, loadModel, predict } from '../sign/inference'
-import { createHands, loadHands, speak, trackRecording } from '../sign/media'
+import { classifySamples, sampleInterval, validateTemporalModel } from '../sign/temporal'
+import { speak, trackRecording } from '../sign/media'
+import { createTracker } from '../sign/tracker'
 import { liveRecognizer } from '../sign/live'
-
-const samplingInterval = 1000 / 12
 
 function cameraError(error) {
   switch (error.name) {
@@ -42,13 +41,13 @@ export default function SignCamera() {
 
   useEffect(() => {
     const controller = new AbortController()
-    fetch(`${import.meta.env.BASE_URL}models/isl.json`, { signal: controller.signal })
+    fetch(`${import.meta.env.BASE_URL}models/isl-v24.json`, { signal: controller.signal })
       .then(response => {
         if (!response.ok) throw new Error('Missing recognition model')
         return response.json()
       })
       .then(value => {
-        setModel(loadModel(value))
+        setModel(validateTemporalModel(value))
         setStatus('Camera is off.')
       })
       .catch(() => {
@@ -63,11 +62,10 @@ export default function SignCamera() {
     let disposed = false
     let tracker
     let stream
-    let pending
     let frameId
-    let lastSample = 0
-    let lastVideoTime = -1
-    let detect = liveRecognizer(model)
+    let lastSample = -Infinity
+    let wasLive = false
+    const detect = liveRecognizer(model)
 
     function stopOnHide() {
       if (document.visibilityState === 'hidden') {
@@ -79,34 +77,48 @@ export default function SignCamera() {
     }
     document.addEventListener('visibilitychange', stopOnHide)
 
-    async function run(now) {
+    const videoCallbacks = typeof preview.requestVideoFrameCallback === 'function'
+    function schedule() {
+      frameId = videoCallbacks
+        ? preview.requestVideoFrameCallback((now, metadata) => run(now, metadata.mediaTime * 1000))
+        : requestAnimationFrame(now => run(now, preview.currentTime * 1000))
+    }
+
+    function run(now, mediaTime) {
       if (disposed) return
-      const shouldTrack = recording.current || (autoMode.current && !reviewPending.current)
-      if (shouldTrack && preview.readyState >= 2 && now - lastSample >= samplingInterval && preview.currentTime !== lastVideoTime) {
-        lastVideoTime = preview.currentTime
-        lastSample = now
-        try {
-          pending = tracker.send({ image: preview })
-          await pending
-        } catch {
-          if (!disposed) {
-            setEnabled(false)
-            setReady(false)
-            setCapturing(false)
-            setStatus('Hand tracking stopped. Restart the camera to try again.')
-          }
-          return
-        }
+      const live = autoMode.current && !reviewPending.current
+      if (live !== wasLive) {
+        detect.reset()
+        wasLive = live
       }
-      if (disposed) return
-      if (recording.current && (recording.current.finish || now >= recording.current.deadline)) finishCapture()
-      frameId = requestAnimationFrame(run)
+      try {
+        if ((recording.current || live) && preview.readyState >= 2 && mediaTime - lastSample >= sampleInterval - 3) {
+          const sample = tracker.observe(preview, Math.round(mediaTime))
+          lastSample = mediaTime
+          if (recording.current) recording.current.frames.push(sample)
+          else if (live) {
+            const suggestion = detect.observe(sample)
+            if (suggestion) showSuggestion(suggestion)
+          }
+        }
+        if (recording.current && (recording.current.finish || now >= recording.current.deadline)) finishCapture()
+        schedule()
+      } catch {
+        setEnabled(false)
+        setReady(false)
+        setCapturing(false)
+        setStatus('Hand tracking stopped. Restart the camera to try again.')
+      }
     }
 
     async function open() {
       try {
-        const Hands = await loadHands()
-        if (disposed) return
+        const openedTracker = await createTracker()
+        if (disposed) {
+          openedTracker.close()
+          return
+        }
+        tracker = openedTracker
         stream = await navigator.mediaDevices.getUserMedia({
           audio: false,
           video: { facingMode: 'user', width: { ideal: 640 }, height: { ideal: 480 } },
@@ -126,26 +138,9 @@ export default function SignCamera() {
         preview.srcObject = stream
         await preview.play()
         if (disposed) return
-        tracker = createHands(Hands)
-        tracker.onResults(data => {
-          if (disposed) return
-          if (!recording.current && (!autoMode.current || reviewPending.current)) return
-          const frame = frameFeatures(data.multiHandLandmarks, data.multiHandedness,
-            preview.videoWidth / preview.videoHeight)
-          if (recording.current) {
-            recording.current.frames.push(frame)
-          } else {
-            const suggestion = detect(performance.now(), frame)
-            if (suggestion) showSuggestion(suggestion)
-          }
-        })
-        // Warm the runtime and surface initialization errors before enabling capture.
-        pending = tracker.send({ image: preview })
-        await pending
-        if (disposed) return
         setReady(true)
         setStatus('Camera ready. Start a capture, then sign one word.')
-        frameId = requestAnimationFrame(run)
+        schedule()
       } catch (error) {
         if (disposed) return
         setEnabled(false)
@@ -154,10 +149,10 @@ export default function SignCamera() {
     }
 
     function finishCapture() {
-      const prediction = predict(recording.current.frames, model)
+      const prediction = classifySamples(recording.current.frames, model)
       recording.current = null
       setCapturing(false)
-      detect = liveRecognizer(model)
+      detect.reset()
       showSuggestion(prediction)
     }
 
@@ -174,10 +169,11 @@ export default function SignCamera() {
       disposed = true
       document.removeEventListener('visibilitychange', stopOnHide)
       recording.current = null
-      cancelAnimationFrame(frameId)
+      if (videoCallbacks) preview.cancelVideoFrameCallback(frameId)
+      else cancelAnimationFrame(frameId)
       stream?.getTracks().forEach(track => track.stop())
       preview.srcObject = null
-      Promise.resolve(pending).catch(() => {}).then(() => tracker?.close()).catch(() => {})
+      tracker?.close()
       globalThis.speechSynthesis?.cancel()
     }
   }, [enabled, model])
@@ -213,9 +209,9 @@ export default function SignCamera() {
     setConfirmed(false)
     setStatus('Reading the local clip…')
     try {
-      const frames = await trackRecording(file, controller.signal, frameFeatures)
+      const frames = await trackRecording(file, controller.signal)
       if (controller.signal.aborted) return
-      const prediction = predict(frames, model)
+      const prediction = classifySamples(frames, model)
       setResult(prediction)
       setStatus(prediction ? 'Review the suggested sign.' : 'No confident match. Try one supported sign.')
     } catch (error) {
@@ -239,7 +235,7 @@ export default function SignCamera() {
   return (
     <div>
       <h2>Sign to text & speech</h2>
-      <p className="muted">Keep your hands and upper body visible. Sign one word per capture and check the suggestion before sharing it.</p>
+      <p className="muted">This pilot recognizes eight signs. Keep your hands and upper body visible, sign one word at a time, and check every suggestion before sharing it.</p>
       <div className="preview">
         <video ref={video} aria-label="Live camera preview" muted playsInline hidden={!enabled} />
         {!enabled && <span>Camera off</span>}

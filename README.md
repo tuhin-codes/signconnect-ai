@@ -1,10 +1,10 @@
-# SignConnect 2.3 pilot
+# SignConnect 2.4 pilot
 
-SignConnect supports eight isolated Indian Sign Language signs through a browser-based camera, text and voice workspace. It continues the uploaded SignConnect 2.2 React/Vite project and keeps its Three.js avatar assets for private preview.
+SignConnect supports eight isolated Indian Sign Language signs through a browser-based camera, text and voice workspace. It continues the tagged SignConnect 2.3.0 React/Vite build and keeps its Three.js avatar assets for private preview.
 
 ## Run and verify
 
-Requirements are Node.js 22.12 or newer and npm. An HTTPS origin is required for device access outside localhost. The default web build needs no service keys or backend.
+Requirements are Node.js 22.12 or newer and npm. An HTTPS origin is required for device access outside localhost. The default web build needs no service keys or backend. Its build checks a pinned Google Hand Landmarker asset, downloading it if the local copy is absent.
 
 ```bash
 npm ci
@@ -49,8 +49,8 @@ Browser speech support varies by device, language and installed OS voices. SignC
 
 ## Source and evidence
 
-- [Engineering audit and verification](docs/release.md)
-- [Model evaluation and reproducibility](docs/evaluation.md)
+- [2.4 engineering audit and verification](docs/release-v24.md)
+- [2.4 model evaluation and reproduction](docs/evaluation-v24.md)
 - [Dataset and asset attribution](public/ATTRIBUTION.md)
-- [Machine-readable evaluation](docs/model-evaluation.json)
-- [Browser model weights](public/models/isl.json)
+- [Machine-readable 2.4 evaluation](docs/evaluation-v24.json)
+- [Browser model weights](public/models/isl-v24.json)

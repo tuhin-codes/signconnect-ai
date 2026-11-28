@@ -1,0 +1,2821 @@
+{
+  "provenance": "Amrita SLR v1 DOI 10.17632/dtg9s785v8.1",
+  "counts": {
+    "train": {
+      "BACKGROUND": 105,
+      "NIGHT": 5,
+      "SORRY": 8,
+      "STOP": 8,
+      "STUDY": 7,
+      "THANKS": 8,
+      "TODAY": 8,
+      "WELCOME": 8,
+      "HELLO": 9
+    },
+    "validation": {
+      "BACKGROUND": 21,
+      "NIGHT": 3,
+      "SORRY": 3,
+      "STOP": 3,
+      "STUDY": 3,
+      "THANKS": 3,
+      "TODAY": 3,
+      "WELCOME": 3,
+      "HELLO": 3
+    },
+    "test": {
+      "NIGHT": 6,
+      "BACKGROUND": 76,
+      "SORRY": 6,
+      "STOP": 6,
+      "STUDY": 6,
+      "THANKS": 6,
+      "TODAY": 6,
+      "WELCOME": 6,
+      "HELLO": 3
+    }
+  },
+  "groups": {
+    "train": [
+      "camera-0403",
+      "nachiketh",
+      "space-dash",
+      "uppercase"
+    ],
+    "validation": [
+      "manideep"
+    ],
+    "test": [
+      "krishnaraj",
+      "mov"
+    ]
+  },
+  "model_selection": "Calibration only. Held-out cohorts never used to fit weights or choose thresholds.",
+  "candidates": [
+    {
+      "modality": "hand",
+      "representation": "pooled",
+      "architecture": "linear",
+      "anchor": 0.35,
+      "score": 0.7999999999999999,
+      "margin": 0.32,
+      "temperature": 1,
+      "validation": {
+        "known_total": 24,
+        "known_correct": 14,
+        "known_accuracy": 0.5833333333333334,
+        "known_abstentions": 10,
+        "known_abstention_rate": 0.4166666666666667,
+        "known_macro_f1": 0.6196428571428572,
+        "unsupported_total": 21,
+        "unsupported_false_accepts": 1,
+        "unsupported_false_acceptance_rate": 0.047619047619047616,
+        "per_class": {
+          "HELLO": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "NIGHT": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "SORRY": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "STOP": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "STUDY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "THANKS": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "TODAY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "WELCOME": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          }
+        },
+        "confusion_labels": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "SORRY",
+          "STOP",
+          "STUDY",
+          "THANKS",
+          "TODAY",
+          "WELCOME",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            20
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "latency": {
+        "p50_ms": 0.5735630002163816,
+        "p95_ms": 0.7696729998315275
+      }
+    },
+    {
+      "modality": "hand",
+      "representation": "temporal",
+      "architecture": "linear",
+      "anchor": 0,
+      "score": 0.8999999999999999,
+      "margin": 0.32,
+      "temperature": 1.6,
+      "validation": {
+        "known_total": 24,
+        "known_correct": 4,
+        "known_accuracy": 0.16666666666666666,
+        "known_abstentions": 20,
+        "known_abstention_rate": 0.8333333333333334,
+        "known_macro_f1": 0.16964285714285715,
+        "unsupported_total": 21,
+        "unsupported_false_accepts": 1,
+        "unsupported_false_acceptance_rate": 0.047619047619047616,
+        "per_class": {
+          "HELLO": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "NIGHT": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "SORRY": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "STOP": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "STUDY": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "THANKS": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "TODAY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "WELCOME": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          }
+        },
+        "confusion_labels": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "SORRY",
+          "STOP",
+          "STUDY",
+          "THANKS",
+          "TODAY",
+          "WELCOME",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            20
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "latency": {
+        "p50_ms": 0.5741249997299747,
+        "p95_ms": 0.7611730000462555
+      }
+    },
+    {
+      "modality": "hand",
+      "representation": "temporal",
+      "architecture": "linear",
+      "anchor": 0.35,
+      "score": 0.8999999999999999,
+      "margin": 0.32,
+      "temperature": 1.6,
+      "validation": {
+        "known_total": 24,
+        "known_correct": 4,
+        "known_accuracy": 0.16666666666666666,
+        "known_abstentions": 20,
+        "known_abstention_rate": 0.8333333333333334,
+        "known_macro_f1": 0.16964285714285715,
+        "unsupported_total": 21,
+        "unsupported_false_accepts": 1,
+        "unsupported_false_acceptance_rate": 0.047619047619047616,
+        "per_class": {
+          "HELLO": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "NIGHT": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "SORRY": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "STOP": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "STUDY": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "THANKS": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "TODAY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "WELCOME": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          }
+        },
+        "confusion_labels": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "SORRY",
+          "STOP",
+          "STUDY",
+          "THANKS",
+          "TODAY",
+          "WELCOME",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            20
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "latency": {
+        "p50_ms": 0.6008340001244505,
+        "p95_ms": 0.7890644003055057
+      }
+    },
+    {
+      "modality": "hand",
+      "representation": "temporal",
+      "architecture": "mlp",
+      "anchor": 0,
+      "score": 0.85,
+      "margin": 0.32,
+      "temperature": 1.6,
+      "validation": {
+        "known_total": 24,
+        "known_correct": 14,
+        "known_accuracy": 0.5833333333333334,
+        "known_abstentions": 9,
+        "known_abstention_rate": 0.375,
+        "known_macro_f1": 0.6446428571428571,
+        "unsupported_total": 21,
+        "unsupported_false_accepts": 1,
+        "unsupported_false_acceptance_rate": 0.047619047619047616,
+        "per_class": {
+          "HELLO": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "NIGHT": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "SORRY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "STOP": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "STUDY": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "THANKS": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "TODAY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "WELCOME": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          }
+        },
+        "confusion_labels": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "SORRY",
+          "STOP",
+          "STUDY",
+          "THANKS",
+          "TODAY",
+          "WELCOME",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            20
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "latency": {
+        "p50_ms": 0.9149719999186345,
+        "p95_ms": 1.2628090002181125
+      }
+    },
+    {
+      "modality": "hand",
+      "representation": "temporal",
+      "architecture": "mlp",
+      "anchor": 0.35,
+      "score": 0.75,
+      "margin": 0.32,
+      "temperature": 1.6,
+      "validation": {
+        "known_total": 24,
+        "known_correct": 17,
+        "known_accuracy": 0.7083333333333334,
+        "known_abstentions": 5,
+        "known_abstention_rate": 0.20833333333333334,
+        "known_macro_f1": 0.7113095238095237,
+        "unsupported_total": 21,
+        "unsupported_false_accepts": 1,
+        "unsupported_false_acceptance_rate": 0.047619047619047616,
+        "per_class": {
+          "HELLO": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "NIGHT": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "SORRY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "STOP": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "STUDY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "THANKS": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "TODAY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "WELCOME": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          }
+        },
+        "confusion_labels": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "SORRY",
+          "STOP",
+          "STUDY",
+          "THANKS",
+          "TODAY",
+          "WELCOME",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            20
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "latency": {
+        "p50_ms": 0.6206439998095448,
+        "p95_ms": 0.7943183997667802
+      }
+    },
+    {
+      "modality": "hand",
+      "representation": "temporal",
+      "architecture": "rbf",
+      "anchor": 0,
+      "score": 0.4,
+      "margin": 0.04,
+      "temperature": 1.25,
+      "validation": {
+        "known_total": 24,
+        "known_correct": 12,
+        "known_accuracy": 0.5,
+        "known_abstentions": 12,
+        "known_abstention_rate": 0.5,
+        "known_macro_f1": 0.5625,
+        "unsupported_total": 21,
+        "unsupported_false_accepts": 1,
+        "unsupported_false_acceptance_rate": 0.047619047619047616,
+        "per_class": {
+          "HELLO": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "NIGHT": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "SORRY": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "STOP": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "STUDY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "THANKS": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "TODAY": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "WELCOME": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          }
+        },
+        "confusion_labels": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "SORRY",
+          "STOP",
+          "STUDY",
+          "THANKS",
+          "TODAY",
+          "WELCOME",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "latency": {
+        "p50_ms": 0.8470509997096087,
+        "p95_ms": 1.7647350001425364
+      }
+    },
+    {
+      "modality": "hand",
+      "representation": "temporal",
+      "architecture": "rbf",
+      "anchor": 0.35,
+      "score": 0.4,
+      "margin": 0.04,
+      "temperature": 1.25,
+      "validation": {
+        "known_total": 24,
+        "known_correct": 12,
+        "known_accuracy": 0.5,
+        "known_abstentions": 12,
+        "known_abstention_rate": 0.5,
+        "known_macro_f1": 0.5625,
+        "unsupported_total": 21,
+        "unsupported_false_accepts": 1,
+        "unsupported_false_acceptance_rate": 0.047619047619047616,
+        "per_class": {
+          "HELLO": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "NIGHT": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "SORRY": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "STOP": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "STUDY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "THANKS": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "TODAY": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "WELCOME": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          }
+        },
+        "confusion_labels": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "SORRY",
+          "STOP",
+          "STUDY",
+          "THANKS",
+          "TODAY",
+          "WELCOME",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "latency": {
+        "p50_ms": 0.8423029998994025,
+        "p95_ms": 1.1130187997878236
+      }
+    },
+    {
+      "modality": "holistic-hand",
+      "representation": "temporal",
+      "architecture": "linear",
+      "anchor": 0.35,
+      "score": 0.85,
+      "margin": 0.32,
+      "temperature": 1.25,
+      "validation": {
+        "known_total": 24,
+        "known_correct": 14,
+        "known_accuracy": 0.5833333333333334,
+        "known_abstentions": 10,
+        "known_abstention_rate": 0.4166666666666667,
+        "known_macro_f1": 0.6571428571428571,
+        "unsupported_total": 21,
+        "unsupported_false_accepts": 1,
+        "unsupported_false_acceptance_rate": 0.047619047619047616,
+        "per_class": {
+          "HELLO": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "NIGHT": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "SORRY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "STOP": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "STUDY": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "THANKS": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "TODAY": {
+            "correct": 3,
+            "total": 3,
+            "recall": 1.0
+          },
+          "WELCOME": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          }
+        },
+        "confusion_labels": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "SORRY",
+          "STOP",
+          "STUDY",
+          "THANKS",
+          "TODAY",
+          "WELCOME",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            20
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "latency": {
+        "p50_ms": 0.5672649999723944,
+        "p95_ms": 0.9022487997754066
+      }
+    },
+    {
+      "modality": "pose",
+      "representation": "temporal",
+      "architecture": "linear",
+      "anchor": 0.35,
+      "score": 0.95,
+      "margin": 0.32,
+      "temperature": 1.25,
+      "validation": {
+        "known_total": 24,
+        "known_correct": 6,
+        "known_accuracy": 0.25,
+        "known_abstentions": 18,
+        "known_abstention_rate": 0.75,
+        "known_macro_f1": 0.3333333333333333,
+        "unsupported_total": 21,
+        "unsupported_false_accepts": 1,
+        "unsupported_false_acceptance_rate": 0.047619047619047616,
+        "per_class": {
+          "HELLO": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "NIGHT": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "SORRY": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "STOP": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "STUDY": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "THANKS": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "TODAY": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "WELCOME": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          }
+        },
+        "confusion_labels": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "SORRY",
+          "STOP",
+          "STUDY",
+          "THANKS",
+          "TODAY",
+          "WELCOME",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            20
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "latency": {
+        "p50_ms": 1.2422780000633793,
+        "p95_ms": 1.4623540001593938
+      }
+    },
+    {
+      "modality": "face",
+      "representation": "temporal",
+      "architecture": "linear",
+      "anchor": 0.35,
+      "score": 0.95,
+      "margin": 0.32,
+      "temperature": 1.25,
+      "validation": {
+        "known_total": 24,
+        "known_correct": 9,
+        "known_accuracy": 0.375,
+        "known_abstentions": 15,
+        "known_abstention_rate": 0.625,
+        "known_macro_f1": 0.4708333333333333,
+        "unsupported_total": 21,
+        "unsupported_false_accepts": 1,
+        "unsupported_false_acceptance_rate": 0.047619047619047616,
+        "per_class": {
+          "HELLO": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "NIGHT": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "SORRY": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          },
+          "STOP": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "STUDY": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0
+          },
+          "THANKS": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "TODAY": {
+            "correct": 2,
+            "total": 3,
+            "recall": 0.6666666666666666
+          },
+          "WELCOME": {
+            "correct": 1,
+            "total": 3,
+            "recall": 0.3333333333333333
+          }
+        },
+        "confusion_labels": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "SORRY",
+          "STOP",
+          "STUDY",
+          "THANKS",
+          "TODAY",
+          "WELCOME",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            20
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "latency": {
+        "p50_ms": 0.8987290002551163,
+        "p95_ms": 1.194264399964595
+      }
+    }
+  ],
+  "selected": {
+    "modality": "hand",
+    "representation": "temporal",
+    "architecture": "mlp",
+    "anchor": 0.35,
+    "score": 0.75,
+    "margin": 0.32,
+    "temperature": 1.6,
+    "validation": {
+      "known_total": 24,
+      "known_correct": 17,
+      "known_accuracy": 0.7083333333333334,
+      "known_abstentions": 5,
+      "known_abstention_rate": 0.20833333333333334,
+      "known_macro_f1": 0.7113095238095237,
+      "unsupported_total": 21,
+      "unsupported_false_accepts": 1,
+      "unsupported_false_acceptance_rate": 0.047619047619047616,
+      "per_class": {
+        "HELLO": {
+          "correct": 1,
+          "total": 3,
+          "recall": 0.3333333333333333
+        },
+        "NIGHT": {
+          "correct": 3,
+          "total": 3,
+          "recall": 1.0
+        },
+        "SORRY": {
+          "correct": 3,
+          "total": 3,
+          "recall": 1.0
+        },
+        "STOP": {
+          "correct": 0,
+          "total": 3,
+          "recall": 0.0
+        },
+        "STUDY": {
+          "correct": 3,
+          "total": 3,
+          "recall": 1.0
+        },
+        "THANKS": {
+          "correct": 2,
+          "total": 3,
+          "recall": 0.6666666666666666
+        },
+        "TODAY": {
+          "correct": 3,
+          "total": 3,
+          "recall": 1.0
+        },
+        "WELCOME": {
+          "correct": 2,
+          "total": 3,
+          "recall": 0.6666666666666666
+        }
+      },
+      "confusion_labels": [
+        "BACKGROUND",
+        "HELLO",
+        "NIGHT",
+        "SORRY",
+        "STOP",
+        "STUDY",
+        "THANKS",
+        "TODAY",
+        "WELCOME",
+        "ABSTAIN"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          20
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "latency": {
+      "p50_ms": 0.6206439998095448,
+      "p95_ms": 0.7943183997667802
+    }
+  },
+  "holdout": {
+    "known_total": 45,
+    "known_correct": 26,
+    "known_accuracy": 0.5777777777777777,
+    "known_abstentions": 19,
+    "known_abstention_rate": 0.4222222222222222,
+    "known_macro_f1": 0.5723755411255411,
+    "unsupported_total": 76,
+    "unsupported_false_accepts": 26,
+    "unsupported_false_acceptance_rate": 0.34210526315789475,
+    "per_class": {
+      "HELLO": {
+        "correct": 1,
+        "total": 3,
+        "recall": 0.3333333333333333
+      },
+      "NIGHT": {
+        "correct": 3,
+        "total": 6,
+        "recall": 0.5
+      },
+      "SORRY": {
+        "correct": 5,
+        "total": 6,
+        "recall": 0.8333333333333334
+      },
+      "STOP": {
+        "correct": 2,
+        "total": 6,
+        "recall": 0.3333333333333333
+      },
+      "STUDY": {
+        "correct": 3,
+        "total": 6,
+        "recall": 0.5
+      },
+      "THANKS": {
+        "correct": 4,
+        "total": 6,
+        "recall": 0.6666666666666666
+      },
+      "TODAY": {
+        "correct": 4,
+        "total": 6,
+        "recall": 0.6666666666666666
+      },
+      "WELCOME": {
+        "correct": 4,
+        "total": 6,
+        "recall": 0.6666666666666666
+      }
+    },
+    "confusion_labels": [
+      "BACKGROUND",
+      "HELLO",
+      "NIGHT",
+      "SORRY",
+      "STOP",
+      "STUDY",
+      "THANKS",
+      "TODAY",
+      "WELCOME",
+      "ABSTAIN"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        1,
+        8,
+        0,
+        4,
+        12,
+        1,
+        50
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "latency": {
+    "p50_ms": 0.6877739997435128,
+    "p95_ms": 1.246786000137945
+  },
+  "legacy": {
+    "known_total": 45,
+    "known_correct": 26,
+    "known_accuracy": 0.5777777777777777,
+    "known_abstentions": 19,
+    "known_abstention_rate": 0.4222222222222222,
+    "known_macro_f1": 0.6215274921157274,
+    "unsupported_total": 36,
+    "unsupported_false_accepts": 14,
+    "unsupported_false_acceptance_rate": 0.3888888888888889,
+    "per_class": {
+      "HELLO": {
+        "correct": 1,
+        "total": 3,
+        "recall": 0.3333333333333333
+      },
+      "NIGHT": {
+        "correct": 3,
+        "total": 6,
+        "recall": 0.5
+      },
+      "SORRY": {
+        "correct": 5,
+        "total": 6,
+        "recall": 0.8333333333333334
+      },
+      "STOP": {
+        "correct": 2,
+        "total": 6,
+        "recall": 0.3333333333333333
+      },
+      "STUDY": {
+        "correct": 3,
+        "total": 6,
+        "recall": 0.5
+      },
+      "THANKS": {
+        "correct": 4,
+        "total": 6,
+        "recall": 0.6666666666666666
+      },
+      "TODAY": {
+        "correct": 4,
+        "total": 6,
+        "recall": 0.6666666666666666
+      },
+      "WELCOME": {
+        "correct": 4,
+        "total": 6,
+        "recall": 0.6666666666666666
+      }
+    },
+    "confusion_labels": [
+      "BACKGROUND",
+      "HELLO",
+      "NIGHT",
+      "SORRY",
+      "STOP",
+      "STUDY",
+      "THANKS",
+      "TODAY",
+      "WELCOME",
+      "ABSTAIN"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        0,
+        7,
+        1,
+        22
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "novel-gloss": {
+    "known_total": 0,
+    "known_correct": 0,
+    "known_accuracy": null,
+    "known_abstentions": 0,
+    "known_abstention_rate": null,
+    "known_macro_f1": null,
+    "unsupported_total": 40,
+    "unsupported_false_accepts": 12,
+    "unsupported_false_acceptance_rate": 0.3,
+    "per_class": {
+      "HELLO": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      },
+      "NIGHT": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      },
+      "SORRY": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      },
+      "STOP": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      },
+      "STUDY": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      },
+      "THANKS": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      },
+      "TODAY": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      },
+      "WELCOME": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      }
+    },
+    "confusion_labels": [
+      "BACKGROUND",
+      "HELLO",
+      "NIGHT",
+      "SORRY",
+      "STOP",
+      "STUDY",
+      "THANKS",
+      "TODAY",
+      "WELCOME",
+      "ABSTAIN"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        4,
+        5,
+        0,
+        28
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}

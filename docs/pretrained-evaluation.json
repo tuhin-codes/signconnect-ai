@@ -1,0 +1,472 @@
+{
+  "included_glosses": [
+    "HELLO",
+    "NIGHT",
+    "THANKS",
+    "TODAY"
+  ],
+  "other_classes": "BACKGROUND",
+  "validation": {
+    "known_total": 12,
+    "known_correct": 0,
+    "known_accuracy": 0.0,
+    "known_abstentions": 12,
+    "known_abstention_rate": 1.0,
+    "known_macro_f1": 0.0,
+    "unsupported_total": 21,
+    "unsupported_false_accepts": 0,
+    "unsupported_false_acceptance_rate": 0.0,
+    "per_class": {
+      "HELLO": {
+        "correct": 0,
+        "total": 3,
+        "recall": 0.0
+      },
+      "NIGHT": {
+        "correct": 0,
+        "total": 3,
+        "recall": 0.0
+      },
+      "THANKS": {
+        "correct": 0,
+        "total": 3,
+        "recall": 0.0
+      },
+      "TODAY": {
+        "correct": 0,
+        "total": 3,
+        "recall": 0.0
+      }
+    },
+    "confusion_labels": [
+      "BACKGROUND",
+      "HELLO",
+      "NIGHT",
+      "THANKS",
+      "TODAY",
+      "ABSTAIN"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        21
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "threshold": 0.95,
+  "margin": 0.32,
+  "temperature": 1.6,
+  "raw_top1_shared_glosses_and_unknown": {
+    "known_total": 21,
+    "known_correct": 0,
+    "known_accuracy": 0.0,
+    "known_abstentions": 21,
+    "known_abstention_rate": 1.0,
+    "known_macro_f1": 0.0,
+    "unsupported_total": 36,
+    "unsupported_false_accepts": 0,
+    "unsupported_false_acceptance_rate": 0.0,
+    "per_class": {
+      "HELLO": {
+        "correct": 0,
+        "total": 3,
+        "recall": 0.0
+      },
+      "NIGHT": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      },
+      "THANKS": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      },
+      "TODAY": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      }
+    },
+    "confusion_labels": [
+      "BACKGROUND",
+      "HELLO",
+      "NIGHT",
+      "THANKS",
+      "TODAY",
+      "ABSTAIN"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        36
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "test_shared_glosses_and_unknown": {
+    "known_total": 21,
+    "known_correct": 0,
+    "known_accuracy": 0.0,
+    "known_abstentions": 21,
+    "known_abstention_rate": 1.0,
+    "known_macro_f1": 0.0,
+    "unsupported_total": 36,
+    "unsupported_false_accepts": 0,
+    "unsupported_false_acceptance_rate": 0.0,
+    "per_class": {
+      "HELLO": {
+        "correct": 0,
+        "total": 3,
+        "recall": 0.0
+      },
+      "NIGHT": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      },
+      "THANKS": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      },
+      "TODAY": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      }
+    },
+    "confusion_labels": [
+      "BACKGROUND",
+      "HELLO",
+      "NIGHT",
+      "THANKS",
+      "TODAY",
+      "ABSTAIN"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        36
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "test_all_eight_glosses": {
+    "known_total": 45,
+    "known_correct": 0,
+    "known_accuracy": 0.0,
+    "known_abstentions": 45,
+    "known_abstention_rate": 1.0,
+    "known_macro_f1": 0.0,
+    "unsupported_total": 36,
+    "unsupported_false_accepts": 0,
+    "unsupported_false_acceptance_rate": 0.0,
+    "per_class": {
+      "HELLO": {
+        "correct": 0,
+        "total": 3,
+        "recall": 0.0
+      },
+      "NIGHT": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      },
+      "SORRY": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      },
+      "STOP": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      },
+      "STUDY": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      },
+      "THANKS": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      },
+      "TODAY": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      },
+      "WELCOME": {
+        "correct": 0,
+        "total": 6,
+        "recall": 0.0
+      }
+    },
+    "confusion_labels": [
+      "BACKGROUND",
+      "HELLO",
+      "NIGHT",
+      "SORRY",
+      "STOP",
+      "STUDY",
+      "THANKS",
+      "TODAY",
+      "WELCOME",
+      "ABSTAIN"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}

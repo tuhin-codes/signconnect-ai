@@ -8,7 +8,7 @@ SignConnect used a subset of the data to train the included classifier. The eigh
 
 ## Third-party code and runtime assets
 
-- Google MediaPipe Hands, Apache License 2.0. The build copies the pinned npm package’s classic JS, WASM, model and graph files for same-origin inference. [MediaPipe](https://github.com/google-ai-edge/mediapipe) · [License](./licenses/MediaPipe-Apache-2.0.txt).
+- Google MediaPipe Tasks Vision, Apache License 2.0. The build serves the pinned WASM runtime and versioned Hand Landmarker model from the same origin. [MediaPipe](https://github.com/google-ai-edge/mediapipe) · [License](./licenses/MediaPipe-Apache-2.0.txt).
 - React and React DOM, MIT. [License](./licenses/React-MIT.txt).
 - Three.js, MIT, used in the opt-in avatar preview. [License](./licenses/Three-MIT.txt).
 - Vite and scikit-learn are used during development and training, respectively. Dependency versions are recorded in the npm and Python requirements. [Vite](https://github.com/vitejs/vite) · [scikit-learn](https://github.com/scikit-learn/scikit-learn).

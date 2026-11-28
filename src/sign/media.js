@@ -1,29 +1,5 @@
-const mediapipeRoot = `${import.meta.env.BASE_URL}mediapipe/`
-let loading
-
-export function loadHands() {
-  if (globalThis.Hands) return Promise.resolve(globalThis.Hands)
-  loading ??= new Promise((resolve, reject) => {
-    const script = document.createElement('script')
-    const fail = () => {
-      script.remove()
-      loading = undefined
-      reject(new Error('The hand tracker could not load.'))
-    }
-    script.src = `${mediapipeRoot}hands.js`
-    script.onload = () => globalThis.Hands ? resolve(globalThis.Hands) : fail()
-    script.onerror = fail
-    document.head.append(script)
-  })
-  return loading
-}
-
-export function createHands(Hands) {
-  const tracker = new Hands({ locateFile: file => `${mediapipeRoot}${file}` })
-  tracker.setOptions({ maxNumHands: 2, modelComplexity: 1, minDetectionConfidence: .5,
-    minTrackingConfidence: .5, selfieMode: false })
-  return tracker
-}
+import { createTracker } from './tracker.js'
+import { sampleInterval } from './temporal.js'
 
 export function speak(text, locale, onError) {
   const synth = globalThis.speechSynthesis
@@ -71,7 +47,7 @@ function videoEvent(video, event, signal, change) {
   })
 }
 
-export async function trackRecording(file, signal, features) {
+export async function trackRecording(file, signal) {
   const url = URL.createObjectURL(file)
   const video = document.createElement('video')
   video.muted = true
@@ -82,27 +58,22 @@ export async function trackRecording(file, signal, features) {
     if (!Number.isFinite(video.duration) || video.duration < .5 || video.duration > 8 || !video.videoWidth) {
       throw new Error('Choose a video of one sign, between 0.5 and 8 seconds.')
     }
-    const Hands = await loadHands()
-    signal.throwIfAborted()
-    tracker = createHands(Hands)
+    tracker = await createTracker()
     const frames = []
-    const aspect = video.videoWidth / video.videoHeight
-    tracker.onResults(data => frames.push(features(data.multiHandLandmarks, data.multiHandedness, aspect)))
-    const count = Math.max(6, Math.min(48, Math.ceil(video.duration * 12)))
-    // Read deterministic points across the clip, even on a slow device.
-    for (let step = 0; step < count; step += 1) {
+    // Use presentation timestamps and the same video-mode tracker as the camera.
+    for (let milliseconds = 0; milliseconds < video.duration * 1000; milliseconds += sampleInterval) {
       signal.throwIfAborted()
-      const time = video.duration * step / count
+      const time = milliseconds / 1000
       if (Math.abs(time - video.currentTime) > .001) {
         await videoEvent(video, 'seeked', signal, () => { video.currentTime = time })
       }
-      await tracker.send({ image: video })
+      frames.push(tracker.observe(video, Math.round(milliseconds)))
     }
     return frames
   } finally {
     video.removeAttribute('src')
     video.load()
     URL.revokeObjectURL(url)
-    await tracker?.close().catch(() => {})
+    tracker?.close()
   }
 }

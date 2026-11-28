@@ -1,20 +1,50 @@
-import { predict } from './inference'
+import { classifySamples, hasHand } from './temporal.js'
+
+const minimumDuration = 450
+const pauseDuration = 250
+const maximumDuration = 2500
+const evidenceInterval = 300
 
 export function liveRecognizer(model) {
   let samples = []
-  let previous = null
-  let nextCheck = 0
-  return (time, frame) => {
-    samples.push({ time, frame })
-    samples = samples.filter(sample => time - sample.time <= 2700)
-    if (time < nextCheck || time - samples[0].time < 1700) return null
-    nextCheck = time + 320
-    const result = predict(samples.map(sample => sample.frame), model)
-    const repeated = result && result.label === previous
-    previous = result?.label
-    if (!repeated) return null
+  let first = 0
+  let lastHand = 0
+  let lastCheck = 0
+  let lastLabel = null
+
+  function reset() {
     samples = []
-    previous = null
-    return result
+    lastLabel = null
+    first = 0
+    lastHand = 0
+    lastCheck = 0
   }
+
+  function observe(sample) {
+    const { time } = sample
+    if (!samples.length) {
+      if (!hasHand(sample)) return null
+      first = time
+      lastCheck = time
+    }
+    if (hasHand(sample)) lastHand = time
+    samples.push(sample)
+    const elapsed = time - first
+    const ended = time - lastHand >= pauseDuration || elapsed >= maximumDuration
+    if (elapsed < minimumDuration || (!ended && time - lastCheck < evidenceInterval)) {
+      if (ended) reset()
+      return null
+    }
+    const result = classifySamples(samples, model)
+    const repeat = result && result.label === lastLabel
+    lastCheck = time
+    lastLabel = result?.label
+    if (ended || repeat) {
+      reset()
+      return result
+    }
+    return null
+  }
+
+  return { observe, reset }
 }

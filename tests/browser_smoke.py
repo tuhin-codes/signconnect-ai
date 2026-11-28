@@ -17,14 +17,15 @@ class TestSpeechRecognition {
     window.recognitionLanguage = this.lang;
     this.onstart?.();
     setTimeout(() => {
-      this.onresult?.({ results: [[{ transcript: 'धन्यवाद' }]], resultIndex: 0 });
+      const transcripts = {'en-IN': 'thank you', 'hi-IN': 'धन्यवाद', 'te-IN': 'ధన్యవాదాలు'};
+      this.onresult?.({ results: [[{ transcript: transcripts[this.lang] }]], resultIndex: 0 });
       this.onend?.();
     }, 80);
   }
   abort() { window.microphoneAbortCount = (window.microphoneAbortCount || 0) + 1; }
 }
 window.SpeechRecognition = TestSpeechRecognition;
-window.speechSynthesis.getVoices = () => [{localService: true, lang: 'hi-IN'}];
+window.speechSynthesis.getVoices = () => ['en-IN', 'hi-IN', 'te-IN'].map(lang => ({localService: true, lang}));
 window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
 window.speechSynthesis.speak = utterance => window.lastUtterance = utterance.text;
 """
@@ -74,11 +75,17 @@ def web_checks(browser):
     assert page.evaluate('window.recognitionLanguage') == 'hi-IN'
     page.get_by_role('button', name='संकेत चलाएँ').click()
     expect(page.get_by_text('Sign 1 of 1 धन्यवाद')).to_be_visible()
+    for locale, spoken in [('te-IN', 'ధన్యవాదాలు'), ('en-IN', 'thank you')]:
+        page.get_by_label('Language', exact=True).select_option(locale)
+        page.get_by_role('checkbox').check()
+        page.get_by_role('button', name='Start microphone').click()
+        expect(page.get_by_role('textbox')).to_have_value(spoken)
+        assert page.evaluate('window.recognitionLanguage') == locale
     page.get_by_role('button', name='Clear history').click()
     expect(page.locator('.timeline')).to_be_empty()
     assert not errors, errors
     context.close()
-    print('PASS mobile layout, keyboard focus, axe checks, sequential video, Telugu text, Hindi speech adapter and private history')
+    print('PASS mobile layout, keyboard focus, axe checks, sequential video, Telugu text, English/Hindi/Telugu speech adapter and private history')
 
 
 def camera_check(browser):
@@ -90,6 +97,10 @@ def camera_check(browser):
             if 'Content Security Policy' in message.text else None)
     page.on('request', lambda request: requests.append(request.url))
     page.add_init_script(SPEECH_DOUBLE)
+    page.add_init_script("""window.signTiming = [];
+      new PerformanceObserver(list => {
+        window.signTiming.push(...list.getEntries().map(e => [e.name, e.duration]));
+      }).observe({entryTypes: ['measure']});""")
     page.goto(ORIGIN)
     page.get_by_label('Language', exact=True).select_option('hi-IN')
     page.get_by_text('Recognize a local video clip').click()
@@ -99,6 +110,11 @@ def camera_check(browser):
     expect(page.locator('.result strong')).to_have_text('माफ़ कीजिए')
     page.get_by_role('button', name='परिणाम सुनें').click()
     assert page.evaluate('window.lastUtterance') == 'माफ़ कीजिए'
+    for locale, button, spoken in [('te-IN', 'ఫలితాన్ని వినండి', 'క్షమించండి'), ('en-IN', 'Speak result', 'Sorry')]:
+        page.get_by_label('Language', exact=True).select_option(locale)
+        page.get_by_role('button', name=button).click()
+        assert page.evaluate('window.lastUtterance') == spoken
+    page.get_by_label('Language', exact=True).select_option('hi-IN')
     page.get_by_role('button', name='Add to conversation').click()
     expect(page.locator('.timeline')).to_contain_text('माफ़ कीजिए')
 
@@ -108,6 +124,14 @@ def camera_check(browser):
     page.get_by_role('button', name='Capture sign').click()
     page.get_by_role('button', name='Finish capture').click()
     expect(page.get_by_text('No confident match.', exact=False)).to_be_visible(timeout=10_000)
+    page.get_by_role('checkbox', name='Offer live suggestions').check()
+    expect(page.locator('.result strong')).to_have_text('माफ़ कीजिए', timeout=25_000)
+    print('PASS automatic live result from a replayed camera stream', flush=True)
+    for name in ('SignConnect tracker', 'SignConnect classifier'):
+        values = sorted(duration for measure, duration in page.evaluate('window.signTiming') if measure == name)
+        assert values, name
+        print(f'{name}: n={len(values)} p50={values[len(values)//2]:.2f}ms '
+              f'p95={values[int((len(values)-1)*.95)]:.2f}ms', flush=True)
     page.get_by_role('button', name='Text to sign Enter').click()
     assert handle.evaluate("stream => stream.getTracks().every(track => track.readyState === 'ended')")
     assert not violations, violations
@@ -143,7 +167,7 @@ def main():
     with tempfile.TemporaryDirectory() as temp:
         fixture = Path(temp) / 'sign.y4m'
         subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', str(ROOT / 'public/signs/SORRY.mp4'),
-                        '-vf', 'scale=640:360,fps=24', '-pix_fmt', 'yuv420p', str(fixture)], check=True)
+                        '-vf', 'scale=384:218,fps=24', '-pix_fmt', 'yuv420p', str(fixture)], check=True)
         with (Path(temp) / 'preview.log').open('w+') as log, sync_playwright() as playwright:
             command = ['node', 'node_modules/vite/bin/vite.js', 'preview',
                        '--host', '127.0.0.1', '--port', '4187', '--strictPort']
