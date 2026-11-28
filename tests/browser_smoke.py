@@ -106,7 +106,8 @@ def camera_check(browser):
       }).observe({entryTypes: ['measure']});""")
     page.goto(ORIGIN)
     expect(page.get_by_role('button', name='Start camera')).to_be_disabled()
-    assert not any('/models/isl-v25-' in url for url in requests)
+    assert not any('/models/isl-v2' in url for url in requests)
+    page.get_by_label('Recognition model').select_option('legacy')
     page.get_by_role('button', name='Enable recognition experiment').click()
     expect(page.get_by_role('button', name='Start camera')).to_be_enabled()
     page.get_by_label('Language', exact=True).select_option('hi-IN')
@@ -153,6 +154,57 @@ def camera_check(browser):
     assert all(url.startswith((ORIGIN, 'blob:', 'data:')) for url in requests), requests
     context.close()
     print('PASS actual WASM tracking and recognition on a local ISL clip, camera startup and abstention, localized result, speech adapter and camera cleanup')
+
+
+def cross_dataset_check(browser):
+    context = browser.new_context(permissions=['camera'])
+    page = context.new_page()
+    requests, violations = [], []
+    page.on('request', lambda request: requests.append(request.url))
+    page.on('console', lambda message: violations.append(message.text)
+            if 'Content Security Policy' in message.text else None)
+    page.add_init_script("""window.crossTiming = [];
+      new PerformanceObserver(list => {
+        window.crossTiming.push(...list.getEntries().map(e => [e.name, e.duration]));
+      }).observe({entryTypes: ['measure']});""")
+    page.goto(ORIGIN)
+    expect(page.get_by_label('Recognition model')).to_have_value('cross-dataset')
+    expect(page.get_by_role('button', name='Start camera')).to_be_disabled()
+    assert not any('/models/isl-v2' in url for url in requests)
+    page.get_by_role('button', name='Enable recognition experiment').click()
+    expect(page.get_by_role('button', name='Start camera')).to_be_enabled(timeout=20_000)
+    expect(page.get_by_label('Recognition model')).to_be_disabled()
+    page.get_by_text('Recognize a local video clip').click()
+    clip = page.locator('input[type=file]')
+    clip.set_input_files(ROOT / 'public/signs/HELLO.mp4')
+    expect(page.locator('.result strong')).to_have_text('Hello', timeout=40_000)
+    clip.set_input_files(ROOT / 'public/signs/SORRY.mp4')
+    expect(page.get_by_text('No confident match.', exact=False)).to_be_visible(timeout=40_000)
+    page.get_by_role('button', name='Start camera').click()
+    expect(page.get_by_text('Camera ready.', exact=False)).to_be_visible(timeout=30_000)
+    stream = page.locator('video').evaluate_handle('video => video.srcObject')
+    page.get_by_role('checkbox', name='Offer live suggestions').check()
+    expect(page.locator('.result strong')).to_have_text('Hello', timeout=35_000)
+    cdp = context.new_cdp_session(page)
+    cdp.send('Performance.enable')
+    metrics = {item['name']: item['value'] for item in cdp.send('Performance.getMetrics')['metrics']}
+    for label in ('SignConnect tracker', 'SignConnect classifier'):
+        values = sorted(value for name, value in page.evaluate('window.crossTiming') if name == label)
+        assert values, label
+        index = (len(values)-1)*.95
+        lo = int(index)
+        p95 = values[lo]+(values[min(lo+1,len(values)-1)]-values[lo])*(index-lo)
+        print(f'V2.6 {label}: n={len(values)} p50={median(values):.2f}ms p95={p95:.2f}ms', flush=True)
+    print(f"V2.6 JS heap sample: {metrics['JSHeapUsedSize']/2**20:.2f} MiB", flush=True)
+    page.get_by_role('button', name='Disable recognition experiment').click()
+    expect(page.get_by_role('button', name='Start camera')).to_be_disabled()
+    assert stream.evaluate("stream => stream.getTracks().every(track => track.readyState === 'ended')")
+    assert not violations, violations
+    assert any('/models/isl-v26-research.json' in url for url in requests)
+    assert not any('/models/isl-v25-research.json' in url for url in requests)
+    assert all(url.startswith((ORIGIN,'blob:','data:')) for url in requests), requests
+    context.close()
+    print('PASS V2.6 model, isolated Hello clip and live replay, unsupported Sorry clip and shutdown', flush=True)
 
 
 def avatar_check(browser):
@@ -210,6 +262,15 @@ def main():
                 else:
                     web_checks(browser)
                     camera_check(browser)
+                    browser.close()
+                    hello = Path(temp) / 'hello.y4m'
+                    subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', str(ROOT / 'public/signs/HELLO.mp4'),
+                                    '-vf', 'scale=384:218,fps=24', '-pix_fmt', 'yuv420p', str(hello)], check=True)
+                    browser = playwright.chromium.launch(
+                        executable_path=os.environ.get('CHROMIUM_EXECUTABLE'),
+                        args=['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream',
+                              f'--use-file-for-fake-video-capture={hello}'])
+                    cross_dataset_check(browser)
             finally:
                 if browser:
                     browser.close()

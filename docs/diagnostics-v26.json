@@ -1,0 +1,282 @@
+{
+  "prototype_only": {
+    "radius": 0.75,
+    "distance_gap": 0.3,
+    "validation": {
+      "amrita": {
+        "known_total": 12,
+        "known_correct": 0,
+        "known_abstained": 12,
+        "unsupported_total": 33,
+        "unsupported_false_accepts": 0,
+        "macro_f1": 0.0,
+        "per_class": {
+          "HELLO": {
+            "correct": 0,
+            "total": 3
+          },
+          "NIGHT": {
+            "correct": 0,
+            "total": 3
+          },
+          "THANKS": {
+            "correct": 0,
+            "total": 3
+          },
+          "TODAY": {
+            "correct": 0,
+            "total": 3
+          }
+        },
+        "axes": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "THANKS",
+          "TODAY",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            33
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "include": {
+        "known_total": 14,
+        "known_correct": 2,
+        "known_abstained": 12,
+        "unsupported_total": 34,
+        "unsupported_false_accepts": 1,
+        "macro_f1": 0.15476190476190477,
+        "per_class": {
+          "HELLO": {
+            "correct": 1,
+            "total": 5
+          },
+          "NIGHT": {
+            "correct": 0,
+            "total": 3
+          },
+          "THANKS": {
+            "correct": 1,
+            "total": 5
+          },
+          "TODAY": {
+            "correct": 0,
+            "total": 1
+          }
+        },
+        "axes": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "THANKS",
+          "TODAY",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            33
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "single_terminal_window_allowed": {
+    "clips": 8,
+    "clips_with_suggestions": 2,
+    "suggestions": 3,
+    "by_clip": [
+      {
+        "file": "10 granfather sick .MOV",
+        "suggestions": []
+      },
+      {
+        "file": "11 grand mother market go .MOV",
+        "suggestions": []
+      },
+      {
+        "file": "14 baby cute .MOV",
+        "suggestions": []
+      },
+      {
+        "file": "16 they apply divorce .MOV",
+        "suggestions": [
+          {
+            "ms": 840,
+            "label": "TODAY"
+          }
+        ]
+      },
+      {
+        "file": "17 we place see go which .MOV",
+        "suggestions": []
+      },
+      {
+        "file": "18 i home reach very late .MOV",
+        "suggestions": [
+          {
+            "ms": 840,
+            "label": "TODAY"
+          },
+          {
+            "ms": 1760,
+            "label": "TODAY"
+          }
+        ]
+      },
+      {
+        "file": "23 christmas month celebration .MOV",
+        "suggestions": []
+      },
+      {
+        "file": "24 this year  feb 29 date leap not .MOV",
+        "suggestions": []
+      }
+    ]
+  },
+  "two_window_agreement": {
+    "clips": 8,
+    "clips_with_suggestions": 2,
+    "suggestions": 3,
+    "by_clip": [
+      {
+        "file": "10 granfather sick .MOV",
+        "suggestions": []
+      },
+      {
+        "file": "11 grand mother market go .MOV",
+        "suggestions": []
+      },
+      {
+        "file": "14 baby cute .MOV",
+        "suggestions": []
+      },
+      {
+        "file": "16 they apply divorce .MOV",
+        "suggestions": [
+          {
+            "ms": 840,
+            "label": "TODAY"
+          }
+        ]
+      },
+      {
+        "file": "17 we place see go which .MOV",
+        "suggestions": []
+      },
+      {
+        "file": "18 i home reach very late .MOV",
+        "suggestions": [
+          {
+            "ms": 840,
+            "label": "TODAY"
+          },
+          {
+            "ms": 1760,
+            "label": "TODAY"
+          }
+        ]
+      },
+      {
+        "file": "23 christmas month celebration .MOV",
+        "suggestions": []
+      },
+      {
+        "file": "24 this year  feb 29 date leap not .MOV",
+        "suggestions": []
+      }
+    ]
+  }
+}

@@ -26,6 +26,7 @@ export default function SignCamera() {
   const reviewPending = useRef(false)
   const [live, setLive] = useState(false)
   const [experiment, setExperiment] = useState(false)
+  const [profile, setProfile] = useState('cross-dataset')
   const [model, setModel] = useState(null)
   const [enabled, setEnabled] = useState(false)
   const [ready, setReady] = useState(false)
@@ -44,7 +45,8 @@ export default function SignCamera() {
   useEffect(() => {
     if (!experiment) return
     const controller = new AbortController()
-    fetch(`${import.meta.env.BASE_URL}models/isl-v25-research.json`, { signal: controller.signal })
+    const asset = profile === 'legacy' ? 'isl-v25-research.json' : 'isl-v26-research.json'
+    fetch(`${import.meta.env.BASE_URL}models/${asset}`, { signal: controller.signal })
       .then(response => {
         if (!response.ok) throw new Error('Missing recognition model')
         return response.json()
@@ -57,7 +59,7 @@ export default function SignCamera() {
         if (!controller.signal.aborted) setStatus('The recognition model is unavailable.')
       })
     return () => controller.abort()
-  }, [experiment])
+  }, [experiment, profile])
 
   useEffect(() => {
     if (!enabled || !model) return
@@ -238,8 +240,13 @@ export default function SignCamera() {
   return (
     <div>
       <h2>Sign to text & speech</h2>
-      <p className="muted">This eight-sign research model can miss signs or suggest the wrong word.</p>
+      <p className="muted">Recognition experiments can miss signs or suggest the wrong word.</p>
       <div className="actions">
+        <label htmlFor="recognition-model">Recognition model</label>
+        <select id="recognition-model" value={profile} disabled={experiment} onChange={event => setProfile(event.target.value)}>
+          <option value="cross-dataset">V2.6 cross-dataset, four signs</option>
+          <option value="legacy">V2.5 legacy, eight signs</option>
+        </select>
         <button type="button" aria-pressed={experiment} onClick={() => {
           if (experiment) {
             replay.current?.abort()
@@ -317,7 +324,7 @@ export default function SignCamera() {
         </div>
       )}
       {speechError && <p role="alert">{speechError}</p>}
-      {model && <p className="muted" lang={language}>Vocabulary: {researchLabels.filter(label => label !== 'BACKGROUND')
+      {model && <p className="muted" lang={language}>Vocabulary: {(model.labels ?? researchLabels).filter(label => label !== 'BACKGROUND')
         .map(label => labelFor(label, language)).join(' · ')}</p>}
     </div>
   )

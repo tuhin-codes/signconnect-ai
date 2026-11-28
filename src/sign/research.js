@@ -1,6 +1,7 @@
 import { makeFeatures } from './temporal.js'
 
 export const researchLabels = ['BACKGROUND', 'HELLO', 'NIGHT', 'SORRY', 'STOP', 'STUDY', 'THANKS', 'TODAY', 'WELCOME']
+export const crossDatasetLabels = ['BACKGROUND', 'HELLO', 'NIGHT', 'THANKS', 'TODAY']
 const steps = 10
 const channels = 68
 const hidden = 24
@@ -13,18 +14,35 @@ function matrix(value, rows, columns) {
   return Array.isArray(value) && value.length === rows && value.every(row => vector(row, columns))
 }
 
+function validPolicy(policy) {
+  return policy && Number.isFinite(policy.temperature) && policy.temperature > 0 &&
+    [policy.score, policy.margin].every(value => Number.isFinite(value) && value >= 0 && value <= 1) &&
+    (policy.distance === null || (Number.isFinite(policy.distance) && policy.distance > 0)) &&
+    (policy.energy === null || Number.isFinite(policy.energy))
+}
+
 export function validateResearchModel(model) {
   const { kind, representation, mean, scale, support_scale: supportScale, centers, spread, parameters, state } = model
+  const next = model.version === 26
+  const labels = next ? crossDatasetLabels : researchLabels
+  const positive = row => row.every(number => number > 0)
+  const validLegacy = () => matrix(centers, 9, 204) && matrix(spread, 9, 204) && spread.every(positive) &&
+    vector(parameters, 4) && parameters[0] > 0 && parameters[1] > 0 && parameters[1] <= 1 &&
+    parameters[2] >= 0 && parameters[2] <= 1 && parameters[3] > 0
+  const validNext = () => Array.isArray(model.labels) && model.labels.join('|') === labels.join('|') &&
+    Number.isFinite(model.anchor) && model.anchor >= 0 && model.anchor <= 1 && validPolicy(model.policy) &&
+    Array.isArray(model.profiles) && model.profiles.length >= 4 &&
+    model.profiles.every(profile => Number.isInteger(profile.label) && profile.label > 0 && profile.label < labels.length &&
+      vector(profile.center, 204) && vector(profile.spread, 204) && positive(profile.spread)) &&
+    labels.slice(1).every((_, index) => model.profiles.some(profile => profile.label === index + 1))
+
   if (kind !== 'bilstm-attention' || representation !== 'sequence' || !vector(mean, channels) ||
-      !vector(scale, channels) || scale.some(number => number <= 0) ||
-      !vector(supportScale, 204) || supportScale.some(number => number <= 0) ||
-      !matrix(centers, 9, 204) || !matrix(spread, 9, 204) || spread.some(row => row.some(number => number <= 0)) ||
-      !vector(parameters, 4) || parameters[0] <= 0 || parameters[1] <= 0 || parameters[1] > 1 ||
-      parameters[2] < 0 || parameters[2] > 1 || parameters[3] <= 0 || !state ||
+      !vector(scale, channels) || !positive(scale) || !vector(supportScale, 204) || !positive(supportScale) ||
+      !(next ? validNext() : validLegacy()) || !state ||
       !matrix(state.position?.[0], steps, 40) || !matrix(state['embed.weight'], 40, channels) ||
       !vector(state['embed.bias'], 40) || !matrix(state['attention.weight'], 1, hidden * 2) ||
-      !vector(state['attention.bias'], 1) || !matrix(state['head.1.weight'], 9, hidden * 4) ||
-      !vector(state['head.1.bias'], 9)) {
+      !vector(state['attention.bias'], 1) || !matrix(state['head.1.weight'], labels.length, hidden * 4) ||
+      !vector(state['head.1.bias'], labels.length)) {
     throw new Error('Unsupported research model')
   }
   for (const suffix of ['', '_reverse']) {
@@ -83,8 +101,8 @@ function recurrent(inputs, state, reverse) {
   return sequence
 }
 
-export function researchScores(features, model) {
-  const { state, mean, scale, parameters } = model
+function researchLogits(features, model) {
+  const { state, mean, scale } = model
   const inputs = state.position[0].map((position, step) => {
     const row = mean.map((average, feature) => (features[step * channels + feature] - average) / scale[feature])
     return affine(state['embed.weight'], state['embed.bias'], row).map((value, index) => value + position[index])
@@ -101,26 +119,48 @@ export function researchScores(features, model) {
       maximum[feature] = Math.max(maximum[feature], row[feature])
     }
   }
-  return normalizedExp(affine(state['head.1.weight'], state['head.1.bias'], [...weighted, ...maximum])
-    .map(value => value / parameters[0]))
+  return affine(state['head.1.weight'], state['head.1.bias'], [...weighted, ...maximum])
+}
+
+export function researchScores(features, model) {
+  const temperature = model.policy?.temperature ?? model.parameters[0]
+  return normalizedExp(researchLogits(features, model).map(value => value / temperature))
+}
+
+function withinSupport(profiles, label, pooled, scale, radius) {
+  return profiles.some(profile => {
+    if (profile.label !== label) return false
+    const distance = Math.sqrt(pooled.reduce((sum, value, index) =>
+      sum + ((value / scale[index] - profile.center[index]) / profile.spread[index]) ** 2, 0) / pooled.length)
+    return distance <= radius
+  })
 }
 
 function predict(samples, model) {
-  const features = makeFeatures(samples, 'temporal', .35)
+  const features = makeFeatures(samples, 'temporal', model.anchor ?? .35)
   if (!features) return null
-  const [first, second] = researchScores(features, model).map((score, index) => ({ score, index }))
-    .sort((a, b) => b.score - a.score)
-  const [, threshold, margin, support] = model.parameters
-  if (!first.index || first.score < threshold || first.score - second.score < margin) return null
-  if (support < 1e6) {
-    const center = model.centers[first.index]
-    const spread = model.spread[first.index]
-    const pooled = features.slice(-204)
-    const distance = Math.sqrt(pooled.reduce((sum, value, index) =>
-      sum + ((value / model.support_scale[index] - center[index]) / spread[index]) ** 2, 0) / pooled.length)
-    if (distance > support) return null
+  const [, legacyScore, legacyMargin, legacyRadius] = model.parameters ?? []
+  const policy = model.policy ?? {
+    temperature: model.parameters[0], score: legacyScore, margin: legacyMargin,
+    distance: legacyRadius < 1e6 ? legacyRadius : null, energy: null,
   }
-  return { label: researchLabels[first.index], score: first.score }
+  const logits = researchLogits(features, model).map(value => value / policy.temperature)
+  const [first, second] = normalizedExp(logits).map((score, index) => ({ score, index }))
+    .sort((a, b) => b.score - a.score)
+  if (!first.index || first.score < policy.score || first.score - second.score < policy.margin) return null
+  if (policy.energy !== null) {
+    const known = logits.slice(1)
+    const max = Math.max(...known)
+    const energy = (max + Math.log(known.reduce((sum, value) => sum + Math.exp(value - max), 0))) * policy.temperature
+    if (energy < policy.energy) return null
+  }
+  if (policy.distance !== null) {
+    const profiles = model.profiles ?? [{
+      label: first.index, center: model.centers[first.index], spread: model.spread[first.index],
+    }]
+    if (!withinSupport(profiles, first.index, features.slice(-204), model.support_scale, policy.distance)) return null
+  }
+  return { label: (model.labels ?? researchLabels)[first.index], score: first.score }
 }
 
 export function classifyResearch(samples, model) {

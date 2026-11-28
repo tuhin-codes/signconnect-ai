@@ -1,0 +1,89 @@
+{
+  "folds": {
+    "amrita/train": {
+      "labels": {
+        "BACKGROUND": 136,
+        "NIGHT": 5,
+        "THANKS": 8,
+        "TODAY": 8,
+        "HELLO": 9
+      },
+      "quality": {
+        "usable": 166
+      },
+      "groups": [
+        "camera-0403",
+        "nachiketh",
+        "space-dash",
+        "uppercase"
+      ]
+    },
+    "amrita/validation": {
+      "labels": {
+        "BACKGROUND": 33,
+        "NIGHT": 3,
+        "THANKS": 3,
+        "TODAY": 3,
+        "HELLO": 3
+      },
+      "quality": {
+        "usable": 45
+      },
+      "groups": [
+        "manideep"
+      ]
+    },
+    "amrita/test": {
+      "labels": {
+        "NIGHT": 6,
+        "BACKGROUND": 100,
+        "THANKS": 6,
+        "TODAY": 6,
+        "HELLO": 3
+      },
+      "quality": {
+        "usable": 121
+      },
+      "groups": [
+        "krishnaraj",
+        "mov"
+      ]
+    },
+    "include/train": {
+      "labels": {
+        "HELLO": 6,
+        "BACKGROUND": 52,
+        "THANKS": 6,
+        "TODAY": 8,
+        "NIGHT": 7
+      },
+      "quality": {
+        "usable": 72,
+        "insufficient": 7
+      },
+      "groups": [
+        "days-roll-4xxx",
+        "days-roll-5xxx",
+        "greetings-roll-low"
+      ]
+    },
+    "include/validation": {
+      "labels": {
+        "HELLO": 5,
+        "BACKGROUND": 34,
+        "THANKS": 5,
+        "TODAY": 1,
+        "NIGHT": 3
+      },
+      "quality": {
+        "usable": 48
+      },
+      "groups": [
+        "days-roll-9xxx",
+        "greetings-roll-99"
+      ]
+    }
+  },
+  "duplicate_paths_excluded": [],
+  "extractor": "MediaPipe Tasks Hand Landmarker Float16 v1, same options as V2.5"
+}

@@ -42,7 +42,7 @@ export function liveRecognizer(model) {
     lastLabel = result?.label
     if (ended || repeat) {
       reset()
-      return result
+      return model.version === 26 && !repeat ? null : result
     }
     return null
   }

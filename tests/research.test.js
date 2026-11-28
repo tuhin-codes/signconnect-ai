@@ -19,3 +19,16 @@ test('research model rejects malformed parameters and empty capture evidence', (
   assert.equal(classifyResearch([], model), null)
   assert.equal(classifyResearch(samples.map(({ time }) => ({ time, frame: Array(128).fill(0) })), model), null)
 })
+
+const crossDatasetModel = validateResearchModel(read('../public/models/isl-v26-research.json'))
+
+test('V2.6 four-sign logits match Python on real landmarks', () => {
+  const expected = read('./research-v26-scores.json')
+  const actual = researchScores(makeFeatures(samples, 'temporal', crossDatasetModel.anchor), crossDatasetModel)
+  actual.forEach((value, index) => assert.ok(Math.abs(expected[index] - value) < 2e-6, `class ${index}`))
+})
+
+test('V2.6 schema rejects malformed open-set policies', () => {
+  assert.throws(() => validateResearchModel({ ...crossDatasetModel, policy: {...crossDatasetModel.policy, energy: Infinity} }))
+  assert.equal(classifyResearch([], crossDatasetModel), null)
+})
