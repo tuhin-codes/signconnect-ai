@@ -1,0 +1,24 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        VITE_ENABLE_SERVER_RECOGNITION: "1"
+        VITE_ENABLE_AVATAR_PREVIEW: "0"
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./deploy/server-nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - recognition
+  recognition:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    volumes:
+      - ./server/models:/models:ro
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+    cpus: 2
+    mem_limit: 1g

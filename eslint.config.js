@@ -5,7 +5,7 @@ import reactRefresh from 'eslint-plugin-react-refresh'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(['dist', 'dist-avatar', 'public/mediapipe', 'public/avatar-previews']),
+  globalIgnores(['dist', 'dist-avatar', 'dist-full', 'public/mediapipe', 'public/avatar-previews']),
   {
     files: ['**/*.{js,jsx}'],
     extends: [

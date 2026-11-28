@@ -6,3 +6,5 @@ public/mediapipe
 __pycache__
 public/avatar-previews
 dist-avatar
+dist-full
+server/models

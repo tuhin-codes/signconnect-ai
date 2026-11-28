@@ -2,7 +2,7 @@ import { lazy, Suspense } from 'react'
 import { useApp } from '../context/useApp'
 import WorkspaceError from './WorkspaceError'
 
-const SignCamera = lazy(() => import('./SignCamera'))
+const SignCamera = lazy(() => import('./RecognitionWorkspace'))
 const TextToSign = lazy(() => import('./TextToSign'))
 const VoiceToSign = lazy(() => import('./VoiceToSign'))
 

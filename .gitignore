@@ -30,3 +30,5 @@ __pycache__/
 /public/avatar-previews/
 /dist-avatar/
 /ml/assets/hand_landmarker.task
+/dist-full/
+/server/models/

@@ -1,3 +1,5 @@
+import recordedEntries from './expanded-recordings.json' with { type: 'json' }
+
 export const languages = {
   'en-IN': { name: 'English', sample: 'Hello, thank you', play: 'Play signs', input: 'Text to sign', speak: 'Speak result' },
   'hi-IN': { name: 'हिन्दी', sample: 'नमस्ते, धन्यवाद', play: 'संकेत चलाएँ', input: 'संकेत के लिए लिखें', speak: 'परिणाम सुनें' },
@@ -6,6 +8,8 @@ export const languages = {
 
 // The inherited avatar files are demonstrators. Their ISL fidelity is unverified.
 export const catalog = {
+  ...Object.fromEntries(Object.entries(recordedEntries).map(([key, entry]) =>
+    [key, [...entry.slice(0, 3), key === 'ANGRY' ? 'ANGRY' : undefined]])),
   HELLO: ['Hello|Hi', 'नमस्ते|नमस्कार', 'నమస్తే|నమస్కారం', 'HELLO'],
   THANKS: ['Thank you|Thanks', 'धन्यवाद|शुक्रिया', 'ధన్యవాదాలు|కృతజ్ఞతలు', 'THANKS'],
   YES: ['Yes', 'हाँ|हां', 'అవును', 'YES'],
@@ -15,7 +19,7 @@ export const catalog = {
   WHAT: ['What', 'क्या', 'ఏమిటి|ఏంటి', 'WHAT'],
   WHERE: ['Where', 'कहाँ|कहां', 'ఎక్కడ', 'WHERE'],
   YOU: ['You', 'आप|तुम', 'మీరు|నువ్వు', 'YOU'],
-  ANGRY: ['Angry', 'गुस्सा', 'కోపం', 'ANGRY'],
+
   SURPRISED: ['Surprised', 'हैरान', 'ఆశ్చర్యం', 'SURPRISED'],
   THINKING: ['Thinking', 'सोच रहा हूँ|सोच रही हूँ', 'ఆలోచిస్తున్నాను', 'THINKING'],
   SORRY: ['Sorry', 'माफ़ कीजिए|माफ कीजिए', 'క్షమించండి'],

@@ -59,6 +59,12 @@ def web_checks(browser):
     expect(page.get_by_text('Finished Thank you')).to_be_visible(timeout=10_000)
     page.get_by_role('button', name='Add message to conversation').click()
     expect(page.locator('.timeline')).to_contain_text('hello thank you unsupported')
+    page.get_by_text('Alternate Hello recording').click()
+    alternate = page.get_by_label('INCLUDE Hello recording')
+    expect(alternate).to_be_visible()
+    assert alternate.evaluate('video => video.play().then(() => video.duration > .5)')
+    page.get_by_text('Alternate Hello recording').click()
+    page.wait_for_function("() => document.querySelector('.recording-example').paused")
 
     page.get_by_label('Language', exact=True).select_option('te-IN')
     page.get_by_role('textbox').fill('నమస్తే')
@@ -68,6 +74,11 @@ def web_checks(browser):
     expect(page.locator('.sign-video')).to_have_count(0)
 
     page.get_by_label('Language', exact=True).select_option('hi-IN')
+    page.get_by_role('textbox').fill('शुभ रात्रि')
+    with page.expect_response(lambda response: response.url.endswith('/signs/GOODNIGHT.mp4')) as asset:
+        page.get_by_role('button', name='संकेत चलाएँ').click()
+    assert asset.value.ok
+    expect(page.get_by_text('Sign 1 of 1 शुभ रात्रि')).to_be_visible()
     page.get_by_role('button', name='Voice to sign Speak').click()
     expect(page.get_by_role('button', name='Start microphone')).to_be_disabled()
     page.get_by_role('checkbox').check()
@@ -230,6 +241,7 @@ def avatar_check(browser):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--avatar', action='store_true', help='Check the separate dist-avatar build')
+    parser.add_argument('--dist', default='dist-avatar', help='Build directory used with --avatar')
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as temp:
         fixture = Path(temp) / 'sign.y4m'
@@ -239,7 +251,7 @@ def main():
             command = ['node', 'node_modules/vite/bin/vite.js', 'preview',
                        '--host', '127.0.0.1', '--port', '4187', '--strictPort']
             if args.avatar:
-                command += ['--outDir', 'dist-avatar']
+                command += ['--outDir', args.dist]
             server = subprocess.Popen(command, cwd=ROOT, stdout=log, stderr=log)
             browser = None
             try:

@@ -20,7 +20,10 @@ export default function App() {
         <ConversationTimeline />
         <details className="privacy">
           <summary>Privacy and device support</summary>
-          <p>SignConnect processes camera frames in this browser. Conversation history is held in memory until you clear it or close the page.</p>
+          <p>On-device recognition processes camera frames in this browser. Conversation history stays in memory until you clear it or close the page.</p>
+          {import.meta.env.VITE_ENABLE_SERVER_RECOGNITION === '1' && (
+            <p>The optional server experiment receives short videos after you enable it and consent. The SignConnect service processes videos in memory and discards them after inference. Only use a deployment you trust.</p>
+          )}
           <p>Voice input requires your permission. Your browser may send microphone audio to its speech recognition provider. SignConnect uses installed, local voices for spoken results.</p>
         </details>
         <p className="credits"><a href={`${import.meta.env.BASE_URL}ATTRIBUTION.md`}>Dataset and software attribution</a></p>

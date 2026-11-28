@@ -21,3 +21,25 @@ test('the selected display vocabulary limits the available output', () => {
   assert.deepEqual(planSigns('Yes. Thank you.', 'en-IN', new Set(['THANKS'])),
     { signs: ['THANKS'], unknown: ['Yes'] })
 })
+
+test('recorded library covers 50 glosses with playable files and localized aliases', async () => {
+  const { recordedSigns } = await import('../src/sign/recordings.js')
+  const { stat } = await import('node:fs/promises')
+  assert.equal(recordedSigns.size, 50)
+  assert.deepEqual(planSigns('शुभ रात्रि रात', 'hi-IN', recordedSigns), { signs: ['GOODNIGHT', 'NIGHT'], unknown: [] })
+  for (const sign of recordedSigns) {
+    const file = await stat(new URL(`../public/signs/${sign}.mp4`, import.meta.url))
+    assert.ok(file.size > 1000, sign)
+  }
+  assert.deepEqual(planSigns('मेरी माँ आने वाला कल', 'hi-IN', recordedSigns),
+    { signs: ['MOTHER', 'TOMORROW'], unknown: ['मेरी'] })
+  assert.deepEqual(planSigns('సహాయం చేప', 'te-IN', recordedSigns), { signs: ['HELP', 'FISH'], unknown: [] })
+})
+
+test('server labels preserve English fallback language and localize mapped glosses', async () => {
+  const { formatBackendLabel } = await import('../src/sign/backend.js')
+  assert.deepEqual(formatBackendLabel('55.Thankyou', 'te-IN'), { text: 'ధన్యవాదాలు', locale: 'te-IN' })
+  assert.deepEqual(formatBackendLabel('3.Fish', 'hi-IN'), { text: 'मछली', locale: 'hi-IN' })
+  assert.deepEqual(formatBackendLabel('89.Waiter', 'hi-IN'), { text: 'Waiter', locale: 'en-IN' })
+  assert.deepEqual(formatBackendLabel('85.Night', 'hi-IN'), { text: 'रात', locale: 'hi-IN' })
+})

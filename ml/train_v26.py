@@ -166,8 +166,8 @@ def metrics(rows, predicted):
         per_class=counts,axes=[*LABELS,'ABSTAIN'],confusion=confusion_matrix(y,guess,labels=axes).tolist())
 
 
-def calibrate(model,rows,mode):
-    logits,dist=raw_scores(model,rows)
+def calibrate(model,rows,mode,score_function=raw_scores):
+    logits,dist=score_function(model,rows)
     y=np.array([LABELS.index(row['label']) for row in rows]); valid=logits.max(axis=1)>-1e5
     losses=[]
     for t in (.55,.75,1.,1.3,1.65,2.):

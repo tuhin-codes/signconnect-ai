@@ -85,7 +85,7 @@ export default function SignPlayback({ text, setText, source, children }) {
             </select>
           </div>
         </div>
-        <p className="muted">{output === 'recording' ? 'Playback uses isolated signs from the Amrita SLR dataset.' :
+        <p className="muted">{output === 'recording' ? 'Playback shows isolated signs in input order. ISL has its own grammar.' :
           'The inherited 3D clips are animation previews. Their accuracy as Indian Sign Language is unverified.'}</p>
         <div className="actions">
           <button lang={language} type="submit" disabled={!text.trim()}>{labels.play}</button>
@@ -105,6 +105,16 @@ export default function SignPlayback({ text, setText, source, children }) {
         <summary>Supported words</summary>
         <p lang={language}>{[...available].map(key => labelFor(key, language)).join(' · ')}</p>
       </details>
+      {output === 'recording' && (
+        <details className="vocabulary" onToggle={event => {
+          if (!event.currentTarget.open) event.currentTarget.querySelector('video')?.pause()
+        }}>
+          <summary>Alternate Hello recording</summary>
+          <p className="muted">An isolated Hello example from AI4Bharat’s INCLUDE dataset.</p>
+          <video className="recording-example" src={recordingUrl('HELLO-INCLUDE')} aria-label="INCLUDE Hello recording"
+            controls muted playsInline preload="none" />
+        </details>
+      )}
       <div role="status" className="playback-status">
         {job && !job.signs.length && <p>No supported signs found.</p>}
         {job?.unknown.length > 0 && <p>Unsupported input: <span lang={language}>{job.unknown.join(' · ')}</span></p>}

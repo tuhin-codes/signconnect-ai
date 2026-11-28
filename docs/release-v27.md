@@ -1,0 +1,12 @@
+# SignConnect V2.7 release
+
+- Recorded playback supports 50 glosses, including 42 additions to the V2.6 library, with an alternate Hello sample. Required English, Hindi and Telugu words are mapped to the same isolated video references. Input is processed as isolated glosses, with explicit review for unsupported text. Audio input and output still depend on the browser and installed speech voices.
+- The on-device recognition paths retain the eight-sign V2.5 and four-sign V2.6 research engines. The optional Python service adds the official 263-class OpenHands INCLUDE BiLSTM as an experiment. Its initial settings and data are documented. Current evidence does not support a broad release for assistive use.
+- The default web bundle contains the local experimental engines and recorded playback. The ZIP includes the optional backend and avatar source, the tracked original avatar assets, SignConnect research weights, benchmark summaries, licenses, and a full Git bundle with previous release tags. The external OpenHands tensors are installed directly from the checksum-verified upstream source.
+- The V2.7 landmark research covers frozen and fine-tuned variant recognition, supervised contrastive loss, prototype and energy rejection, holistic ablation, generic video transfer, and a late fusion comparison. [Results](evaluation-v27.md) · [Next study](collection-protocol-v27.md)
+
+## Verification scope
+
+Static and combined frontend production builds were executed. The automated JavaScript test suite covers multilingual parsing, the 50 playback files, on-device inference regressions and OpenHands label routing. Chromium exercised mobile layout, keyboard focus, accessibility checks, recorded playback, voice API adapters, the WebGL avatar, unmodified V2.5 and V2.6 camera and local-file inference, server consent and error handling, genuine OpenHands saved-video inference, automatic replay transport, and resource cleanup. Fish was recognized by the server when uploaded and misclassified as Brown during the automatic camera replay. Physical cameras, mobile handsets, speakers and microphones were not tested. The optional Docker configuration was reviewed and parsed, while container builds were not run in this environment.
+
+Public dataset terms, neutral risk language, and labeling for experimental modes remain visible at the point of use. The CC BY playback authorization comes from each publisher's data release. Verify rights before public use of inherited 3D assets.

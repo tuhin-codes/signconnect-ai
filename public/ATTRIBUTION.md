@@ -4,7 +4,13 @@
 
 Amrita SLR – Real Time ISL Dataset, version 1, by Renjith Sasidharan, Manazhy Rashmi, Krishnaraj S Nair, Heera Krishna N S, Karunya Muraleedharan, Nachiketh Gupta Bellamkonda, Suraneni Manideep Rao, Sohit Avvari, Poojari Bhanu Prakash and Davala Tejeswara Rao (2025). [Dataset](https://doi.org/10.17632/dtg9s785v8.1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-SignConnect used a subset of the data to train the included classifier. The eight demonstration videos were resized and re-encoded, and audio and original container metadata were removed. Clip filenames are listed in `ml/export_clips.py`. The bundled recordings and derived model use the same attribution. Inclusion does not imply endorsement by the contributors or institution.
+SignConnect used a subset of the data to train the included classifier. The 44 Amrita playback videos were resized and re-encoded, and audio and original container metadata were removed. The original eight clip filenames are listed in `ml/export_clips.py`. The 36 new Amrita recordings are identified by exact member name and hash in `docs/playback-provenance-v27.json` in the source archive. The bundled recordings and derived model use the same attribution. Inclusion does not imply endorsement by the contributors or institution.
+
+### INCLUDE recordings
+
+Sridhar et al. (2020), INCLUDE, AI4Bharat. [Dataset record](https://zenodo.org/records/4010759) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). SignConnect resized and re-encoded six additional glosses and an alternate Hello example, discarding audio and original container metadata. Exact member names and hashes appear in `docs/playback-provenance-v27.json` in the source archive.
+
+The playback labels follow the publishers' glosses. These recordings illustrate isolated signs.
 
 ## Third-party code and runtime assets
 
