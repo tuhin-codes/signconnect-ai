@@ -1,5 +1,6 @@
 """Production-build browser checks. Camera input replays a real ISL recording."""
 import argparse
+from statistics import median
 import os
 import subprocess
 import tempfile
@@ -41,7 +42,7 @@ def web_checks(browser):
     response = page.goto(ORIGIN)
     assert "frame-ancestors 'none'" in response.headers['content-security-policy']
     assert response.headers['x-content-type-options'] == 'nosniff'
-    expect(page.get_by_role('button', name='Start camera')).to_be_enabled()
+    expect(page.get_by_role('button', name='Start camera')).to_be_disabled()
     assert page.evaluate('document.documentElement.scrollWidth === innerWidth')
     audit = page.evaluate("async () => (await axe.run({runOnly: ['wcag2a', 'wcag2aa', 'wcag21aa']})).violations")
     assert not audit, [(item['id'], [node['target'] for node in item['nodes']]) for item in audit]
@@ -93,6 +94,8 @@ def camera_check(browser):
     page = context.new_page()
     violations = []
     requests = []
+    cdp = context.new_cdp_session(page)
+    cdp.send('Performance.enable')
     page.on('console', lambda message: violations.append(message.text)
             if 'Content Security Policy' in message.text else None)
     page.on('request', lambda request: requests.append(request.url))
@@ -102,6 +105,10 @@ def camera_check(browser):
         window.signTiming.push(...list.getEntries().map(e => [e.name, e.duration]));
       }).observe({entryTypes: ['measure']});""")
     page.goto(ORIGIN)
+    expect(page.get_by_role('button', name='Start camera')).to_be_disabled()
+    assert not any('/models/isl-v25-' in url for url in requests)
+    page.get_by_role('button', name='Enable recognition experiment').click()
+    expect(page.get_by_role('button', name='Start camera')).to_be_enabled()
     page.get_by_label('Language', exact=True).select_option('hi-IN')
     page.get_by_text('Recognize a local video clip').click()
     expect(page.locator('input[type=file]')).to_be_enabled()
@@ -130,8 +137,16 @@ def camera_check(browser):
     for name in ('SignConnect tracker', 'SignConnect classifier'):
         values = sorted(duration for measure, duration in page.evaluate('window.signTiming') if measure == name)
         assert values, name
-        print(f'{name}: n={len(values)} p50={values[len(values)//2]:.2f}ms '
-              f'p95={values[int((len(values)-1)*.95)]:.2f}ms', flush=True)
+        index = (len(values) - 1) * .95
+        lower = int(index)
+        p95 = values[lower] + (values[min(lower + 1, len(values) - 1)] - values[lower]) * (index - lower)
+        print(f'{name}: n={len(values)} p50={median(values):.2f}ms p95={p95:.2f}ms', flush=True)
+    metrics = {item['name']: item['value'] for item in cdp.send('Performance.getMetrics')['metrics']}
+    print(f"Browser JS heap sample (excludes WASM/GPU/decoder memory): {metrics['JSHeapUsedSize']/2**20:.2f} MiB", flush=True)
+    page.get_by_role('button', name='Disable recognition experiment').click()
+    expect(page.get_by_role('button', name='Start camera')).to_be_disabled()
+    expect(page.get_by_text('The recognition experiment is off.')).to_be_visible()
+    assert handle.evaluate("stream => stream.getTracks().every(track => track.readyState === 'ended')")
     page.get_by_role('button', name='Text to sign Enter').click()
     assert handle.evaluate("stream => stream.getTracks().every(track => track.readyState === 'ended')")
     assert not violations, violations

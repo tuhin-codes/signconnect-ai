@@ -1,0 +1,119 @@
+{
+  "threshold": 8,
+  "bits": 189,
+  "sampled": 402,
+  "failed_decodes": 0,
+  "compared_pairs": 57297,
+  "candidates": [
+    {
+      "distance": 6,
+      "left": "old_include/Greetings_1of2/48. Hello/MVI_0038.MOV",
+      "right": "fresh_include/Greetings_1of2/51. Good Morning/MVI_0046.MOV"
+    },
+    {
+      "distance": 4,
+      "left": "old_include/Greetings_1of2/48. Hello/MVI_9914.MOV",
+      "right": "fresh_include/Greetings_1of2/48. Hello/MVI_9915.MOV"
+    },
+    {
+      "distance": 4,
+      "left": "old_include/Greetings_1of2/48. Hello/MVI_9984.MOV",
+      "right": "fresh_include/Greetings_1of2/48. Hello/MVI_9983.MOV"
+    },
+    {
+      "distance": 8,
+      "left": "old_include/Greetings_1of2/48. Hello/MVI_9984.MOV",
+      "right": "fresh_include/Greetings_1of2/48. Hello/MVI_9982.MOV"
+    },
+    {
+      "distance": 6,
+      "left": "old_include/Greetings_1of2/51. Good Morning/MVI_0042.MOV",
+      "right": "fresh_include/Greetings_1of2/51. Good Morning/MVI_0043.MOV"
+    },
+    {
+      "distance": 6,
+      "left": "old_include/Greetings_1of2/51. Good Morning/MVI_9935.MOV",
+      "right": "fresh_include/Greetings_2of2/53. Good evening/MVI_9941.MOV"
+    },
+    {
+      "distance": 6,
+      "left": "old_include/Greetings_1of2/51. Good Morning/MVI_9993.MOV",
+      "right": "fresh_include/Greetings_1of2/48. Hello/MVI_9983.MOV"
+    },
+    {
+      "distance": 6,
+      "left": "old_include/Greetings_1of2/51. Good Morning/MVI_9993.MOV",
+      "right": "fresh_include/Greetings_2of2/54. Good night/MVI_0004.MOV"
+    },
+    {
+      "distance": 8,
+      "left": "old_include/Greetings_2of2/55. Thank you/MVI_0006.MOV",
+      "right": "fresh_include/Greetings_1of2/48. Hello/MVI_9983.MOV"
+    },
+    {
+      "distance": 6,
+      "left": "old_include/Greetings_2of2/55. Thank you/MVI_0006.MOV",
+      "right": "fresh_include/Greetings_1of2/48. Hello/MVI_9982.MOV"
+    },
+    {
+      "distance": 6,
+      "left": "old_include/Greetings_2of2/55. Thank you/MVI_0060.MOV",
+      "right": "fresh_include/Greetings_2of2/55. Thank you/MVI_0058.MOV"
+    },
+    {
+      "distance": 2,
+      "left": "old_include/Greetings_2of2/55. Thank you/MVI_0060.MOV",
+      "right": "fresh_include/Greetings_2of2/55. Thank you/MVI_0059.MOV"
+    },
+    {
+      "distance": 8,
+      "left": "old_include/Greetings_2of2/55. Thank you/MVI_9950.MOV",
+      "right": "fresh_include/Greetings_2of2/53. Good evening/MVI_9941.MOV"
+    },
+    {
+      "distance": 8,
+      "left": "old_include/Greetings_2of2/53. Good evening/MVI_0001.MOV",
+      "right": "fresh_include/Greetings_2of2/54. Good night/MVI_0004.MOV"
+    },
+    {
+      "distance": 4,
+      "left": "old_include/Greetings_2of2/53. Good evening/MVI_9942.MOV",
+      "right": "fresh_include/Greetings_2of2/53. Good evening/MVI_9943.MOV"
+    },
+    {
+      "distance": 6,
+      "left": "old_include/Greetings_2of2/53. Good evening/MVI_9942.MOV",
+      "right": "fresh_include/Greetings_2of2/54. Good night/MVI_9945.MOV"
+    },
+    {
+      "distance": 6,
+      "left": "old_include/Greetings_2of2/53. Good evening/MVI_9999.MOV",
+      "right": "fresh_include/Greetings_1of2/48. Hello/MVI_9983.MOV"
+    },
+    {
+      "distance": 8,
+      "left": "old_include/Greetings_2of2/53. Good evening/MVI_9999.MOV",
+      "right": "fresh_include/Greetings_1of2/48. Hello/MVI_9982.MOV"
+    },
+    {
+      "distance": 6,
+      "left": "old_include/Greetings_2of2/53. Good evening/MVI_9999.MOV",
+      "right": "fresh_include/Greetings_2of2/54. Good night/MVI_0004.MOV"
+    },
+    {
+      "distance": 2,
+      "left": "old_include/Greetings_2of2/54. Good night/MVI_0002.MOV",
+      "right": "fresh_include/Greetings_2of2/54. Good night/MVI_0004.MOV"
+    },
+    {
+      "distance": 4,
+      "left": "old_include/Greetings_2of2/54. Good night/MVI_9944.MOV",
+      "right": "fresh_include/Greetings_2of2/53. Good evening/MVI_9943.MOV"
+    },
+    {
+      "distance": 8,
+      "left": "old_include/Greetings_2of2/54. Good night/MVI_9944.MOV",
+      "right": "fresh_include/Greetings_2of2/54. Good night/MVI_9945.MOV"
+    }
+  ]
+}

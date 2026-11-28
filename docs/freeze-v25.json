@@ -1,0 +1,198 @@
+{
+  "release_candidate": "bilstm-attention",
+  "browser_sha256": "b56c57a1ddc296465761b6f7f556415c2bf2f4c45418892d2241b69c6b822646",
+  "stricter_sha256": "a24df9ef6b69dd12ca2b0bbe42a78c9e833ecac0976d38f194f0bd5297cc0af2",
+  "calibration_only_stricter": {
+    "known_total": 24,
+    "known_correct": 6,
+    "known_accuracy": 0.25,
+    "known_abstentions": 18,
+    "known_abstention_rate": 0.75,
+    "known_macro_f1": 0.325,
+    "unsupported_total": 21,
+    "unsupported_false_accepts": 0,
+    "unsupported_false_acceptance_rate": 0.0,
+    "per_class": {
+      "HELLO": {
+        "correct": 2,
+        "total": 3,
+        "recall": 0.6666666666666666
+      },
+      "NIGHT": {
+        "correct": 0,
+        "total": 3,
+        "recall": 0.0
+      },
+      "SORRY": {
+        "correct": 1,
+        "total": 3,
+        "recall": 0.3333333333333333
+      },
+      "STOP": {
+        "correct": 2,
+        "total": 3,
+        "recall": 0.6666666666666666
+      },
+      "STUDY": {
+        "correct": 0,
+        "total": 3,
+        "recall": 0.0
+      },
+      "THANKS": {
+        "correct": 0,
+        "total": 3,
+        "recall": 0.0
+      },
+      "TODAY": {
+        "correct": 1,
+        "total": 3,
+        "recall": 0.3333333333333333
+      },
+      "WELCOME": {
+        "correct": 0,
+        "total": 3,
+        "recall": 0.0
+      }
+    },
+    "confusion_labels": [
+      "BACKGROUND",
+      "HELLO",
+      "NIGHT",
+      "SORRY",
+      "STOP",
+      "STUDY",
+      "THANKS",
+      "TODAY",
+      "WELCOME",
+      "ABSTAIN"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        21
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "fresh_final_manifest_sha256": "eda0c25164a8ec8cad12488a35c442c07ca782fe57939309a7f569dbecfd32a1",
+  "prior_partitions": [
+    "Amrita train only for fits",
+    "Amrita validation only for selection and thresholds"
+  ],
+  "test_policy": "Do not change or select models, classes, thresholds or clip membership using either final result."
+}

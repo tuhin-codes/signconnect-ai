@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { useApp } from '../context/useApp'
 import { labelFor, languages } from '../sign/catalog'
-import { classifySamples, sampleInterval, validateTemporalModel } from '../sign/temporal'
+import { sampleInterval } from '../sign/temporal'
+import { classifyResearch, researchLabels, validateResearchModel } from '../sign/research'
 import { speak, trackRecording } from '../sign/media'
 import { createTracker } from '../sign/tracker'
 import { liveRecognizer } from '../sign/live'
@@ -24,12 +25,13 @@ export default function SignCamera() {
   const autoMode = useRef(false)
   const reviewPending = useRef(false)
   const [live, setLive] = useState(false)
+  const [experiment, setExperiment] = useState(false)
   const [model, setModel] = useState(null)
   const [enabled, setEnabled] = useState(false)
   const [ready, setReady] = useState(false)
   const [capturing, setCapturing] = useState(false)
   const [result, setResult] = useState(null)
-  const [status, setStatus] = useState('Loading recognition model…')
+  const [status, setStatus] = useState('The recognition experiment is off.')
   const [speechError, setSpeechError] = useState('')
   const [confirmed, setConfirmed] = useState(false)
 
@@ -40,21 +42,22 @@ export default function SignCamera() {
   }, [])
 
   useEffect(() => {
+    if (!experiment) return
     const controller = new AbortController()
-    fetch(`${import.meta.env.BASE_URL}models/isl-v24.json`, { signal: controller.signal })
+    fetch(`${import.meta.env.BASE_URL}models/isl-v25-research.json`, { signal: controller.signal })
       .then(response => {
         if (!response.ok) throw new Error('Missing recognition model')
         return response.json()
       })
       .then(value => {
-        setModel(validateTemporalModel(value))
+        setModel(validateResearchModel(value))
         setStatus('Camera is off.')
       })
       .catch(() => {
         if (!controller.signal.aborted) setStatus('The recognition model is unavailable.')
       })
     return () => controller.abort()
-  }, [])
+  }, [experiment])
 
   useEffect(() => {
     if (!enabled || !model) return
@@ -149,7 +152,7 @@ export default function SignCamera() {
     }
 
     function finishCapture() {
-      const prediction = classifySamples(recording.current.frames, model)
+      const prediction = classifyResearch(recording.current.frames, model)
       recording.current = null
       setCapturing(false)
       detect.reset()
@@ -211,7 +214,7 @@ export default function SignCamera() {
     try {
       const frames = await trackRecording(file, controller.signal)
       if (controller.signal.aborted) return
-      const prediction = classifySamples(frames, model)
+      const prediction = classifyResearch(frames, model)
       setResult(prediction)
       setStatus(prediction ? 'Review the suggested sign.' : 'No confident match. Try one supported sign.')
     } catch (error) {
@@ -235,7 +238,28 @@ export default function SignCamera() {
   return (
     <div>
       <h2>Sign to text & speech</h2>
-      <p className="muted">This pilot recognizes eight signs. Keep your hands and upper body visible, sign one word at a time, and check every suggestion before sharing it.</p>
+      <p className="muted">This eight-sign research model can miss signs or suggest the wrong word.</p>
+      <div className="actions">
+        <button type="button" aria-pressed={experiment} onClick={() => {
+          if (experiment) {
+            replay.current?.abort()
+            replay.current = null
+            setProcessingClip(false)
+            autoMode.current = false
+            setLive(false)
+            setEnabled(false)
+            setReady(false)
+            setCapturing(false)
+            setModel(null)
+            setResult(null)
+            setSpeechError('')
+            setStatus('The recognition experiment is off.')
+          } else {
+            setStatus('Loading recognition model…')
+          }
+          setExperiment(!experiment)
+        }}>{experiment ? 'Disable recognition experiment' : 'Enable recognition experiment'}</button>
+      </div>
       <div className="preview">
         <video ref={video} aria-label="Live camera preview" muted playsInline hidden={!enabled} />
         {!enabled && <span>Camera off</span>}
@@ -256,7 +280,7 @@ export default function SignCamera() {
         }}>{capturing ? 'Finish capture' : 'Capture sign'}</button>
       </div>
       <label className="check">
-        <input type="checkbox" checked={live} onChange={event => {
+        <input type="checkbox" disabled={!model} checked={live} onChange={event => {
           autoMode.current = event.target.checked
           setLive(event.target.checked)
         }} />
@@ -293,7 +317,7 @@ export default function SignCamera() {
         </div>
       )}
       {speechError && <p role="alert">{speechError}</p>}
-      {model && <p className="muted" lang={language}>Vocabulary: {model.labels.filter(label => label !== 'BACKGROUND')
+      {model && <p className="muted" lang={language}>Vocabulary: {researchLabels.filter(label => label !== 'BACKGROUND')
         .map(label => labelFor(label, language)).join(' · ')}</p>}
     </div>
   )

@@ -1,4 +1,5 @@
-import { classifySamples, hasHand } from './temporal.js'
+import { hasHand } from './temporal.js'
+import { classifyResearch } from './research.js'
 
 const minimumDuration = 450
 const pauseDuration = 250
@@ -35,7 +36,7 @@ export function liveRecognizer(model) {
       if (ended) reset()
       return null
     }
-    const result = classifySamples(samples, model)
+    const result = classifyResearch(samples, model)
     const repeat = result && result.label === lastLabel
     lastCheck = time
     lastLabel = result?.label
