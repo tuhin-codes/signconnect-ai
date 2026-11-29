@@ -1,0 +1,8 @@
+# OpenHands provenance
+
+The sign recognizer adapts the published OpenHands minimal-27 pose selection, shoulder-centering and scaling, LSTM and attention algorithms. The source code is available under Apache-2.0. The archive includes the upstream license. The project imports no upstream training runtime or Lightning callbacks.
+
+- AI4Bharat/OpenHands, `openhands/models/decoder/rnn.py`, `openhands/models/decoder/utils.py`, `openhands/models/encoder/graph/pose_flattener.py`, `openhands/datasets/pose_transforms.py` and `openhands/datasets/isolated/include.py`. [Source](https://github.com/AI4Bharat/OpenHands) · [Upstream license](https://github.com/AI4Bharat/OpenHands/blob/main/LICENSE.txt)
+- Selvaraj et al. (2022), *OpenHands: Making Sign Language Recognition Accessible with Pose-Based Pretrained Models across Languages*. [Paper](https://aclanthology.org/2022.acl-long.150/)
+- The optional research adapter downloads the 263-class INCLUDE BiLSTM and class metadata from the upstream `checkpoints_v1` release. The release's checkpoint redistribution terms were not separately confirmed. SignConnect distributes the pinned installer and derived SignConnect research weights, and retrieves the official OpenHands files directly at setup. [Upstream model catalog](https://openhands.ai4bharat.org/en/latest/instructions/models.html) · [Release](https://github.com/AI4Bharat/OpenHands/releases/tag/checkpoints_v1)
+- Google MediaPipe 0.10.21 supplies the holistic tracker and its bundled complexity-1 models. The exact stock OpenHands trainer used different preprocessing settings, as detailed in the research report. [MediaPipe](https://github.com/google-ai-edge/mediapipe)

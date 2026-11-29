@@ -1,0 +1,376 @@
+{
+  "video_policies": {
+    "mc3-frozen": {
+      "temperature": 2.0,
+      "score": 1.0,
+      "margin": 0.4,
+      "distance": 0.75,
+      "energy": 2.441234324960127
+    },
+    "v26-mc3-fusion": {
+      "temperature": 0.75,
+      "score": 0.4,
+      "margin": 0.05,
+      "distance": 1.85,
+      "energy": -2.5104999912866117
+    }
+  },
+  "video_validation": {
+    "mc3-frozen": {
+      "amrita": {
+        "known_total": 12,
+        "known_correct": 0,
+        "known_abstained": 12,
+        "unsupported_total": 33,
+        "unsupported_false_accepts": 0,
+        "macro_f1": 0.0,
+        "per_class": {
+          "HELLO": {
+            "correct": 0,
+            "total": 3
+          },
+          "NIGHT": {
+            "correct": 0,
+            "total": 3
+          },
+          "THANKS": {
+            "correct": 0,
+            "total": 3
+          },
+          "TODAY": {
+            "correct": 0,
+            "total": 3
+          }
+        },
+        "axes": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "THANKS",
+          "TODAY",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            33
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "include": {
+        "known_total": 14,
+        "known_correct": 0,
+        "known_abstained": 14,
+        "unsupported_total": 34,
+        "unsupported_false_accepts": 0,
+        "macro_f1": 0.0,
+        "per_class": {
+          "HELLO": {
+            "correct": 0,
+            "total": 5
+          },
+          "NIGHT": {
+            "correct": 0,
+            "total": 3
+          },
+          "THANKS": {
+            "correct": 0,
+            "total": 5
+          },
+          "TODAY": {
+            "correct": 0,
+            "total": 1
+          }
+        },
+        "axes": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "THANKS",
+          "TODAY",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            34
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "v26-mc3-fusion": {
+      "amrita": {
+        "known_total": 12,
+        "known_correct": 6,
+        "known_abstained": 6,
+        "unsupported_total": 33,
+        "unsupported_false_accepts": 1,
+        "macro_f1": 0.5,
+        "per_class": {
+          "HELLO": {
+            "correct": 0,
+            "total": 3
+          },
+          "NIGHT": {
+            "correct": 3,
+            "total": 3
+          },
+          "THANKS": {
+            "correct": 3,
+            "total": 3
+          },
+          "TODAY": {
+            "correct": 0,
+            "total": 3
+          }
+        },
+        "axes": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "THANKS",
+          "TODAY",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "include": {
+        "known_total": 14,
+        "known_correct": 7,
+        "known_abstained": 7,
+        "unsupported_total": 34,
+        "unsupported_false_accepts": 0,
+        "macro_f1": 0.39285714285714285,
+        "per_class": {
+          "HELLO": {
+            "correct": 2,
+            "total": 5
+          },
+          "NIGHT": {
+            "correct": 0,
+            "total": 3
+          },
+          "THANKS": {
+            "correct": 5,
+            "total": 5
+          },
+          "TODAY": {
+            "correct": 0,
+            "total": 1
+          }
+        },
+        "axes": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "THANKS",
+          "TODAY",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            34
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "checkpoint_sha256": {
+    "baseline": "2e970280434a8ccc35a8fb54cf434765ebecea63b9d5ab5350b1b110822b3f5c",
+    "video_head": "85e22b23a94cef28201137d76a51c9a522b665e1362c4d5938e3e84fac2a2777",
+    "frozen-shared": "85fa9f799bb34a02140e2ed42d0efaa0c50cc8aefd68855e3c58c221b5cc458c",
+    "frozen-variants": "0c454aa343385c7727aa9bce2a50c0d45eb2c528e3a58fdf3cd3bf47538fbbd5",
+    "tuned-variants": "6667784d2593b436786a9fa5c65bf157067bf37495d5aea128d524ad35f6af8e",
+    "contrastive-variants": "902228cc38afafb29751316afc58c313b8206429267cf0c517dc216fd72c7926"
+  },
+  "manifests": {
+    "development-v26.csv": "fd680e8e45b59b195be4f61cb228d79ca67bd5a5ea0f34cb441f403e232bc948",
+    "amrita-v24-manifest.csv": "f3c8903e4712b6b27a9e933bbd27eccf8a7e5325b04386d39d22edfbb79fd0c1",
+    "include-external-manifest.csv": "4a0950cc6915b96c695cbf76baf8f6137862cc1d83572efd3262947a9c2094e2",
+    "include-v25-final-manifest.csv": "eda0c25164a8ec8cad12488a35c442c07ca782fe57939309a7f569dbecfd32a1",
+    "isl500-v26-final-manifest.csv": "d6badce472de7fd8cd919477cc53ab7be68b96df295dac2779d46189df47088d",
+    "bridge-v27-final-manifest.csv": "0b217ccf63efd15af494fca443c8288a6319b660fdd317d0fb6bbf959ead1c03"
+  }
+}

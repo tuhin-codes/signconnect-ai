@@ -1,0 +1,346 @@
+[
+  {
+    "label": "BIRD",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "1.bird/Bird -1.mp4",
+    "source_sha256": "b82e5d4d651df9924959b080476bf7fb66d8b55dabf098f84f83a810d4f55345",
+    "distribution_sha256": "74c8b8ee9884f99c6547e0b3984ab4b4221f4e66c48df92a1ce33660d661d740"
+  },
+  {
+    "label": "BLACK",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "2.black/Black -1.mp4",
+    "source_sha256": "3bee503a25e22ea6c61f0d71d73c6ee17d3df20c6e24c7707af6a14cbd5b46bb",
+    "distribution_sha256": "35521fe954abfaa713c1c9efdc46c3f30a442b8433acb0e96d1084be220aeec1"
+  },
+  {
+    "label": "CAT",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "3.cat/NachikethCat1.mp4",
+    "source_sha256": "8690716388bd26a615ccc517381a9b72d629e19aa12e94caa1030e71cb718fce",
+    "distribution_sha256": "0c820bc43dcd4bd6f1fcaec571f35c8c2a8d3a616d9d59b76b56bdb727ca6ef0"
+  },
+  {
+    "label": "COW",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "4.cow/Cow -1.mp4",
+    "source_sha256": "1d744d544a1b87b3dd9e2bab5336b5cf86202d92ccf5a60b80d6a1f026343c5d",
+    "distribution_sha256": "25aee95fe3b82a0906cf03e77b5d134dd4693ab8cb2f5d33ab663a57274acfbf"
+  },
+  {
+    "label": "DOG",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "5.dog/NachikethDog2.mp4",
+    "source_sha256": "8e7aabde73db00e38b5b96b643e56df8e1772aed7a356777a149323ba04956dd",
+    "distribution_sha256": "65447d1542cc8509cb91a779290975f47a4a8d690a86cde6208feaeb92546fd5"
+  },
+  {
+    "label": "FISH",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "6.fish/Fish -1.mp4",
+    "source_sha256": "9b94491520a0badf58d4a8d03033a68f0c44322642756950713aa7fe4b62a5cf",
+    "distribution_sha256": "c2743ec4597e2f319259d792e0be8012821a343d5cc447e7bead6f9367431d80"
+  },
+  {
+    "label": "MONSOON",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "11.monsoon/Monsoon -1.mp4",
+    "source_sha256": "03f860e5cc49169ecb701d4c25e8b7a702d5cc2bdfe01169840f447063e3b520",
+    "distribution_sha256": "499253e4fd2327db83767d62d634c391603dfc983eb37173079935cc2e761bd0"
+  },
+  {
+    "label": "AFTERNOON",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "12.afternoon/Afternoon -1.mp4",
+    "source_sha256": "57b73be4b70c0b00fd19df0c2932d5f24ecd012f6cbdfee1190a9d1e5a289691",
+    "distribution_sha256": "dc263994bdf4207ed926e7e93241e52121b42adb324e0751b6882be705691e25"
+  },
+  {
+    "label": "ANGRY",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "13.angry/Angry -1.mp4",
+    "source_sha256": "a174cc4fe904dcbf7cfd9cc2ef8c85193be5851e7390699279e4a723b4aaa4e0",
+    "distribution_sha256": "efd679ed1f8d31145d7083652fe5054d48050889cf9415beea7323a80411114c"
+  },
+  {
+    "label": "BAD",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "14.bad/Bad -1.mp4",
+    "source_sha256": "cc1e02dc03be970d53c2aa17f86aa87b0bedea2c02b3e9b3dddd0d324bf93ba9",
+    "distribution_sha256": "1e1553e595c52808005cfe092ace73cdf885b08d5fdeb8a7502e1cefc7e32c16"
+  },
+  {
+    "label": "BOY",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "15.boy/Boy -1.mp4",
+    "source_sha256": "b8c29a6027f35f27a6b65ace4ba7fc7f189237262e6baa398e6f1dbd6f7da525",
+    "distribution_sha256": "f300df445d46e496177592b163ecd418da90e396fa1e22014d24e9c391cd46d0"
+  },
+  {
+    "label": "EAT",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "16.eat/Eat -1.mp4",
+    "source_sha256": "d8c95d168c37335b333d4fc493ad2f26c9279894fed31c556789b327eae5ab1a",
+    "distribution_sha256": "cf4dd5641cc4a4b4789036a94729e37f9d49fcd76ff10e101a0e367914c68227"
+  },
+  {
+    "label": "FRIEND",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "17.friend/Friend -1.mp4",
+    "source_sha256": "cd014b790e2821d84352433fc000634bcb3f24780f493520e0920673a8fc64d6",
+    "distribution_sha256": "5fce617e1ceda93fd2df0c6b240a19dcc68ae3c33c31b86a6acedd9632b51a38"
+  },
+  {
+    "label": "DRINK",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "18.drinking/Drinking -1.mp4",
+    "source_sha256": "e3e2955d8b31334d3039b4c8410027d0442209fcaaca33a080c4ac910af31918",
+    "distribution_sha256": "6d58c2dd6f154a6a65aa3b992d1ad26111d7272eeba78dcbabd8ceac41a5056d"
+  },
+  {
+    "label": "GIRL",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "19.girl/manideep girl-1.mp4",
+    "source_sha256": "56c984b64a9632bde834634f2aed23fe8ee98e38d609a9efa473d06ed3976bd2",
+    "distribution_sha256": "ad429dad8c7acc078d1ca596ec79ee3e9333abcae000a4dc80ad5abd10977209"
+  },
+  {
+    "label": "BROTHER",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "20.brother/manideepbrother-1.mp4",
+    "source_sha256": "1a3c0242eee8c626be510bbf49f155c4d2e230cecfcb734b7b09d79b1bb6ea7f",
+    "distribution_sha256": "b7b51497ee229eb79e1556dc9edec4e1f4e2eea0162e0d53466e0ae0236dd5fc"
+  },
+  {
+    "label": "GOOD",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "21.good/manideepgood-1.mp4",
+    "source_sha256": "49f8d1d09947a8b065d415ff4aac46b76cef1804db88364d6248e2e358f70f36",
+    "distribution_sha256": "3e6650a78a8e5b9da250c6a3b90336f1ddc02418db2aee50f14d43fb61c90aac"
+  },
+  {
+    "label": "FATHER",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "22.father/manideepfather-1.mp4",
+    "source_sha256": "7d6a6b3eaff3154f4856d7eada16f8e744ce10819c26dd0657a4f7ce2b5d844b",
+    "distribution_sha256": "60d063e50098b008b512232041c82c54e62bea6298a668f9ee464d66c4fd3bd7"
+  },
+  {
+    "label": "EVENING",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "23.evening/manideepevening-1.mp4",
+    "source_sha256": "b7546338b024cd09db5633d5ae3811b7fd1ae4260cd502d31cd03eec3fb3365a",
+    "distribution_sha256": "99752e2534c36375fac8b41c2726a82cdd82a6e619a38cf3a06a6437ca3a2145"
+  },
+  {
+    "label": "HELP",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "24.help/manideephelp-1.mp4",
+    "source_sha256": "4bbeb001c2a998dcb884a06620b2e2b9c574db30cd32fa3f26ec805ea1efb13c",
+    "distribution_sha256": "b71137e0d337ce8f0bb19b9211c673032dde5748766f21bc22d280551b75d4a3"
+  },
+  {
+    "label": "MOTHER",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "25.mother/manideepmother-1.mp4",
+    "source_sha256": "f8cf4c3fb22a4162672277e5b43646aa0345a41d511f8dbcd3296aa3a0572605",
+    "distribution_sha256": "cf9d9cb2eb4bc5b0d2409eda666f6b318c04b9b2d48dd063c45e8d0a12cd8f82"
+  },
+  {
+    "label": "NAME",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "26.NAME/manideepname-1.mp4",
+    "source_sha256": "4e545812a0aaf71aa00a944c61a5c591a32cc59fa7f77892dc1aaf7fdadfe913",
+    "distribution_sha256": "bbbe7243d02c879675d2055237f9d531597a70ee2eda9964bdb5fa001c07144e"
+  },
+  {
+    "label": "MUSIC",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "28.Music/Music1.mov",
+    "source_sha256": "42a75f213b62a2564bea20bc5f03ff824e22e06f09a99ee8413ff9f44cc757e8",
+    "distribution_sha256": "b817833257576d42c6018fe9c9d2c98c9b028b30c7212a85f5f597cb9fffb6d2"
+  },
+  {
+    "label": "NOSE",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "29.nose/KrishnarajNose1.mp4",
+    "source_sha256": "c90fcb7bf9786f11204c0b5b627b70fa4bdcfbad6528bbad3f52d4953b847150",
+    "distribution_sha256": "aff4f483af90c765b01fc68277d6a3b8a41e53739d41723106a99809d2b32dee"
+  },
+  {
+    "label": "SLEEP",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "30.sleep/KrishnarajSleep1.mp4",
+    "source_sha256": "1d72423b58a5444ac5eb2232711dfed19982dabfbdf26450e61500264fb87780",
+    "distribution_sha256": "1b79015ed274e95f366669491a8b9b3b4fb82382905572cd64000b24320e2643"
+  },
+  {
+    "label": "SIT",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "31.sit/KrishnarajSit1.mp4",
+    "source_sha256": "abde836a434fa948f128cbf5ba2e91523b12a2da0e81712df0d5ad8257cd9109",
+    "distribution_sha256": "d569ee4d5e8a2bb98f878cbf4366dd63b93dc8b81e8babae58963bbffb1c42e2"
+  },
+  {
+    "label": "STAND",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "33.stand/KrishnarajStand1.mp4",
+    "source_sha256": "16aa7851086d1107d77382bb57ecd015b41848e1e9d716ff4dc8218dde1ff489",
+    "distribution_sha256": "bec5debdd44a049a9e706ff743eb0ad402fa9a76e8d1d0acebcc2375438186b4"
+  },
+  {
+    "label": "STUDENT",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "35.student/KrishnarajStudent1.mp4",
+    "source_sha256": "ea782c7d7bb4490f934072fd217776fdc1a50ecc0c844f1027daa853088afcbd",
+    "distribution_sha256": "cbcf52a7851bc7fd0a91435d0e7ba9269d5fd7ca0511ccfcb9e912b846e1aaa3"
+  },
+  {
+    "label": "TEACHER",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "37.teacher/Teacher1.mov",
+    "source_sha256": "bf626aa8055170e1c60e005b771520df268aba14b7863f1974ba2f92b86ae824",
+    "distribution_sha256": "83e33faf5f98c2a25bf10ad6d4dcdf0426de5a694439866655d267c5923d9612"
+  },
+  {
+    "label": "TOMORROW",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "40.tommorow/krishnarajtommorow_1.mp4",
+    "source_sha256": "4886fe2af199e08f00d7555afc63a7f636ad4cf1eb6fd611640ae3b4c2d9363f",
+    "distribution_sha256": "1798b4bcc6be9e30f1ccce81f97e24ee71c63e19cb387cc819a471cafbb1b536"
+  },
+  {
+    "label": "WORK",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "42.work/krishnarajwork_1.mp4",
+    "source_sha256": "b7f47393a1f9fe6a977f2d5e1d7e47813b7e61cd918fa14d7ec309982128f667",
+    "distribution_sha256": "c959e7aa40d99f0d86a19efa73a3fba0e975b226b7e86ecccb5ab4bfd5067221"
+  },
+  {
+    "label": "YESTERDAY",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "43.yesterday/krishnarajyesterday_1.mp4",
+    "source_sha256": "d13ed3ee2c7a5dde23d749b8f096efd5c1b41e2c1ad96f33dcbf55fddbb05219",
+    "distribution_sha256": "b0a00d55465e4c748bf3a393988cacbc21f7c1d313c3ec1960d98777e34c2c94"
+  },
+  {
+    "label": "TEETH",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "44.teeth/KrishnarajTeeth1.mp4",
+    "source_sha256": "bedab56615850aee0ae173ecad1a785535421c756aa83b3468302f7db2723bcb",
+    "distribution_sha256": "5d641373e7221ef67c10a33a2799c78c906312aef67509f3b60885e9a79622d0"
+  },
+  {
+    "label": "HAND",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "45.hand/krishnarajhand3.mp4",
+    "source_sha256": "59b8bb46d70285fe2facfbc09de4f1927f0f2bdc541f65de91d4b63838124df2",
+    "distribution_sha256": "e28134687cc058661fbb59ea83ab83d93ade592e162ed0242bea1737ca171115"
+  },
+  {
+    "label": "WRITE",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "46.write/KrishnarajWrite1.mp4",
+    "source_sha256": "2895f07a54fb6c66f87b8095ccbe143a0c8f2ecf36d9944e151b280c6c7a297c",
+    "distribution_sha256": "544e52c3b9f3b32288258a649250613b9642ea81977517a677fd6544bc7b47e5"
+  },
+  {
+    "label": "RING",
+    "dataset": "Amrita SLR v1",
+    "license": "CC BY 4.0",
+    "member": "48.ring/KrishnarajRing1.mp4",
+    "source_sha256": "3d5cf75cadf4283cf987eb174c9baeec985d5f78fa71929e5a5f16219a13ca1f",
+    "distribution_sha256": "701610a90e4c80c0d31ead47f1890192769a20c5a8bc3a18cb2801c935fafbad"
+  },
+  {
+    "label": "GOODMORNING",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "member": "Greetings_1of2/51. Good Morning/MVI_0044.MOV",
+    "source_sha256": "07bb1994607309a6f1d2b555eaf52bde94df0712bd76b2509c454aed38268793",
+    "distribution_sha256": "b86606c222a15173454c2854965a3d758907145dcc43acb34947cec21cfb4f29"
+  },
+  {
+    "label": "GOODEVENING",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "member": "Greetings_2of2/53. Good evening/MVI_0052.MOV",
+    "source_sha256": "216ed92b576af3a57b27f7c585fa74b5d3746638136c05a95fc01d3f249ecdf7",
+    "distribution_sha256": "457699914fb9753e1bc6b9603a5c0f8b7b7f6ced6688e2af56630e16067106cb"
+  },
+  {
+    "label": "GOODNIGHT",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "member": "Greetings_2of2/54. Good night/MVI_0003.MOV",
+    "source_sha256": "719ff0f6ac61dc41bd186df9c064b55a606c065a39d1b84a49a4fe5ba770a3e4",
+    "distribution_sha256": "4cecc9234e24a74a72c9383b3ee548ba0778fed5b77fa3304919d85d5c5dc713"
+  },
+  {
+    "label": "HOWAREYOU",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "member": "Greetings_1of2/49. How are you/MVI_0034.MOV",
+    "source_sha256": "ea7fe9658f3db5f91a199862ba00fd27fb9583ac8d6ed4c9dfbcc12487b5e129",
+    "distribution_sha256": "946e220b20ef3c775d6f463d032030716847ffea34e179a837398a8a09dcdd2b"
+  },
+  {
+    "label": "MORNING",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "member": "Days_and_Time_3of3/82. Morning/MVI_4653.MOV",
+    "source_sha256": "15820ab0d61abdae62cb8b283a9926752d4593985b4f1b4a9968b6337f3be08d",
+    "distribution_sha256": "3b6dd810198f61eb1ef8254732588e75ec193295e30cff807750ec5eae60a244"
+  },
+  {
+    "label": "SUNDAY",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "member": "Days_and_Time_1of3/66. Sunday/MVI_4586.MOV",
+    "source_sha256": "007a66be67c1ff46be9f275357f57bda9986d32a7fb04fed14b91eda1156e347",
+    "distribution_sha256": "f7a3eb34a6d8cb2f22ea21a4bbf846693269404c200c26c380cd3d195c6006ae"
+  },
+  {
+    "label": "HELLO-INCLUDE",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "member": "Greetings_1of2/48. Hello/MVI_0030.MOV",
+    "source_sha256": "1dae0bc5d76aa58e67e002949dbf16507c6bd24643602d525ba738e0356d5fbe",
+    "distribution_sha256": "5e16ab9b506da2e5bd4ab92aab61c5a0a82c48073eabc5281c62b7bbcc976c2d"
+  }
+]

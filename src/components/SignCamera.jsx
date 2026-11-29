@@ -1,306 +1,306 @@
-import { useEffect, useRef, useState } from "react";
-import { Hands } from "@mediapipe/hands";
-import { Camera } from "@mediapipe/camera_utils";
-import { drawConnectors, drawLandmarks } from "@mediapipe/drawing_utils";
-import { HAND_CONNECTIONS } from "@mediapipe/hands";
-import { useApp } from "../context/AppContext";
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { useApp } from '../context/useApp'
+import { labelFor } from '../sign/catalog'
+import { sampleInterval } from '../sign/temporal'
+import { classifyResearch, researchLabels, validateResearchModel } from '../sign/research'
+import { trackRecording } from '../sign/media'
+import { createTracker } from '../sign/tracker'
+import { liveRecognizer } from '../sign/live'
+import PredictionReview from './PredictionReview'
 
-export default function SignCamera() {
-  const videoRef = useRef(null);
-  const canvasRef = useRef(null);
-  const cameraRef = useRef(null);
+function cameraError(error) {
+  switch (error.name) {
+    case 'NotAllowedError': return 'Camera permission was denied.'
+    case 'NotFoundError': return 'No camera was found.'
+    case 'NotReadableError': return 'The camera is busy or unavailable.'
+    default: return 'Camera or hand tracking failed to start. Try restarting the camera.'
+  }
+}
 
-  const lastSignRef = useRef("NONE");
-  const stableCountRef = useRef(0);
-  const lastDetectTimeRef = useRef(0);
+export default function SignCamera({ profile }) {
+  const { language } = useApp()
+  const video = useRef(null)
+  const replay = useRef(null)
+  const [processingClip, setProcessingClip] = useState(false)
+  const recording = useRef(null)
+  const autoMode = useRef(false)
+  const reviewPending = useRef(false)
+  const [live, setLive] = useState(false)
+  const [experiment, setExperiment] = useState(false)
+  const [model, setModel] = useState(null)
+  const [enabled, setEnabled] = useState(false)
+  const [ready, setReady] = useState(false)
+  const [capturing, setCapturing] = useState(false)
+  const [result, setResult] = useState(null)
+  const [status, setStatus] = useState('The recognition experiment is off.')
+  const reviewId = useRef(0)
 
-  // 🔊 ADDED (voice memory)
-  const lastSpokenSignRef = useRef("");
+  const showSuggestion = useCallback(prediction => {
+    reviewPending.current = true
+    setResult({ ...prediction, id: ++reviewId.current })
+    setStatus(prediction?.label ? 'Review the suggested sign.' : 'No confident match.')
+  }, [])
 
-  const [cameraOn, setCameraOn] = useState(false);
-  const [detectedSign, setDetectedSign] = useState("NONE");
+  useEffect(() => () => {
+    const active = replay.current
+    replay.current = null
+    active?.abort()
+  }, [])
 
-  const { addToTimeline } = useApp();
-
-  /* -------------------- VOICE (ADDED) -------------------- */
-  const speakSign = (text) => {
-    if (!window.speechSynthesis) return;
-    if (lastSpokenSignRef.current === text) return;
-    if (text === "UNKNOWN" || text === "NONE") return;
-
-    window.speechSynthesis.cancel();
-
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = "en-US";
-    utterance.rate = 0.9;
-    utterance.pitch = 1;
-    utterance.volume = 1;
-
-    window.speechSynthesis.speak(utterance);
-    lastSpokenSignRef.current = text;
-  };
-
-  /* -------------------- GEOMETRY HELPERS -------------------- */
-  const dist = (a, b) =>
-    Math.hypot(a.x - b.x, a.y - b.y);
-
-  const palm = (lm) => lm[0];
-
-  const fingerExtended = (tip, pip, lm) =>
-    dist(tip, palm(lm)) > dist(pip, palm(lm)) + 0.035;
-
-  const fingerFolded = (tip, pip, lm) =>
-    dist(tip, palm(lm)) < dist(pip, palm(lm));
-
-  // ✅ ADDED
-  const fingerTouching = (a, b) => dist(a, b) < 0.045;
-
-  /* -------------------- ONE HAND SIGNS -------------------- */
-  const detectOneHand = (lm) => {
-    const thumb = lm[4];
-    const index = lm[8];
-    const middle = lm[12];
-    const ring = lm[16];
-    const pinky = lm[20];
-
-    const indexUp = fingerExtended(index, lm[6], lm);
-    const middleUp = fingerExtended(middle, lm[10], lm);
-    const ringUp = fingerExtended(ring, lm[14], lm);
-    const pinkyUp = fingerExtended(pinky, lm[18], lm);
-    const thumbUp = fingerExtended(thumb, lm[3], lm);
-
-    const indexDown = fingerFolded(index, lm[6], lm);
-    const middleDown = fingerFolded(middle, lm[10], lm);
-    const ringDown = fingerFolded(ring, lm[14], lm);
-    const pinkyDown = fingerFolded(pinky, lm[18], lm);
-
-    /* -------- EXISTING RULES (UNCHANGED) -------- */
-
-    if (
-      thumbUp &&
-      indexDown &&
-      middleDown &&
-      ringDown &&
-      pinkyDown
-    ) return "THUMBS UP";
-
-    if (
-      indexUp &&
-      middleDown &&
-      ringDown &&
-      pinkyDown
-    ) return "YOU";
-
-    if (
-      thumbUp &&
-      indexDown &&
-      middleDown &&
-      ringDown
-    ) return "ME";
-
-    if (
-      indexUp &&
-      middleUp &&
-      ringUp &&
-      pinkyUp
-    ) return "HELLO";
-
-    if (
-      indexUp &&
-      middleUp &&
-      ringUp &&
-      pinkyUp &&
-      thumbUp &&
-      index.y < palm(lm).y
-    ) return "THANK YOU";
-
-    if (
-      indexDown &&
-      middleDown &&
-      ringDown &&
-      pinkyDown
-    ) return "YES";
-
-    /* -------- ADDED DAY-TO-DAY SIGNS -------- */
-
-    // ❤️ LOVE
-    if (
-      thumbUp &&
-      indexUp &&
-      pinkyUp &&
-      middleDown &&
-      ringDown
-    ) return "LOVE";
-
-    // 👌 OKAY
-    if (
-      fingerTouching(thumb, index) &&
-      middleUp &&
-      ringUp &&
-      pinkyUp
-    ) return "OKAY";
-
-    // ☎️ CALL ME
-    if (
-      thumbUp &&
-      pinkyUp &&
-      indexDown &&
-      middleDown &&
-      ringDown
-    ) return "CALL ME";
-
-    // ❌ NO
-    if (
-      indexDown &&
-      middleDown &&
-      ringUp &&
-      pinkyUp
-    ) return "NO";
-
-    return "UNKNOWN";
-  };
-
-  /* -------------------- TWO HAND SIGNS -------------------- */
-  const detectTwoHand = (h1, h2) => {
-    const s1 = detectOneHand(h1);
-    const s2 = detectOneHand(h2);
-
-    if (s1 === s2 && s1 !== "UNKNOWN") return s1;
-
-    if (
-      fingerFolded(h1[8], h1[6], h1) &&
-      fingerFolded(h2[8], h2[6], h2)
-    ) return "YES";
-
-    if (
-      fingerExtended(h1[8], h1[6], h1) &&
-      fingerExtended(h2[8], h2[6], h2)
-    ) return "STOP";
-
-    return "UNKNOWN";
-  };
-
-  /* -------------------- MEDIAPIPE -------------------- */
   useEffect(() => {
-    if (!cameraOn) return;
+    if (!experiment) return
+    const controller = new AbortController()
+    const asset = profile === 'legacy' ? 'isl-v25-research.json' : 'isl-v26-research.json'
+    fetch(`${import.meta.env.BASE_URL}models/${asset}`, { signal: controller.signal })
+      .then(response => {
+        if (!response.ok) throw new Error('Missing recognition model')
+        return response.json()
+      })
+      .then(value => {
+        setModel(validateResearchModel(value))
+        setStatus('Camera is off.')
+      })
+      .catch(() => {
+        if (!controller.signal.aborted) setStatus('The recognition model is unavailable.')
+      })
+    return () => controller.abort()
+  }, [experiment, profile])
 
-    const video = videoRef.current;
-    const canvas = canvasRef.current;
-    const ctx = canvas.getContext("2d");
+  useEffect(() => {
+    if (!enabled || !model) return
+    const preview = video.current
+    let disposed = false
+    let tracker
+    let stream
+    let frameId
+    let lastSample = -Infinity
+    let wasLive = false
+    const detect = liveRecognizer(model)
 
-    const hands = new Hands({
-      locateFile: (file) =>
-        `https://cdn.jsdelivr.net/npm/@mediapipe/hands/${file}`,
-    });
-
-    hands.setOptions({
-      maxNumHands: 2,
-      modelComplexity: 1,
-      minDetectionConfidence: 0.75,
-      minTrackingConfidence: 0.75,
-    });
-
-    hands.onResults((results) => {
-      if (!video.videoWidth) return;
-
-      canvas.width = video.videoWidth;
-      canvas.height = video.videoHeight;
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-      if (!results.multiHandLandmarks) {
-        lastSignRef.current = "NONE";
-        stableCountRef.current = 0;
-        lastSpokenSignRef.current = "";
-        setDetectedSign("NONE");
-        return;
+    function stopOnHide() {
+      if (document.visibilityState === 'hidden') {
+        setEnabled(false)
+        setCapturing(false)
+        setReady(false)
+        setStatus('Camera stopped when this tab was hidden.')
       }
+    }
+    document.addEventListener('visibilitychange', stopOnHide)
 
-      results.multiHandLandmarks.forEach((lm) => {
-        drawConnectors(ctx, lm, HAND_CONNECTIONS, {
-          color: "#22c55e",
-          lineWidth: 2,
-        });
-        drawLandmarks(ctx, lm, {
-          color: "#22c55e",
-          radius: 3,
-        });
-      });
+    const videoCallbacks = typeof preview.requestVideoFrameCallback === 'function'
+    function schedule() {
+      frameId = videoCallbacks
+        ? preview.requestVideoFrameCallback((now, metadata) => run(now, metadata.mediaTime * 1000))
+        : requestAnimationFrame(now => run(now, preview.currentTime * 1000))
+    }
 
-      const now = Date.now();
-      if (now - lastDetectTimeRef.current < 220) return;
-      lastDetectTimeRef.current = now;
-
-      let sign = "UNKNOWN";
-
-      if (results.multiHandLandmarks.length === 1) {
-        sign = detectOneHand(results.multiHandLandmarks[0]);
-      } else if (results.multiHandLandmarks.length === 2) {
-        sign = detectTwoHand(
-          results.multiHandLandmarks[0],
-          results.multiHandLandmarks[1]
-        );
+    function run(now, mediaTime) {
+      if (disposed) return
+      const live = autoMode.current && !reviewPending.current
+      if (live !== wasLive) {
+        detect.reset()
+        wasLive = live
       }
-
-      if (sign === lastSignRef.current) {
-        stableCountRef.current++;
-      } else {
-        stableCountRef.current = 0;
+      try {
+        if ((recording.current || live) && preview.readyState >= 2 && mediaTime - lastSample >= sampleInterval - 3) {
+          const sample = tracker.observe(preview, Math.round(mediaTime))
+          lastSample = mediaTime
+          if (recording.current) recording.current.frames.push(sample)
+          else if (live) {
+            const suggestion = detect.observe(sample)
+            if (suggestion) showSuggestion(suggestion)
+          }
+        }
+        if (recording.current && (recording.current.finish || now >= recording.current.deadline)) finishCapture()
+        schedule()
+      } catch {
+        setEnabled(false)
+        setReady(false)
+        setCapturing(false)
+        setStatus('Hand tracking stopped. Restart the camera to try again.')
       }
+    }
 
-      if (stableCountRef.current === 3 && sign !== "UNKNOWN") {
-        setDetectedSign(sign);
-        addToTimeline(sign, "sign");
-        speakSign(sign); // 🔊 ADDED
+    async function open() {
+      try {
+        const openedTracker = await createTracker()
+        if (disposed) {
+          openedTracker.close()
+          return
+        }
+        tracker = openedTracker
+        stream = await navigator.mediaDevices.getUserMedia({
+          audio: false,
+          video: { facingMode: 'user', width: { ideal: 640 }, height: { ideal: 480 } },
+        })
+        if (disposed) {
+          stream.getTracks().forEach(track => track.stop())
+          return
+        }
+        stream.getVideoTracks().forEach(track => track.addEventListener('ended', () => {
+          if (!disposed) {
+            setEnabled(false)
+            setReady(false)
+            setCapturing(false)
+            setStatus('The camera disconnected.')
+          }
+        }))
+        preview.srcObject = stream
+        await preview.play()
+        if (disposed) return
+        setReady(true)
+        setStatus('Camera ready. Start a capture, then sign one word.')
+        schedule()
+      } catch (error) {
+        if (disposed) return
+        setEnabled(false)
+        setStatus(cameraError(error))
       }
+    }
 
-      lastSignRef.current = sign;
-    });
+    function finishCapture() {
+      const prediction = classifyResearch(recording.current.frames, model, { review: true })
+      recording.current = null
+      setCapturing(false)
+      detect.reset()
+      showSuggestion(prediction)
+    }
 
-    cameraRef.current = new Camera(video, {
-      onFrame: async () => {
-        await hands.send({ image: video });
-      },
-      width: 640,
-      height: 360,
-    });
 
-    cameraRef.current.start();
-
+    open()
     return () => {
-      cameraRef.current?.stop();
-      hands.close();
-      window.speechSynthesis.cancel();
-    };
-  }, [cameraOn]);
+      disposed = true
+      document.removeEventListener('visibilitychange', stopOnHide)
+      recording.current = null
+      if (videoCallbacks) preview.cancelVideoFrameCallback(frameId)
+      else cancelAnimationFrame(frameId)
+      stream?.getTracks().forEach(track => track.stop())
+      preview.srcObject = null
+      tracker?.close()
+      globalThis.speechSynthesis?.cancel()
+    }
+  }, [enabled, model, showSuggestion])
 
-  /* -------------------- UI -------------------- */
+  function toggleCamera() {
+    if (enabled) {
+      setEnabled(false)
+      setReady(false)
+      setCapturing(false)
+      setStatus('Camera is off.')
+    } else if (!window.isSecureContext || !navigator.mediaDevices?.getUserMedia) {
+      setStatus('Camera access requires HTTPS or localhost and a supported browser.')
+    } else {
+      reviewPending.current = false
+      setResult(null)
+      setEnabled(true)
+      setStatus('Starting camera and hand tracker…')
+    }
+  }
+
+  async function recognizeClip(event) {
+    const file = event.target.files[0]
+    event.target.value = ''
+    if (!file || !model || replay.current || enabled) return
+    if (file.size > 30 * 1024 * 1024) {
+      setStatus('Choose a video no larger than 30 MB.')
+      return
+    }
+    const controller = new AbortController()
+    replay.current = controller
+    setProcessingClip(true)
+    setResult(null)
+    setStatus('Reading the local clip…')
+    try {
+      const frames = await trackRecording(file, controller.signal)
+      if (controller.signal.aborted) return
+      showSuggestion(classifyResearch(frames, model, { review: true }))
+    } catch (error) {
+      if (!controller.signal.aborted) setStatus(error.message || 'The clip could not be processed.')
+    } finally {
+      if (replay.current === controller) {
+        replay.current = null
+        setProcessingClip(false)
+        if (controller.signal.aborted) setStatus('Clip analysis stopped.')
+      }
+    }
+  }
+
+  function cancelClip() {
+    replay.current?.abort()
+    // Keep media controls locked until the frame tracker has closed.
+    setStatus('Stopping clip analysis…')
+  }
+
+  const candidates = result ? (result.alternatives ?? []).map(({ label }) => ({
+    text: labelFor(label, language), locale: language,
+  })) : []
   return (
-    <div className="camera-wrapper">
-      <div className="camera-stack">
-        <div className="ai-avatar">
-          <div className="ai-core"></div>
-          <div className="ai-ring"></div>
-        </div>
-
-        <video ref={videoRef} className="camera-video" autoPlay muted />
-        <canvas ref={canvasRef} className="camera-canvas" />
+    <div>
+      <h2>Sign to text & speech</h2>
+      <p className="muted">Recognition experiments can miss signs or suggest the wrong word.</p>
+      <div className="actions">
+        <button type="button" aria-pressed={experiment} onClick={() => {
+          if (experiment) {
+            replay.current?.abort()
+            replay.current = null
+            setProcessingClip(false)
+            autoMode.current = false
+            setLive(false)
+            setEnabled(false)
+            setReady(false)
+            setCapturing(false)
+            setModel(null)
+            setResult(null)
+            setStatus('The recognition experiment is off.')
+          } else {
+            setStatus('Loading recognition model…')
+          }
+          setExperiment(!experiment)
+        }}>{experiment ? 'Disable recognition experiment' : 'Enable recognition experiment'}</button>
       </div>
-
-      <div className="camera-controls">
-        {!cameraOn ? (
-          <button onClick={() => setCameraOn(true)}>Start Camera</button>
-        ) : (
-          <button onClick={() => setCameraOn(false)}>Stop Camera</button>
-        )}
+      <div className="preview">
+        <video ref={video} aria-label="Live camera preview" muted playsInline hidden={!enabled} />
+        {!enabled && <span>Camera off</span>}
       </div>
-
-      <div className="detected-sign">
-        Detected Sign: <strong>{detectedSign}</strong>
-        <div className={`voice-wave ${detectedSign !== "NONE" ? "active" : ""}`}>
-          <span></span><span></span><span></span><span></span>
-        </div>
-
+      <div className="actions">
+        <button type="button" disabled={!model || processingClip} onClick={toggleCamera}>{enabled ? 'Stop camera' : 'Start camera'}</button>
+        <button type="button" disabled={!ready} onClick={() => {
+          if (recording.current) {
+            recording.current.finish = true
+            return
+          }
+          recording.current = { frames: [], deadline: performance.now() + 3200, finish: false }
+          setCapturing(true)
+          setResult(null)
+          setStatus('Capturing for up to 3.2 seconds. Perform one sign now.')
+        }}>{capturing ? 'Finish capture' : 'Capture sign'}</button>
       </div>
+      <label className="check">
+        <input type="checkbox" disabled={!model} checked={live} onChange={event => {
+          autoMode.current = event.target.checked
+          setLive(event.target.checked)
+        }} />
+        Offer live suggestions while the camera is on
+      </label>
+      <details className="vocabulary">
+        <summary>Recognize a local video clip</summary>
+        <label className="stack">
+          Choose a clip of one sign, up to 8 seconds and 30 MB
+          <input type="file" accept="video/*" disabled={enabled || !model || processingClip} onChange={recognizeClip} />
+        </label>
+        {processingClip && <button type="button" className="secondary" onClick={cancelClip}>Cancel clip analysis</button>}
+      </details>
+      <p role="status">{status}</p>
+      {result && (
+        <PredictionReview key={result.id} accepted={Boolean(result.label)} candidates={candidates}
+          onClose={message => {
+            reviewPending.current = false
+            setResult(null)
+            setStatus(message)
+          }} />
+      )}
+      {model && <p className="muted" lang={language}>Vocabulary: {(model.labels ?? researchLabels).filter(label => label !== 'BACKGROUND')
+        .map(label => labelFor(label, language)).join(' · ')}</p>}
     </div>
-  );
+  )
 }

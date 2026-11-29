@@ -1,72 +1,48 @@
-import { useEffect, useState } from "react";
-import Header from "./components/Header";
-import ModeSwitch from "./components/ModeSwitch";
-import MainBox from "./components/MainBox";
-import ConversationTimeline from "./components/ConversationTimeline";
-import "./index.css";
+import { useState } from 'react'
+import ConversationBuilder from './components/ConversationBuilder'
+import { useApp } from './context/useApp'
+import ConversationTimeline from './components/ConversationTimeline'
+import Header from './components/Header'
+import MainBox from './components/MainBox'
+import ModeSwitch from './components/ModeSwitch'
 
 export default function App() {
-  const [mode, setMode] = useState("sign");
-  const [demoMode, setDemoMode] = useState(false);
-
-  // 🔁 AUTO MODE SWITCH DURING DEMO
-  useEffect(() => {
-    if (!demoMode) return;
-
-    const modes = ["sign", "voice", "text"];
-    let index = 0;
-
-    const interval = setInterval(() => {
-      index = (index + 1) % modes.length;
-      setMode(modes[index]);
-    }, 6000);
-
-    return () => clearInterval(interval);
-  }, [demoMode]);
-
+  const { playbackSpeed, setPlaybackSpeed } = useApp()
+  const [mode, setMode] = useState('sign')
   return (
-    <div className="netflix-root">
-      {/* HEADER */}
-      <Header
-        demoMode={demoMode}
-        onDemoToggle={() => setDemoMode((d) => !d)}
-      />
-
-      <main className="netflix-content">
-        {/* HERO + MODES + CAMERA (ONE CENTERED COLUMN) */}
-        <section className="hero-section">
-          <div className="hero-container">
-            {/* HERO TEXT */}
-            <div className="hero-overlay">
-              <h1 className="hero-title">SIGNCONNECT</h1>
-              <p className="hero-subtitle">
-                Breaking communication barriers with AI
-              </p>
-
-              <div className="hero-tags">
-                <span>Live Sign</span>
-                <span>Voice</span>
-                <span>Text</span>
-              </div>
-
-              {demoMode && <div className="demo-badge">DEMO MODE</div>}
-            </div>
-
-            {/* MODE CARDS (ABOVE CAMERA ✅) */}
-            <div className="modes-wrapper">
-              <ModeSwitch mode={mode} setMode={setMode} />
-            </div>
-
-            {/* CAMERA BOX (CENTERED ✅) */}
-            <MainBox mode={mode} demoMode={demoMode} />
-          </div>
-        </section>
-
-        {/* TIMELINE */}
-        <section className="timeline-section">
-          <ConversationTimeline />
-        </section>
+    <>
+      <a className="skip-link" href="#main">Skip to main content</a>
+      <Header />
+      <main id="main" tabIndex={-1}>
+        <div className="intro">
+          <h1>Indian Sign Language</h1>
+          <p>Isolated signs in English, Hindi and Telugu.</p>
+        </div>
+        <details className="onboarding">
+          <summary>Getting started</summary>
+          <p>Choose a language and find an example in the dictionary. Use the message builder to edit and speak text. To try recognition, enable an experiment, show one sign, and confirm or correct the result before it enters your draft.</p>
+        </details>
+        <ModeSwitch mode={mode} setMode={setMode} />
+        <MainBox mode={mode} />
+        <ConversationBuilder />
+        <ConversationTimeline />
+        <details className="privacy">
+          <summary>Settings, privacy and device support</summary>
+          <label className="stack">Default playback speed
+            <select value={playbackSpeed} onChange={event => setPlaybackSpeed(Number(event.target.value))}>
+              <option value={1}>1×</option>
+              <option value={.75}>0.75×</option>
+              <option value={.5}>0.5×</option>
+            </select>
+          </label>
+          <p>On-device recognition processes camera frames in this browser. Conversation history stays in memory until you clear it or close the page.</p>
+          {import.meta.env.VITE_ENABLE_SERVER_RECOGNITION === '1' && (
+            <p>The optional server experiment receives short videos after you enable it and consent. The SignConnect service processes videos in memory and discards them after inference. Only use a deployment you trust.</p>
+          )}
+          <p>Voice input requires your permission. Your browser may send microphone audio to its speech recognition provider. SignConnect uses installed, local voices for spoken results.</p>
+        </details>
+        <p className="credits"><a href={`${import.meta.env.BASE_URL}ATTRIBUTION.md`}>Dataset and software attribution</a></p>
       </main>
-    </div>
-  );
+    </>
+  )
 }

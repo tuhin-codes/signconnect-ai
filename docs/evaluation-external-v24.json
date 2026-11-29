@@ -1,0 +1,387 @@
+{
+  "include_axis": {
+    "known_total": 10,
+    "known_correct": 2,
+    "known_accuracy": 0.2,
+    "known_abstentions": 8,
+    "known_abstention_rate": 0.8,
+    "known_macro_f1": 0.14285714285714285,
+    "unsupported_total": 12,
+    "unsupported_false_accepts": 7,
+    "unsupported_false_acceptance_rate": 0.5833333333333334,
+    "per_class": {
+      "HELLO": {
+        "correct": 2,
+        "total": 5,
+        "recall": 0.4
+      },
+      "NIGHT": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      },
+      "SORRY": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      },
+      "STOP": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      },
+      "STUDY": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      },
+      "THANKS": {
+        "correct": 0,
+        "total": 5,
+        "recall": 0.0
+      },
+      "TODAY": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      },
+      "WELCOME": {
+        "correct": 0,
+        "total": 0,
+        "recall": null
+      }
+    },
+    "confusion_labels": [
+      "BACKGROUND",
+      "HELLO",
+      "NIGHT",
+      "SORRY",
+      "STOP",
+      "STUDY",
+      "THANKS",
+      "TODAY",
+      "WELCOME",
+      "ABSTAIN"
+    ],
+    "confusion": [
+      [
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "include_predictions": [
+    {
+      "file": "Greetings_1of2/48. Hello/MVI_0029.MOV",
+      "label": "HELLO",
+      "prediction": "HELLO"
+    },
+    {
+      "file": "Greetings_1of2/48. Hello/MVI_0038.MOV",
+      "label": "HELLO",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_1of2/48. Hello/MVI_9914.MOV",
+      "label": "HELLO",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_1of2/48. Hello/MVI_9955.MOV",
+      "label": "HELLO",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_1of2/48. Hello/MVI_9984.MOV",
+      "label": "HELLO",
+      "prediction": "HELLO"
+    },
+    {
+      "file": "Greetings_1of2/51. Good Morning/MVI_0042.MOV",
+      "label": "BACKGROUND",
+      "prediction": "HELLO"
+    },
+    {
+      "file": "Greetings_1of2/51. Good Morning/MVI_0048.MOV",
+      "label": "BACKGROUND",
+      "prediction": "HELLO"
+    },
+    {
+      "file": "Greetings_1of2/51. Good Morning/MVI_9935.MOV",
+      "label": "BACKGROUND",
+      "prediction": "HELLO"
+    },
+    {
+      "file": "Greetings_1of2/51. Good Morning/MVI_9993.MOV",
+      "label": "BACKGROUND",
+      "prediction": "HELLO"
+    },
+    {
+      "file": "Greetings_2of2/55. Thank you/MVI_0006.MOV",
+      "label": "THANKS",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_2of2/55. Thank you/MVI_0060.MOV",
+      "label": "THANKS",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_2of2/55. Thank you/MVI_0111.MOV",
+      "label": "THANKS",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_2of2/55. Thank you/MVI_9950.MOV",
+      "label": "THANKS",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_2of2/55. Thank you/MVI_9987.MOV",
+      "label": "THANKS",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_2of2/53. Good evening/MVI_0001.MOV",
+      "label": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_2of2/53. Good evening/MVI_005_4 (2).MOV",
+      "label": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_2of2/53. Good evening/MVI_9942.MOV",
+      "label": "BACKGROUND",
+      "prediction": "HELLO"
+    },
+    {
+      "file": "Greetings_2of2/53. Good evening/MVI_9999.MOV",
+      "label": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_2of2/54. Good night/MVI_0002.MOV",
+      "label": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_2of2/54. Good night/MVI_0057_.MOV",
+      "label": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "Greetings_2of2/54. Good night/MVI_9944.MOV",
+      "label": "BACKGROUND",
+      "prediction": "HELLO"
+    },
+    {
+      "file": "Greetings_2of2/54. Good night/MVI_9983.MOV",
+      "label": "BACKGROUND",
+      "prediction": "HELLO"
+    }
+  ],
+  "islvt_continuous_stress": {
+    "clips": 8,
+    "clips_with_suggestions": 7,
+    "suggestion_count": 10,
+    "per_clip": [
+      {
+        "file": "10 granfather sick .MOV",
+        "suggestions": [
+          {
+            "milliseconds": 840,
+            "suggestion": "TODAY"
+          }
+        ]
+      },
+      {
+        "file": "11 grand mother market go .MOV",
+        "suggestions": []
+      },
+      {
+        "file": "14 baby cute .MOV",
+        "suggestions": [
+          {
+            "milliseconds": 840,
+            "suggestion": "TODAY"
+          },
+          {
+            "milliseconds": 1760,
+            "suggestion": "STUDY"
+          }
+        ]
+      },
+      {
+        "file": "16 they apply divorce .MOV",
+        "suggestions": [
+          {
+            "milliseconds": 840,
+            "suggestion": "TODAY"
+          },
+          {
+            "milliseconds": 7080,
+            "suggestion": "STUDY"
+          }
+        ]
+      },
+      {
+        "file": "17 we place see go which .MOV",
+        "suggestions": [
+          {
+            "milliseconds": 840,
+            "suggestion": "TODAY"
+          }
+        ]
+      },
+      {
+        "file": "18 i home reach very late .MOV",
+        "suggestions": [
+          {
+            "milliseconds": 840,
+            "suggestion": "TODAY"
+          },
+          {
+            "milliseconds": 4760,
+            "suggestion": "STOP"
+          }
+        ]
+      },
+      {
+        "file": "23 christmas month celebration .MOV",
+        "suggestions": [
+          {
+            "milliseconds": 840,
+            "suggestion": "TODAY"
+          }
+        ]
+      },
+      {
+        "file": "24 this year  feb 29 date leap not .MOV",
+        "suggestions": [
+          {
+            "milliseconds": 840,
+            "suggestion": "TODAY"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,333 @@
+file,label,group,split,scope
+1.bird/0403(77).mp4,BACKGROUND,camera-0403,train,novel-gloss
+1.bird/0403(78).mp4,BACKGROUND,camera-0403,train,novel-gloss
+1.bird/Bird -1.mp4,BACKGROUND,space-dash,train,novel-gloss
+1.bird/Bird -2.mp4,BACKGROUND,space-dash,train,novel-gloss
+1.bird/Bird -3.mp4,BACKGROUND,space-dash,train,novel-gloss
+1.bird/NachikethBird1.mp4,BACKGROUND,nachiketh,train,novel-gloss
+1.bird/NachikethBird2.mp4,BACKGROUND,nachiketh,train,novel-gloss
+1.bird/NachikethBird3.mp4,BACKGROUND,nachiketh,train,novel-gloss
+11.monsoon/0403(24).mp4,BACKGROUND,camera-0403,train,novel-gloss
+11.monsoon/0403(25).mp4,BACKGROUND,camera-0403,train,novel-gloss
+11.monsoon/0403(26).mp4,BACKGROUND,camera-0403,train,novel-gloss
+11.monsoon/Monsoon -1.mp4,BACKGROUND,space-dash,train,novel-gloss
+11.monsoon/Monsoon -2.mp4,BACKGROUND,space-dash,train,novel-gloss
+11.monsoon/Monsoon -3.mp4,BACKGROUND,space-dash,train,novel-gloss
+11.monsoon/NachikethMonsoon1.mp4,BACKGROUND,nachiketh,train,novel-gloss
+11.monsoon/NachikethMonsoon2.mp4,BACKGROUND,nachiketh,train,novel-gloss
+11.monsoon/NachikethMonsoon3.mp4,BACKGROUND,nachiketh,train,novel-gloss
+12.afternoon/0403(83).mp4,BACKGROUND,camera-0403,train,novel-gloss
+12.afternoon/0403(84).mp4,BACKGROUND,camera-0403,train,novel-gloss
+12.afternoon/0403(85).mp4,BACKGROUND,camera-0403,train,novel-gloss
+12.afternoon/Afternoon -1.mp4,BACKGROUND,space-dash,train,novel-gloss
+12.afternoon/Afternoon -2.mp4,BACKGROUND,space-dash,train,novel-gloss
+12.afternoon/NachikethAfternoon1.mov,BACKGROUND,nachiketh,train,novel-gloss
+13.angry/0403(27).mp4,BACKGROUND,camera-0403,train,novel-gloss
+13.angry/0403(28).mp4,BACKGROUND,camera-0403,train,novel-gloss
+13.angry/0403(29).mp4,BACKGROUND,camera-0403,train,novel-gloss
+13.angry/Angry -1.mp4,BACKGROUND,space-dash,train,novel-gloss
+13.angry/Angry -2.mp4,BACKGROUND,space-dash,train,novel-gloss
+13.angry/NachikethAngry1.mov,BACKGROUND,nachiketh,train,novel-gloss
+13.angry/NachikethAngry2.mov,BACKGROUND,nachiketh,train,novel-gloss
+13.angry/NachikethAngry3.mov,BACKGROUND,nachiketh,train,novel-gloss
+14.bad/0403(30).mp4,BACKGROUND,camera-0403,train,novel-gloss
+14.bad/0403(31).mp4,BACKGROUND,camera-0403,train,novel-gloss
+14.bad/0403(32).mp4,BACKGROUND,camera-0403,train,novel-gloss
+14.bad/Bad -1.mp4,BACKGROUND,space-dash,train,novel-gloss
+14.bad/Bad -2.mp4,BACKGROUND,space-dash,train,novel-gloss
+14.bad/NachikethBad1.mov,BACKGROUND,nachiketh,train,novel-gloss
+14.bad/NachikethBad2.mov,BACKGROUND,nachiketh,train,novel-gloss
+14.bad/NachikethBad3.mov,BACKGROUND,nachiketh,train,novel-gloss
+15.boy/0403(33).mp4,BACKGROUND,camera-0403,train,novel-gloss
+15.boy/0403(34).mp4,BACKGROUND,camera-0403,train,novel-gloss
+15.boy/0403(35).mp4,BACKGROUND,camera-0403,train,novel-gloss
+15.boy/Boy -1.mp4,BACKGROUND,space-dash,train,novel-gloss
+15.boy/Boy -3.mp4,BACKGROUND,space-dash,train,novel-gloss
+15.boy/NachikethBoy1.mov,BACKGROUND,nachiketh,train,novel-gloss
+15.boy/NachikethBoy3.mov,BACKGROUND,nachiketh,train,novel-gloss
+16.eat/0403(36).mp4,BACKGROUND,camera-0403,train,novel-gloss
+16.eat/0403(37).mp4,BACKGROUND,camera-0403,train,novel-gloss
+16.eat/0403(38).mp4,BACKGROUND,camera-0403,train,novel-gloss
+16.eat/Eat -1.mp4,BACKGROUND,space-dash,train,novel-gloss
+16.eat/Eat -3.mp4,BACKGROUND,space-dash,train,novel-gloss
+16.eat/NachikethEat1.mov,BACKGROUND,nachiketh,train,novel-gloss
+16.eat/NachikethEat2.mov,BACKGROUND,nachiketh,train,novel-gloss
+16.eat/NachikethEat3.mov,BACKGROUND,nachiketh,train,novel-gloss
+17.friend/0403(39).mp4,BACKGROUND,camera-0403,train,novel-gloss
+17.friend/0403(40).mp4,BACKGROUND,camera-0403,train,novel-gloss
+17.friend/0403(41).mp4,BACKGROUND,camera-0403,train,novel-gloss
+17.friend/Friend -1.mp4,BACKGROUND,space-dash,train,novel-gloss
+17.friend/Friend -3.mp4,BACKGROUND,space-dash,train,novel-gloss
+17.friend/NachikethFriend1.mov,BACKGROUND,nachiketh,train,novel-gloss
+17.friend/NachikethFriend2.mov,BACKGROUND,nachiketh,train,novel-gloss
+17.friend/NachikethFriend3.mov,BACKGROUND,nachiketh,train,novel-gloss
+18.drinking/0403(42).mp4,BACKGROUND,camera-0403,train,novel-gloss
+18.drinking/0403(43).mp4,BACKGROUND,camera-0403,train,novel-gloss
+18.drinking/0403(44).mp4,BACKGROUND,camera-0403,train,novel-gloss
+18.drinking/Drinking -1.mp4,BACKGROUND,space-dash,train,novel-gloss
+18.drinking/Drinking -3.mp4,BACKGROUND,space-dash,train,novel-gloss
+18.drinking/NachikethDrinking1.mov,BACKGROUND,nachiketh,train,novel-gloss
+18.drinking/NachikethDrinking2.mov,BACKGROUND,nachiketh,train,novel-gloss
+18.drinking/NachikethDrinking3.mov,BACKGROUND,nachiketh,train,novel-gloss
+19.girl/manideep girl-1.mp4,BACKGROUND,manideep,validation,novel-gloss
+19.girl/manideep girl-2.mp4,BACKGROUND,manideep,validation,novel-gloss
+19.girl/manideep girl-3.mp4,BACKGROUND,manideep,validation,novel-gloss
+2.black/0403(80).mp4,BACKGROUND,camera-0403,train,novel-gloss
+2.black/0403(81).mp4,BACKGROUND,camera-0403,train,novel-gloss
+2.black/0403(82).mp4,BACKGROUND,camera-0403,train,novel-gloss
+2.black/Black -1.mp4,BACKGROUND,space-dash,train,novel-gloss
+2.black/Black -3.mp4,BACKGROUND,space-dash,train,novel-gloss
+2.black/NachikethBlack1.mp4,BACKGROUND,nachiketh,train,novel-gloss
+2.black/NachikethBlack2.mp4,BACKGROUND,nachiketh,train,novel-gloss
+2.black/NachikethBlack3.mp4,BACKGROUND,nachiketh,train,novel-gloss
+20.brother/manideepbrother-1.mp4,BACKGROUND,manideep,validation,novel-gloss
+20.brother/manideepbrother-2.mp4,BACKGROUND,manideep,validation,novel-gloss
+20.brother/manideepbrother-3.mp4,BACKGROUND,manideep,validation,novel-gloss
+21.good/manideepgood-1.mp4,BACKGROUND,manideep,validation,novel-gloss
+21.good/manideepgood-2.mp4,BACKGROUND,manideep,validation,novel-gloss
+21.good/manideepgood-3.mp4,BACKGROUND,manideep,validation,novel-gloss
+22.father/manideepfather-1.mp4,BACKGROUND,manideep,validation,novel-gloss
+22.father/manideepfather-2.mp4,BACKGROUND,manideep,validation,novel-gloss
+22.father/manideepfather-3.mp4,BACKGROUND,manideep,validation,novel-gloss
+23.evening/manideepevening-1.mp4,BACKGROUND,manideep,validation,novel-gloss
+23.evening/manideepevening-2.mp4,BACKGROUND,manideep,validation,novel-gloss
+24.help/manideephelp-1.mp4,BACKGROUND,manideep,validation,novel-gloss
+24.help/manideephelp-2.mp4,BACKGROUND,manideep,validation,novel-gloss
+25.mother/manideepmother-1.mp4,BACKGROUND,manideep,validation,novel-gloss
+25.mother/manideepmother-2.mp4,BACKGROUND,manideep,validation,novel-gloss
+25.mother/manideepmother-3.mp4,BACKGROUND,manideep,validation,novel-gloss
+26.NAME/manideepname-1.mp4,BACKGROUND,manideep,validation,novel-gloss
+26.NAME/manideepname-3.mp4,BACKGROUND,manideep,validation,novel-gloss
+27.Night/0403(74).mp4,NIGHT,camera-0403,train,legacy
+27.Night/0403(75).mp4,NIGHT,camera-0403,train,legacy
+27.Night/0403(76).mp4,NIGHT,camera-0403,train,legacy
+27.Night/KrishnarajNight1.mp4,NIGHT,krishnaraj,test,legacy
+27.Night/KrishnarajNight2.mp4,NIGHT,krishnaraj,test,legacy
+27.Night/KrishnarajNight3.mp4,NIGHT,krishnaraj,test,legacy
+27.Night/Night -1.mp4,NIGHT,space-dash,train,legacy
+27.Night/Night -2.mp4,NIGHT,space-dash,train,legacy
+27.Night/Night1.mov,NIGHT,mov,test,legacy
+27.Night/Night2.mov,NIGHT,mov,test,legacy
+27.Night/Night3.mov,NIGHT,mov,test,legacy
+27.Night/manideepnight-1.mp4,NIGHT,manideep,validation,legacy
+27.Night/manideepnight-2.mp4,NIGHT,manideep,validation,legacy
+27.Night/manideepnight-3.mp4,NIGHT,manideep,validation,legacy
+28.Music/Music1.mov,BACKGROUND,mov,test,novel-gloss
+28.Music/Music2.mov,BACKGROUND,mov,test,novel-gloss
+28.Music/Music3.mov,BACKGROUND,mov,test,novel-gloss
+29.nose/KrishnarajNose1.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+29.nose/KrishnarajNose2.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+29.nose/KrishnarajNose3.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+29.nose/Nose1.mov,BACKGROUND,mov,test,novel-gloss
+29.nose/Nose2.mov,BACKGROUND,mov,test,novel-gloss
+29.nose/Nose3.mov,BACKGROUND,mov,test,novel-gloss
+3.cat/0403(1).mp4,BACKGROUND,camera-0403,train,novel-gloss
+3.cat/0403(2).mp4,BACKGROUND,camera-0403,train,novel-gloss
+3.cat/NachikethCat1.mp4,BACKGROUND,nachiketh,train,novel-gloss
+3.cat/NachikethCat2.mp4,BACKGROUND,nachiketh,train,novel-gloss
+3.cat/NachikethCat3.mp4,BACKGROUND,nachiketh,train,novel-gloss
+30.sleep/KrishnarajSleep1.mp4,BACKGROUND,krishnaraj,test,legacy
+30.sleep/KrishnarajSleep2.mp4,BACKGROUND,krishnaraj,test,legacy
+30.sleep/KrishnarajSleep3.mp4,BACKGROUND,krishnaraj,test,legacy
+30.sleep/Sleep1.mov,BACKGROUND,mov,test,legacy
+30.sleep/Sleep2.mov,BACKGROUND,mov,test,legacy
+30.sleep/Sleep3.mov,BACKGROUND,mov,test,legacy
+31.sit/KrishnarajSit1.mp4,BACKGROUND,krishnaraj,test,legacy
+31.sit/KrishnarajSit2.mp4,BACKGROUND,krishnaraj,test,legacy
+31.sit/KrishnarajSit3.mp4,BACKGROUND,krishnaraj,test,legacy
+31.sit/Sit1.mov,BACKGROUND,mov,test,legacy
+31.sit/Sit2.mov,BACKGROUND,mov,test,legacy
+31.sit/Sit3.mov,BACKGROUND,mov,test,legacy
+32.sorry/0403(59).mp4,SORRY,camera-0403,train,legacy
+32.sorry/0403(60).mp4,SORRY,camera-0403,train,legacy
+32.sorry/0403(61).mp4,SORRY,camera-0403,train,legacy
+32.sorry/KrishnarajSorry1.mp4,SORRY,krishnaraj,test,legacy
+32.sorry/KrishnarajSorry2.mp4,SORRY,krishnaraj,test,legacy
+32.sorry/KrishnarajSorry3.mp4,SORRY,krishnaraj,test,legacy
+32.sorry/SORRY 1.mp4,SORRY,uppercase,train,legacy
+32.sorry/SORRY 2.mp4,SORRY,uppercase,train,legacy
+32.sorry/SORRY 3.mp4,SORRY,uppercase,train,legacy
+32.sorry/Sorry -1.mp4,SORRY,space-dash,train,legacy
+32.sorry/Sorry -2.mp4,SORRY,space-dash,train,legacy
+32.sorry/Sorry1.mov,SORRY,mov,test,legacy
+32.sorry/Sorry2.mov,SORRY,mov,test,legacy
+32.sorry/Sorry3.mov,SORRY,mov,test,legacy
+32.sorry/manideepsorry-1.mp4,SORRY,manideep,validation,legacy
+32.sorry/manideepsorry-2.mp4,SORRY,manideep,validation,legacy
+32.sorry/manideepsorry-3.mp4,SORRY,manideep,validation,legacy
+33.stand/KrishnarajStand1.mp4,BACKGROUND,krishnaraj,test,legacy
+33.stand/KrishnarajStand2.mp4,BACKGROUND,krishnaraj,test,legacy
+33.stand/KrishnarajStand3.mp4,BACKGROUND,krishnaraj,test,legacy
+33.stand/Stand1.mov,BACKGROUND,mov,test,legacy
+33.stand/Stand2.mov,BACKGROUND,mov,test,legacy
+33.stand/Stand3.mov,BACKGROUND,mov,test,legacy
+34.stop/0403(65).mp4,STOP,camera-0403,train,legacy
+34.stop/0403(66).mp4,STOP,camera-0403,train,legacy
+34.stop/0403(67).mp4,STOP,camera-0403,train,legacy
+34.stop/KrishnarajStop1.mp4,STOP,krishnaraj,test,legacy
+34.stop/KrishnarajStop2.mp4,STOP,krishnaraj,test,legacy
+34.stop/KrishnarajStop3.mp4,STOP,krishnaraj,test,legacy
+34.stop/STOP 1.mp4,STOP,uppercase,train,legacy
+34.stop/STOP 2.mp4,STOP,uppercase,train,legacy
+34.stop/STOP 3.mp4,STOP,uppercase,train,legacy
+34.stop/Stop -1.mp4,STOP,space-dash,train,legacy
+34.stop/Stop -3.mp4,STOP,space-dash,train,legacy
+34.stop/Stop1.mov,STOP,mov,test,legacy
+34.stop/Stop2.mov,STOP,mov,test,legacy
+34.stop/Stop3.mov,STOP,mov,test,legacy
+34.stop/manideepstop-1.mp4,STOP,manideep,validation,legacy
+34.stop/manideepstop-2.mp4,STOP,manideep,validation,legacy
+34.stop/manideepstop-3.mp4,STOP,manideep,validation,legacy
+35.student/KrishnarajStudent1.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+35.student/KrishnarajStudent2.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+35.student/KrishnarajStudent3.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+35.student/Student1.mov,BACKGROUND,mov,test,novel-gloss
+35.student/Student2.mov,BACKGROUND,mov,test,novel-gloss
+36.study/0403(104).mp4,STUDY,camera-0403,train,legacy
+36.study/0403(105).mp4,STUDY,camera-0403,train,legacy
+36.study/0403(106).mp4,STUDY,camera-0403,train,legacy
+36.study/KrishnarajStudy1.mp4,STUDY,krishnaraj,test,legacy
+36.study/KrishnarajStudy2.mp4,STUDY,krishnaraj,test,legacy
+36.study/KrishnarajStudy3.mp4,STUDY,krishnaraj,test,legacy
+36.study/STUDY 2.mp4,STUDY,uppercase,train,legacy
+36.study/STUDY 3.mp4,STUDY,uppercase,train,legacy
+36.study/Study -1.mp4,STUDY,space-dash,train,legacy
+36.study/Study -2.mp4,STUDY,space-dash,train,legacy
+36.study/Study1.mov,STUDY,mov,test,legacy
+36.study/Study2.mov,STUDY,mov,test,legacy
+36.study/Study3.mov,STUDY,mov,test,legacy
+36.study/manideepstudy-1.mp4,STUDY,manideep,validation,legacy
+36.study/manideepstudy-2.mp4,STUDY,manideep,validation,legacy
+36.study/manideepstudy-3.mp4,STUDY,manideep,validation,legacy
+37.teacher/Teacher1.mov,BACKGROUND,mov,test,novel-gloss
+37.teacher/Teacher2.mov,BACKGROUND,mov,test,novel-gloss
+37.teacher/Teacher3.mov,BACKGROUND,mov,test,novel-gloss
+38.thankyou/0403(110).mp4,THANKS,camera-0403,train,legacy
+38.thankyou/0403(111).mp4,THANKS,camera-0403,train,legacy
+38.thankyou/0403(112).mp4,THANKS,camera-0403,train,legacy
+38.thankyou/KrishnarajThankyou1.mp4,THANKS,krishnaraj,test,legacy
+38.thankyou/KrishnarajThankyou2.mp4,THANKS,krishnaraj,test,legacy
+38.thankyou/KrishnarajThankyou3.mp4,THANKS,krishnaraj,test,legacy
+38.thankyou/THANKYOU 1.mp4,THANKS,uppercase,train,legacy
+38.thankyou/THANKYOU 2.mp4,THANKS,uppercase,train,legacy
+38.thankyou/THANKYOU 3.mp4,THANKS,uppercase,train,legacy
+38.thankyou/ThankYou1.mov,THANKS,mov,test,legacy
+38.thankyou/ThankYou2.mov,THANKS,mov,test,legacy
+38.thankyou/ThankYou3.mov,THANKS,mov,test,legacy
+38.thankyou/Thankyou -1.mp4,THANKS,space-dash,train,legacy
+38.thankyou/Thankyou -2.mp4,THANKS,space-dash,train,legacy
+38.thankyou/manideepthankyou-1.mp4,THANKS,manideep,validation,legacy
+38.thankyou/manideepthankyou-2.mp4,THANKS,manideep,validation,legacy
+38.thankyou/manideepthankyou-3.mp4,THANKS,manideep,validation,legacy
+39.today/0403(116).mp4,TODAY,camera-0403,train,legacy
+39.today/0403(117).mp4,TODAY,camera-0403,train,legacy
+39.today/0403(118).mp4,TODAY,camera-0403,train,legacy
+39.today/TODAY 1.mp4,TODAY,uppercase,train,legacy
+39.today/TODAY 2.mp4,TODAY,uppercase,train,legacy
+39.today/TODAY 3.mp4,TODAY,uppercase,train,legacy
+39.today/Today -1.mp4,TODAY,space-dash,train,legacy
+39.today/Today -2.mp4,TODAY,space-dash,train,legacy
+39.today/Today1.mov,TODAY,mov,test,legacy
+39.today/Today2.mov,TODAY,mov,test,legacy
+39.today/Today3.mov,TODAY,mov,test,legacy
+39.today/krishnarajtoday_1.mp4,TODAY,krishnaraj,test,legacy
+39.today/krishnarajtoday_2.mp4,TODAY,krishnaraj,test,legacy
+39.today/krishnarajtoday_3.mp4,TODAY,krishnaraj,test,legacy
+39.today/manideeptoday-1.mp4,TODAY,manideep,validation,legacy
+39.today/manideeptoday-2.mp4,TODAY,manideep,validation,legacy
+39.today/manideeptoday-3.mp4,TODAY,manideep,validation,legacy
+4.cow/0403(3).mp4,BACKGROUND,camera-0403,train,novel-gloss
+4.cow/0403(4).mp4,BACKGROUND,camera-0403,train,novel-gloss
+4.cow/0403(5).mp4,BACKGROUND,camera-0403,train,novel-gloss
+4.cow/Cow -1.mp4,BACKGROUND,space-dash,train,novel-gloss
+4.cow/NachikethCow1.mp4,BACKGROUND,nachiketh,train,novel-gloss
+4.cow/NachikethCow2.mp4,BACKGROUND,nachiketh,train,novel-gloss
+4.cow/NachikethCow3.mp4,BACKGROUND,nachiketh,train,novel-gloss
+40.tommorow/Tomorrow1.mov,BACKGROUND,mov,test,novel-gloss
+40.tommorow/Tomorrow2.mov,BACKGROUND,mov,test,novel-gloss
+40.tommorow/Tomorrow3.mov,BACKGROUND,mov,test,novel-gloss
+40.tommorow/krishnarajtommorow_1.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+40.tommorow/krishnarajtommorow_2.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+40.tommorow/krishnarajtommorow_3.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+41.welcome/0403(122).mp4,WELCOME,camera-0403,train,legacy
+41.welcome/0403(123).mp4,WELCOME,camera-0403,train,legacy
+41.welcome/0403(124).mp4,WELCOME,camera-0403,train,legacy
+41.welcome/WELCOME 1.mp4,WELCOME,uppercase,train,legacy
+41.welcome/WELCOME 2.mp4,WELCOME,uppercase,train,legacy
+41.welcome/WELCOME 3.mp4,WELCOME,uppercase,train,legacy
+41.welcome/Welcome -1.mp4,WELCOME,space-dash,train,legacy
+41.welcome/Welcome -2.mp4,WELCOME,space-dash,train,legacy
+41.welcome/Welcome1.mov,WELCOME,mov,test,legacy
+41.welcome/Welcome2.mov,WELCOME,mov,test,legacy
+41.welcome/Welcome3.mov,WELCOME,mov,test,legacy
+41.welcome/krishnarajwelcome_1.mp4,WELCOME,krishnaraj,test,legacy
+41.welcome/krishnarajwelcome_2.mp4,WELCOME,krishnaraj,test,legacy
+41.welcome/krishnarajwelcome_3.mp4,WELCOME,krishnaraj,test,legacy
+41.welcome/manideepwelcome-1.mp4,WELCOME,manideep,validation,legacy
+41.welcome/manideepwelcome-2.mp4,WELCOME,manideep,validation,legacy
+41.welcome/manideepwelcome-3.mp4,WELCOME,manideep,validation,legacy
+42.work/Work1.mov,BACKGROUND,mov,test,legacy
+42.work/Work2.mov,BACKGROUND,mov,test,legacy
+42.work/Work3.mov,BACKGROUND,mov,test,legacy
+42.work/krishnarajwork_1.mp4,BACKGROUND,krishnaraj,test,legacy
+42.work/krishnarajwork_2.mp4,BACKGROUND,krishnaraj,test,legacy
+42.work/krishnarajwork_3.mp4,BACKGROUND,krishnaraj,test,legacy
+43.yesterday/Yesterday1.mov,BACKGROUND,mov,test,novel-gloss
+43.yesterday/Yesterday2.mov,BACKGROUND,mov,test,novel-gloss
+43.yesterday/Yesterday3.mov,BACKGROUND,mov,test,novel-gloss
+43.yesterday/krishnarajyesterday_1.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+43.yesterday/krishnarajyesterday_2.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+43.yesterday/krishnarajyesterday_3.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+44.teeth/KrishnarajTeeth1.mp4,BACKGROUND,krishnaraj,test,legacy
+44.teeth/KrishnarajTeeth2.mp4,BACKGROUND,krishnaraj,test,legacy
+44.teeth/KrishnarajTeeth3.mp4,BACKGROUND,krishnaraj,test,legacy
+44.teeth/Teeth1.mov,BACKGROUND,mov,test,legacy
+44.teeth/Teeth2.mov,BACKGROUND,mov,test,legacy
+44.teeth/Teeth3.mov,BACKGROUND,mov,test,legacy
+45.hand/Hand1.mov,BACKGROUND,mov,test,legacy
+45.hand/Hand2.mov,BACKGROUND,mov,test,legacy
+45.hand/Hand3.mov,BACKGROUND,mov,test,legacy
+45.hand/krishnarajhand3.mp4,BACKGROUND,krishnaraj,test,legacy
+45.hand/krishnarajhand_1.mp4,BACKGROUND,krishnaraj,test,legacy
+45.hand/krishnarajhand_2.mp4,BACKGROUND,krishnaraj,test,legacy
+46.write/KrishnarajWrite1.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+46.write/KrishnarajWrite2.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+46.write/Write1.mov,BACKGROUND,mov,test,novel-gloss
+46.write/Write2.mov,BACKGROUND,mov,test,novel-gloss
+46.write/Write3.mov,BACKGROUND,mov,test,novel-gloss
+48.ring/KrishnarajRing1.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+48.ring/KrishnarajRing2.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+48.ring/KrishnarajRing3.mp4,BACKGROUND,krishnaraj,test,novel-gloss
+48.ring/Ring1.mov,BACKGROUND,mov,test,novel-gloss
+48.ring/Ring2.mov,BACKGROUND,mov,test,novel-gloss
+48.ring/Ring3.mov,BACKGROUND,mov,test,novel-gloss
+5.dog/0403(6).mp4,BACKGROUND,camera-0403,train,novel-gloss
+5.dog/0403(7).mp4,BACKGROUND,camera-0403,train,novel-gloss
+5.dog/0403(8).mp4,BACKGROUND,camera-0403,train,novel-gloss
+5.dog/NachikethDog1.mov,BACKGROUND,nachiketh,train,novel-gloss
+5.dog/NachikethDog2.mp4,BACKGROUND,nachiketh,train,novel-gloss
+5.dog/NachikethDog3.mov,BACKGROUND,nachiketh,train,novel-gloss
+6.fish/0403(10).mp4,BACKGROUND,camera-0403,train,novel-gloss
+6.fish/0403(11).mp4,BACKGROUND,camera-0403,train,novel-gloss
+6.fish/0403(9).mp4,BACKGROUND,camera-0403,train,novel-gloss
+6.fish/Fish -1.mp4,BACKGROUND,space-dash,train,novel-gloss
+6.fish/Fish -2.mp4,BACKGROUND,space-dash,train,novel-gloss
+6.fish/Fish -3.mp4,BACKGROUND,space-dash,train,novel-gloss
+6.fish/NachikethFish1.mp4,BACKGROUND,nachiketh,train,novel-gloss
+6.fish/NachikethFish2.mp4,BACKGROUND,nachiketh,train,novel-gloss
+6.fish/NachikethFish3.mp4,BACKGROUND,nachiketh,train,novel-gloss
+9.hello/0403(18).mp4,HELLO,camera-0403,train,legacy
+9.hello/0403(19).mp4,HELLO,camera-0403,train,legacy
+9.hello/0403(20).mp4,HELLO,camera-0403,train,legacy
+9.hello/Hello -1.mp4,HELLO,space-dash,train,legacy
+9.hello/Hello -2.mp4,HELLO,space-dash,train,legacy
+9.hello/Hello -3.mp4,HELLO,space-dash,train,legacy
+9.hello/NachikethHello1.mp4,HELLO,nachiketh,train,legacy
+9.hello/NachikethHello2.mp4,HELLO,nachiketh,train,legacy
+9.hello/Nachikethhello3.mp4,HELLO,nachiketh,train,legacy
+9.hello/krishnarajhello.mp4,HELLO,krishnaraj,test,legacy
+9.hello/krishnarajhello_1.mp4,HELLO,krishnaraj,test,legacy
+9.hello/krishnarajhello_2.mp4,HELLO,krishnaraj,test,legacy
+9.hello/manideephello-1.mp4,HELLO,manideep,validation,legacy
+9.hello/manideephello-2.mp4,HELLO,manideep,validation,legacy
+9.hello/manideephello-3.mp4,HELLO,manideep,validation,legacy

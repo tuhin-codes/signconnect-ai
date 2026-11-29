@@ -1,0 +1,460 @@
+dataset,file,group,split,label,original_label,sha256,hands,duration_ms,quality
+amrita,1.bird/0403(77).mp4,camera-0403,train,BACKGROUND,BACKGROUND,21fa77ee36975c90ac9d797104d8655da0452ba7a5a1054ca46d385934eef480,17,1833.33,usable
+amrita,1.bird/0403(78).mp4,camera-0403,train,BACKGROUND,BACKGROUND,3391b77739fdaf8b1774ff85c20a0eef62b13bfb954d2e18cfe5099c7fc9c76e,23,2666.67,usable
+amrita,1.bird/Bird -1.mp4,space-dash,train,BACKGROUND,BACKGROUND,b82e5d4d651df9924959b080476bf7fb66d8b55dabf098f84f83a810d4f55345,24,4433.33,usable
+amrita,1.bird/Bird -2.mp4,space-dash,train,BACKGROUND,BACKGROUND,099c9bd3e095d2c3c80fcfe6528d67e5981882dca114428af1ba33122b5bb15c,28,3766.67,usable
+amrita,1.bird/Bird -3.mp4,space-dash,train,BACKGROUND,BACKGROUND,4f5811b096a6d7cb86fbae6c61dfd0e8d23b4c881d919ef9820d79200c602785,29,3766.67,usable
+amrita,1.bird/NachikethBird1.mp4,nachiketh,train,BACKGROUND,BACKGROUND,8bdcb83847223a91b4d97e54172c90130320d265f8e58bf213cab82b91275a91,34,2900.90,usable
+amrita,1.bird/NachikethBird2.mp4,nachiketh,train,BACKGROUND,BACKGROUND,976eae2aecb61157939a64956fe4ae7ed20cf4ca9a05efb70d70d8e5d0b9b74a,25,2334.05,usable
+amrita,1.bird/NachikethBird3.mp4,nachiketh,train,BACKGROUND,BACKGROUND,b61b6bee5af21ef8018052b037e8a8391b0633dc3a2f04e4ebf1c88d86c595ac,33,3000.99,usable
+amrita,11.monsoon/0403(24).mp4,camera-0403,train,BACKGROUND,BACKGROUND,2125134d6339d40de04f2a644f2112081df32ea204cc5abdc797d45df6ab7482,16,2333.33,usable
+amrita,11.monsoon/0403(25).mp4,camera-0403,train,BACKGROUND,BACKGROUND,afb0329f780b93e2f33b69c399bb7547964462cdebda597e9ebb9d998d761101,17,2233.33,usable
+amrita,11.monsoon/0403(26).mp4,camera-0403,train,BACKGROUND,BACKGROUND,8a5ea7943b7c091e6cbca52933c01057800f54104066be94ce325361fa4f5f46,17,2500.00,usable
+amrita,11.monsoon/Monsoon -1.mp4,space-dash,train,BACKGROUND,BACKGROUND,03f860e5cc49169ecb701d4c25e8b7a702d5cc2bdfe01169840f447063e3b520,18,3433.33,usable
+amrita,11.monsoon/Monsoon -2.mp4,space-dash,train,BACKGROUND,BACKGROUND,3010e0e5fb9274f30c8f6bacc5055fd60fb640f0e6734ba8a12d9216d90e2d30,18,2933.33,usable
+amrita,11.monsoon/Monsoon -3.mp4,space-dash,train,BACKGROUND,BACKGROUND,b2d4e0048dfabb16f73bb3c79f75c3d6a7e2ef3c88da5bafe4cfc4447dc6f2d4,15,2666.67,usable
+amrita,11.monsoon/NachikethMonsoon1.mp4,nachiketh,train,BACKGROUND,BACKGROUND,857b142f0c4e75ecc677fd108b4755df001eea8c9b666e583412ca5f1cd7100c,32,2900.91,usable
+amrita,11.monsoon/NachikethMonsoon2.mp4,nachiketh,train,BACKGROUND,BACKGROUND,37e03b1bf28847b563530837d5b0c0554acab864f943e6f1051d2b6b933fe4f3,34,3067.75,usable
+amrita,11.monsoon/NachikethMonsoon3.mp4,nachiketh,train,BACKGROUND,BACKGROUND,5d49e4dbc45500133cedb3b74f209aa1aebb42f1fbee1bd373de972c987f7445,32,3067.66,usable
+amrita,12.afternoon/0403(83).mp4,camera-0403,train,BACKGROUND,BACKGROUND,fd5679dff4259b047d1c1f848d30a6424600246f0676428a2e02653737ba459b,10,1333.33,usable
+amrita,12.afternoon/0403(84).mp4,camera-0403,train,BACKGROUND,BACKGROUND,f4bd4aaaa8aeb99fe7d88e2ebc77a5a21e815f4ed89a68b8e645cb6cf3238eab,16,2066.67,usable
+amrita,12.afternoon/0403(85).mp4,camera-0403,train,BACKGROUND,BACKGROUND,6c0d94c0aa1efc0dfac59853478e7dc81a05e0568bddff75eb6e6ae44f0d3079,16,2066.67,usable
+amrita,12.afternoon/Afternoon -1.mp4,space-dash,train,BACKGROUND,BACKGROUND,57b73be4b70c0b00fd19df0c2932d5f24ecd012f6cbdfee1190a9d1e5a289691,12,2166.67,usable
+amrita,12.afternoon/Afternoon -2.mp4,space-dash,train,BACKGROUND,BACKGROUND,5a420593487cbc3c5cec019dc2e0ea60e1f1f320b675880481b70b2fcf6a3053,12,2500.00,usable
+amrita,12.afternoon/NachikethAfternoon1.mov,nachiketh,train,BACKGROUND,BACKGROUND,3963f2f97f42d4cb2bb239e9221127fba216e455e9577253aa4f7b5fe2634acc,10,1735.07,usable
+amrita,13.angry/0403(27).mp4,camera-0403,train,BACKGROUND,BACKGROUND,762448b228deaedebfe81f9faef37c13d9d6b70a7ed7bbdc8966c5880b46c1e4,15,1566.67,usable
+amrita,13.angry/0403(28).mp4,camera-0403,train,BACKGROUND,BACKGROUND,2a3216b918ad6f4e83b9a76fcdc3f59ab8fe68c0948eb5b59821beb3f99e02f4,22,2766.67,usable
+amrita,13.angry/0403(29).mp4,camera-0403,train,BACKGROUND,BACKGROUND,461b7079dc3b60ad171e193cd1d46e972f7aa7eca7d1e01fa38bc8aac19a8b52,19,2233.33,usable
+amrita,13.angry/Angry -1.mp4,space-dash,train,BACKGROUND,BACKGROUND,a174cc4fe904dcbf7cfd9cc2ef8c85193be5851e7390699279e4a723b4aaa4e0,33,3766.67,usable
+amrita,13.angry/Angry -2.mp4,space-dash,train,BACKGROUND,BACKGROUND,76c24df51774ef1d3050aa5feaa09c27d3c5482912385f3229630686ad046579,37,3500.00,usable
+amrita,13.angry/NachikethAngry1.mov,nachiketh,train,BACKGROUND,BACKGROUND,b87e3055e7f278d97f9b3baa2601daa0f12422999f2f480377099f5f2875d442,15,2002.00,usable
+amrita,13.angry/NachikethAngry2.mov,nachiketh,train,BACKGROUND,BACKGROUND,c60efaaa7886eec11e3938bf3ba3ccb72a4ed0544dd3e76e620d07f213f5ca04,15,2168.83,usable
+amrita,13.angry/NachikethAngry3.mov,nachiketh,train,BACKGROUND,BACKGROUND,66e3ac7b7d5efd132a61af26e1e9318cfe8094fc36c97558479a731a5d791db4,13,2168.83,usable
+amrita,14.bad/0403(30).mp4,camera-0403,train,BACKGROUND,BACKGROUND,896706daeaf194ff685e69634f7bf09a977d3cc84c66410c949751a41d1c8297,13,1566.67,usable
+amrita,14.bad/0403(31).mp4,camera-0403,train,BACKGROUND,BACKGROUND,6371b4dbf1137bc2e1fe250c2f17b4feebe587b8d886c50972de22f12d98e378,9,1733.33,usable
+amrita,14.bad/0403(32).mp4,camera-0403,train,BACKGROUND,BACKGROUND,5dc14f0cd5df5de5c6730e568fb2f17b45a7492d9578495d736895d941447c67,9,1733.33,usable
+amrita,14.bad/Bad -1.mp4,space-dash,train,BACKGROUND,BACKGROUND,cc1e02dc03be970d53c2aa17f86aa87b0bedea2c02b3e9b3dddd0d324bf93ba9,20,2566.67,usable
+amrita,14.bad/Bad -2.mp4,space-dash,train,BACKGROUND,BACKGROUND,9879fc622092ffc0ea88cf8e2b24a9f9969cc407d176ca3baedacc2c28157550,17,2666.67,usable
+amrita,14.bad/NachikethBad1.mov,nachiketh,train,BACKGROUND,BACKGROUND,5681e315df80f5529b9dee778aa0e2f66d6443ae643f666f5aa4402a0d6b4519,8,1067.73,usable
+amrita,14.bad/NachikethBad2.mov,nachiketh,train,BACKGROUND,BACKGROUND,22c7d00b545191dace1180008bb9b5d4ac702e721fc82e5fb3e25ab01090e759,12,1568.23,usable
+amrita,14.bad/NachikethBad3.mov,nachiketh,train,BACKGROUND,BACKGROUND,01019729a75d32f3c59c11dfd4fe539df036678d7872c90d3b62d6905aabadd8,12,1668.33,usable
+amrita,15.boy/0403(33).mp4,camera-0403,train,BACKGROUND,BACKGROUND,7639c7d57b328f2d18c0f2a69b7cd12d2203173a75b37998dcdd58feb96f2307,19,2066.67,usable
+amrita,15.boy/0403(34).mp4,camera-0403,train,BACKGROUND,BACKGROUND,09da2482632b2638d792b729091a38e7dccd1392ec351552d4a62ffa04ed1115,27,3166.67,usable
+amrita,15.boy/0403(35).mp4,camera-0403,train,BACKGROUND,BACKGROUND,f9c4d1d94ede2ed60f62db2997e7b82cdda0a505acb505f64a6746ca2915f109,19,2233.33,usable
+amrita,15.boy/Boy -1.mp4,space-dash,train,BACKGROUND,BACKGROUND,b8c29a6027f35f27a6b65ace4ba7fc7f189237262e6baa398e6f1dbd6f7da525,23,3166.67,usable
+amrita,15.boy/Boy -3.mp4,space-dash,train,BACKGROUND,BACKGROUND,4f7078fc80847051b2f15ca17d43ca15b1dd1eb93dea4345a6c5a391afe3bf42,23,3433.33,usable
+amrita,15.boy/NachikethBoy1.mov,nachiketh,train,BACKGROUND,BACKGROUND,15fcd9937510a5746e5291233f98190b33af64586e2f6ce16b2d86c0cba8832a,18,2335.67,usable
+amrita,15.boy/NachikethBoy3.mov,nachiketh,train,BACKGROUND,BACKGROUND,4b4f74039cb63b2cf14af7fda0166535f2255e0cecbeee1abbae3686d73d87d1,14,2235.57,usable
+amrita,16.eat/0403(36).mp4,camera-0403,train,BACKGROUND,BACKGROUND,4245466f2909dd45a0ab4bde193497ec73db24c7d785fb0ff4f5a8314f7c9764,18,2933.33,usable
+amrita,16.eat/0403(37).mp4,camera-0403,train,BACKGROUND,BACKGROUND,7330619ca282e7295f7d38c8f67984c1a8ab8bc01fc5b8104c553b7e4498c8c2,20,2666.67,usable
+amrita,16.eat/0403(38).mp4,camera-0403,train,BACKGROUND,BACKGROUND,a8422d694f4bbd43739979c94ccb21155562452885cbd4eac361ac1dac6257a2,6,833.33,usable
+amrita,16.eat/Eat -1.mp4,space-dash,train,BACKGROUND,BACKGROUND,d8c95d168c37335b333d4fc493ad2f26c9279894fed31c556789b327eae5ab1a,13,2500.00,usable
+amrita,16.eat/Eat -3.mp4,space-dash,train,BACKGROUND,BACKGROUND,5bab824fece0e2c163397537c6b2b7ee610c359a596fd0a8cf0522a927ac7c8d,11,2233.33,usable
+amrita,16.eat/NachikethEat1.mov,nachiketh,train,BACKGROUND,BACKGROUND,73249718e317c8c0054186b8a69353cd369bd9c158888d04bf6ed0f7f409d727,6,1334.67,usable
+amrita,16.eat/NachikethEat2.mov,nachiketh,train,BACKGROUND,BACKGROUND,8f9fdbe11b88b90c0e09897e97dfe6a80019b0df4ce38eb3752f4a51685726f6,8,2168.83,usable
+amrita,16.eat/NachikethEat3.mov,nachiketh,train,BACKGROUND,BACKGROUND,ea93caebf180b75016b15590919f9c12b97cc43201cc2cf7b2504d6787963a05,7,1668.33,usable
+amrita,17.friend/0403(39).mp4,camera-0403,train,BACKGROUND,BACKGROUND,56379309ff04919003df0f70b0e7c64f7c3715196020b1a62d37da2ed1c03905,16,1900.00,usable
+amrita,17.friend/0403(40).mp4,camera-0403,train,BACKGROUND,BACKGROUND,db534fc931f37bbed220fec7e77c6d25c052abb28b75cb74a1ec96bd5c6168ad,13,2166.67,usable
+amrita,17.friend/0403(41).mp4,camera-0403,train,BACKGROUND,BACKGROUND,ff44a651607df181ebe47783e2779417ab13accbf340f00cbf41eefc7a3cecd1,14,1833.33,usable
+amrita,17.friend/Friend -1.mp4,space-dash,train,BACKGROUND,BACKGROUND,cd014b790e2821d84352433fc000634bcb3f24780f493520e0920673a8fc64d6,15,2500.00,usable
+amrita,17.friend/Friend -3.mp4,space-dash,train,BACKGROUND,BACKGROUND,b4cf2afa85aa10487eb1c0404491b9c186bbbcb296e5ea2cd2bf73c830b92bec,12,2500.00,usable
+amrita,17.friend/NachikethFriend1.mov,nachiketh,train,BACKGROUND,BACKGROUND,2d2689dbec044a6479b37f8704de86bbcdccfe32171769e74c3973a9258c3058,10,1334.67,usable
+amrita,17.friend/NachikethFriend2.mov,nachiketh,train,BACKGROUND,BACKGROUND,34051f53f0e29e6e9b0377d2a6171dcb259ea42c0b0d7a990f1c81d60628e2f9,14,2502.50,usable
+amrita,17.friend/NachikethFriend3.mov,nachiketh,train,BACKGROUND,BACKGROUND,02eb2a60d42557f61591317123c74300225266945ca97c5936c7b465e9675471,10,1735.07,usable
+amrita,18.drinking/0403(42).mp4,camera-0403,train,BACKGROUND,BACKGROUND,69408d84eb5d7d6974a22a2ae633855076251fefe8cf4e2f23178828df660edc,16,2400.00,usable
+amrita,18.drinking/0403(43).mp4,camera-0403,train,BACKGROUND,BACKGROUND,cfd2c6e503f6522c84f1d149d9a52d961353d96c74906c580b727acdae7ee36a,12,2066.67,usable
+amrita,18.drinking/0403(44).mp4,camera-0403,train,BACKGROUND,BACKGROUND,c8785619597399760e42191cb46f5ebb23ea45a18f715e013832428ce724be5a,14,2666.67,usable
+amrita,18.drinking/Drinking -1.mp4,space-dash,train,BACKGROUND,BACKGROUND,e3e2955d8b31334d3039b4c8410027d0442209fcaaca33a080c4ac910af31918,12,2566.67,usable
+amrita,18.drinking/Drinking -3.mp4,space-dash,train,BACKGROUND,BACKGROUND,01bea38aa138c39e8076a915721fb4c1d73fa5210cbd6aab5ceaf924c707eb31,13,2500.00,usable
+amrita,18.drinking/NachikethDrinking1.mov,nachiketh,train,BACKGROUND,BACKGROUND,4e4bf2e9166aa755d1ddc28564000316f5f01ab77f957d7daf6fb352fdee1fcd,13,1835.17,usable
+amrita,18.drinking/NachikethDrinking2.mov,nachiketh,train,BACKGROUND,BACKGROUND,3c2ef6e5c09ddcc5cf451e520c0212f63219f372d3ff15ce2510304eb411d63a,12,1735.07,usable
+amrita,18.drinking/NachikethDrinking3.mov,nachiketh,train,BACKGROUND,BACKGROUND,b084b96d5df9c2766a3aebb523bc1187dfeab574d75ed421aa1ed311ddebdf1b,13,1901.90,usable
+amrita,19.girl/manideep girl-1.mp4,manideep,validation,BACKGROUND,BACKGROUND,56c984b64a9632bde834634f2aed23fe8ee98e38d609a9efa473d06ed3976bd2,16,3166.67,usable
+amrita,19.girl/manideep girl-2.mp4,manideep,validation,BACKGROUND,BACKGROUND,26b12e0948ea017e5f1b75ef8ea5856f130fafb09096933cd0eec314658f31ec,17,2166.67,usable
+amrita,19.girl/manideep girl-3.mp4,manideep,validation,BACKGROUND,BACKGROUND,75995253a9171179621dee44e423d1b4f6370cc6a5b837931fb72259f24227f9,16,2000.00,usable
+amrita,2.black/0403(80).mp4,camera-0403,train,BACKGROUND,BACKGROUND,78dd0e75779b461e5dcf70a0dbf00759966e3d3da872f5115301038b8ebb0cfe,17,1833.33,usable
+amrita,2.black/0403(81).mp4,camera-0403,train,BACKGROUND,BACKGROUND,bce9d1f1c0d92eb92151c5eb64b6a0670f08ab63977b3049142f73867a7238c3,16,2066.67,usable
+amrita,2.black/0403(82).mp4,camera-0403,train,BACKGROUND,BACKGROUND,28ca4edb468faabbd88fe6d66057385691a31d3c00f3296b9d5b10bc6d541473,18,2333.33,usable
+amrita,2.black/Black -1.mp4,space-dash,train,BACKGROUND,BACKGROUND,3bee503a25e22ea6c61f0d71d73c6ee17d3df20c6e24c7707af6a14cbd5b46bb,20,2833.33,usable
+amrita,2.black/Black -3.mp4,space-dash,train,BACKGROUND,BACKGROUND,7f336ea80f9e96f7dd59f9d8ca820dbcc3c027226c6937a5e1bcf9d2900c0f79,22,2833.33,usable
+amrita,2.black/NachikethBlack1.mp4,nachiketh,train,BACKGROUND,BACKGROUND,15bd516ab8997f69f1bee8ffe80db3a439c707186b1109e4e41d1e8a704c7da5,34,2734.17,usable
+amrita,2.black/NachikethBlack2.mp4,nachiketh,train,BACKGROUND,BACKGROUND,e91df9c64955c1cc377da8328f9f75375bbb8bb7d803a3d4e5e0acade5f02456,54,4401.52,usable
+amrita,2.black/NachikethBlack3.mp4,nachiketh,train,BACKGROUND,BACKGROUND,9efc42a736fa5c0b2c03d63fb60a8aa3cf541e5969ddfb17bb4c483a415c8af0,41,3334.49,usable
+amrita,20.brother/manideepbrother-1.mp4,manideep,validation,BACKGROUND,BACKGROUND,1a3c0242eee8c626be510bbf49f155c4d2e230cecfcb734b7b09d79b1bb6ea7f,14,2833.33,usable
+amrita,20.brother/manideepbrother-2.mp4,manideep,validation,BACKGROUND,BACKGROUND,ecf216b387a14eb8dce5d4311a273e8c6436bdf89d70bf5a03815ec725569737,13,2166.67,usable
+amrita,20.brother/manideepbrother-3.mp4,manideep,validation,BACKGROUND,BACKGROUND,470a5b350bee62589dfc09256a502db468791fec16017361f0cb14cd0fab92bc,19,2000.00,usable
+amrita,21.good/manideepgood-1.mp4,manideep,validation,BACKGROUND,BACKGROUND,49f8d1d09947a8b065d415ff4aac46b76cef1804db88364d6248e2e358f70f36,9,2933.33,usable
+amrita,21.good/manideepgood-2.mp4,manideep,validation,BACKGROUND,BACKGROUND,a60e81c10c64b57c1afcdd57ed3422cb749da4c2bfb345255ee21c12dffe0071,6,2166.67,usable
+amrita,21.good/manideepgood-3.mp4,manideep,validation,BACKGROUND,BACKGROUND,88cf855ac1b5911355e0142545ecb4c633051ee8994fa7f417427f416dd9ac46,7,1566.67,usable
+amrita,22.father/manideepfather-1.mp4,manideep,validation,BACKGROUND,BACKGROUND,7d6a6b3eaff3154f4856d7eada16f8e744ce10819c26dd0657a4f7ce2b5d844b,10,3266.67,usable
+amrita,22.father/manideepfather-2.mp4,manideep,validation,BACKGROUND,BACKGROUND,9ea8c283e6f90a4dda2be4a7059ef1896a0b296ec615e4d1d339cfd8d72e889a,9,2000.00,usable
+amrita,22.father/manideepfather-3.mp4,manideep,validation,BACKGROUND,BACKGROUND,4515eac78e60e0233fda18917b104d1dfd56663f044bb673db82050656325fd3,10,1833.33,usable
+amrita,23.evening/manideepevening-1.mp4,manideep,validation,BACKGROUND,BACKGROUND,b7546338b024cd09db5633d5ae3811b7fd1ae4260cd502d31cd03eec3fb3365a,7,1733.33,usable
+amrita,23.evening/manideepevening-2.mp4,manideep,validation,BACKGROUND,BACKGROUND,759522dc12d01e58dd6855e5f42e98062ead9dc500b80f8709101bb66c21c5ee,10,2766.67,usable
+amrita,24.help/manideephelp-1.mp4,manideep,validation,BACKGROUND,BACKGROUND,4bbeb001c2a998dcb884a06620b2e2b9c574db30cd32fa3f26ec805ea1efb13c,6,1900.00,usable
+amrita,24.help/manideephelp-2.mp4,manideep,validation,BACKGROUND,BACKGROUND,757e13c670376964cfbe7d6c7ec574df6f8c3e20b20d3f7f59d9b9b916a81f8a,7,2066.67,usable
+amrita,25.mother/manideepmother-1.mp4,manideep,validation,BACKGROUND,BACKGROUND,f8cf4c3fb22a4162672277e5b43646aa0345a41d511f8dbcd3296aa3a0572605,8,3266.67,usable
+amrita,25.mother/manideepmother-2.mp4,manideep,validation,BACKGROUND,BACKGROUND,1375662480a84ecd33af49131841e695afe49ae103dc5c8bb9503878f0f29c03,7,2066.67,usable
+amrita,25.mother/manideepmother-3.mp4,manideep,validation,BACKGROUND,BACKGROUND,e9dd33c3d76164a33f3e2711f0d00c9ea7c404226e83991698979c52d38a9079,6,1900.00,usable
+amrita,26.NAME/manideepname-1.mp4,manideep,validation,BACKGROUND,BACKGROUND,4e545812a0aaf71aa00a944c61a5c591a32cc59fa7f77892dc1aaf7fdadfe913,23,1900.00,usable
+amrita,26.NAME/manideepname-3.mp4,manideep,validation,BACKGROUND,BACKGROUND,69a1f892c40eadc8d1278cae1db79e00a54a056416de647cfaad0ee8e2a8c54a,11,3166.67,usable
+amrita,27.Night/0403(74).mp4,camera-0403,train,NIGHT,NIGHT,47fa395316100e8ae69128f622c171d89d82ec4e13ad40b2e0bcdca3b1a989d0,22,2666.67,usable
+amrita,27.Night/0403(75).mp4,camera-0403,train,NIGHT,NIGHT,ea8c0b53145675c8ced98885bbefb79e1488f12a3cc7e225d7865c85c814a91e,28,3100.00,usable
+amrita,27.Night/0403(76).mp4,camera-0403,train,NIGHT,NIGHT,35f12ed2130a3b237522169747856518d92e99a6146f35197fef98478b80a5a5,23,3000.00,usable
+amrita,27.Night/KrishnarajNight1.mp4,krishnaraj,test,NIGHT,NIGHT,4acb81774a6a86c55b20b7ee4144e5cad6473223ed7ea66857996a18afe9b56b,20,3333.33,usable
+amrita,27.Night/KrishnarajNight2.mp4,krishnaraj,test,NIGHT,NIGHT,c87c6cade3a681c78fea1d877cdd85f4634b6a14fda80ebdfd54bb63c0e1997d,13,2593.42,usable
+amrita,27.Night/KrishnarajNight3.mp4,krishnaraj,test,NIGHT,NIGHT,e4d50b8f539dc5eccaaf3c6c9733916979dc418f354c6cd64cb7acea5cbf556f,16,3076.91,usable
+amrita,27.Night/Night -1.mp4,space-dash,train,NIGHT,NIGHT,ae02ddbaa9af7c822ac08e10e0007b98cd31346bae1e975877e8d9e9fea4ef87,20,3766.67,usable
+amrita,27.Night/Night -2.mp4,space-dash,train,NIGHT,NIGHT,6b8bd8f7c2908cd8c4f28dd0c7ced82f235e95dd666e13a6977fb19a11485032,12,2666.67,usable
+amrita,27.Night/Night1.mov,mov,test,NIGHT,NIGHT,ab9874e3c1f9c4a86cc150df9ad20538b9408e818df24b34d4b7641070e1bf4f,12,2002.00,usable
+amrita,27.Night/Night2.mov,mov,test,NIGHT,NIGHT,b4989a74da156f25249d0f09d7f7a07976fed7f9398ddf7d0881c4ee20cba289,14,2502.50,usable
+amrita,27.Night/Night3.mov,mov,test,NIGHT,NIGHT,046008481e2857ce997e1a9fc7d5c9eaf85a14eae1999e8ef4dd9f60c58c6481,11,2068.73,usable
+amrita,27.Night/manideepnight-1.mp4,manideep,validation,NIGHT,NIGHT,7624c964dc7c14b1640a4399b19869325ba82d8c236ed64378bf8f2445a461d2,7,1733.33,usable
+amrita,27.Night/manideepnight-2.mp4,manideep,validation,NIGHT,NIGHT,c1f6828267e1881a9733606af2df196dbe163dba223fd8eee9230fa06f9bfa94,10,2333.33,usable
+amrita,27.Night/manideepnight-3.mp4,manideep,validation,NIGHT,NIGHT,771cc0488d497857377bf88806fdeee6b4d35532ea8b11831fb7da24dbec999a,8,3266.67,usable
+amrita,28.Music/Music1.mov,mov,test,BACKGROUND,BACKGROUND,42a75f213b62a2564bea20bc5f03ff824e22e06f09a99ee8413ff9f44cc757e8,20,2335.67,usable
+amrita,28.Music/Music2.mov,mov,test,BACKGROUND,BACKGROUND,df085bc236167561709863f634aa7a5caac28a22cc58b7eb23c63d2f5e89815e,11,2235.57,usable
+amrita,28.Music/Music3.mov,mov,test,BACKGROUND,BACKGROUND,7f3061085e152f1caa115b0aca5fa8bd7c2e6d56550cc33b822ca1637e70a093,11,2669.33,usable
+amrita,29.nose/KrishnarajNose1.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,c90fcb7bf9786f11204c0b5b627b70fa4bdcfbad6528bbad3f52d4953b847150,20,2333.33,usable
+amrita,29.nose/KrishnarajNose2.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,043f20c81775fc91ac06c47984c98f51b0a2c5b7e9ec70d4cd06977e222bf020,17,2668.29,usable
+amrita,29.nose/KrishnarajNose3.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,011cf65201a919261cbd464af4b806d1e618cbee01f8c73540552a7873615cb8,16,2344.68,usable
+amrita,29.nose/Nose1.mov,mov,test,BACKGROUND,BACKGROUND,553a934bd2857a34180d33f17f2f2bf22db5a64c80d65322d8c4935c35a232d7,12,1668.33,usable
+amrita,29.nose/Nose2.mov,mov,test,BACKGROUND,BACKGROUND,658ab6d85d2d824d8bdc7441d0e5a3d6ccb6e25a8dc3254c8af014fa92c9aa3e,12,1901.90,usable
+amrita,29.nose/Nose3.mov,mov,test,BACKGROUND,BACKGROUND,6b331b69097c80b4e822367d31faa0311f569d9e80592bcaf65a2e3fe7b5ea80,12,1901.90,usable
+amrita,3.cat/0403(1).mp4,camera-0403,train,BACKGROUND,BACKGROUND,8cb43902131c9bf1533b4eb4285a9ea4e008768dafceeeb84c919e8d2a95f807,15,2233.33,usable
+amrita,3.cat/0403(2).mp4,camera-0403,train,BACKGROUND,BACKGROUND,4573090b39f030ff06889c14ac1300ffa6075384579d18ef5c9000960856538d,20,3100.00,usable
+amrita,3.cat/NachikethCat1.mp4,nachiketh,train,BACKGROUND,BACKGROUND,8690716388bd26a615ccc517381a9b72d629e19aa12e94caa1030e71cb718fce,28,2567.50,usable
+amrita,3.cat/NachikethCat2.mp4,nachiketh,train,BACKGROUND,BACKGROUND,290cb8e03ef6d0575795012a22815770ee5f10f101af350725fcc2678cf1a9d0,33,2900.90,usable
+amrita,3.cat/NachikethCat3.mp4,nachiketh,train,BACKGROUND,BACKGROUND,c1505a1da662d76547303e295d89ea400bb540d39b8930541fa4f77a51d32802,48,4168.09,usable
+amrita,30.sleep/KrishnarajSleep1.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,1d72423b58a5444ac5eb2232711dfed19982dabfbdf26450e61500264fb87780,16,2400.00,usable
+amrita,30.sleep/KrishnarajSleep2.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,24d4036d6738d480ee0190edee4c1aa9684417513ced1695b9919af5b85ff7a6,16,2333.33,usable
+amrita,30.sleep/KrishnarajSleep3.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,46b3d6f87fd33b6cc3d0a78fd21c75a4a049542d73965c2f15a0a1e66838712f,12,2487.01,usable
+amrita,30.sleep/Sleep1.mov,mov,test,BACKGROUND,BACKGROUND,0714e5cb7ed619546ec68ca076669ee012a999a5d7b01c2dc705dee9ac557677,11,2002.00,usable
+amrita,30.sleep/Sleep2.mov,mov,test,BACKGROUND,BACKGROUND,c4fe48b0029a1501d35fbbd34a92c2e415d3dc894a611e242f97fa96cb0beb36,16,2235.57,usable
+amrita,30.sleep/Sleep3.mov,mov,test,BACKGROUND,BACKGROUND,0b768171dc254c04c5afc6ccb6cf7eb38cecf0eaadde8cb48ce4eb701d649ba9,15,2235.57,usable
+amrita,31.sit/KrishnarajSit1.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,abde836a434fa948f128cbf5ba2e91523b12a2da0e81712df0d5ad8257cd9109,20,2569.88,usable
+amrita,31.sit/KrishnarajSit2.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,0e8190714312d321dc18d1e5f780bfe94c79b8d9c8b7ae056ce006bd4f737909,27,3491.75,usable
+amrita,31.sit/KrishnarajSit3.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,7dc15172a9b17818e1b4b7672a75b346b037421a59d15bf1d56b2c2cdfe5b58a,22,2766.67,usable
+amrita,31.sit/Sit1.mov,mov,test,BACKGROUND,BACKGROUND,6237ea3f70ff464e08257fdcec1e9e4f7af5439caf1c627cd36da3d8c7af7a8d,12,1167.83,usable
+amrita,31.sit/Sit2.mov,mov,test,BACKGROUND,BACKGROUND,990a7fc88091441a4f4c766a077b8f68a38fd1e28e786ff1ff22259043b92f4c,14,1735.07,usable
+amrita,31.sit/Sit3.mov,mov,test,BACKGROUND,BACKGROUND,b16c605f74220cd0adb41d1edf98e477b6a380b902e974841dba3d192d49dbf4,14,1501.50,usable
+amrita,32.sorry/0403(59).mp4,camera-0403,train,BACKGROUND,SORRY,4e0b2733d9b17bb2ac6966e881c0810dc5c7377a0133a3e159788de361cdd97f,19,2000.00,usable
+amrita,32.sorry/0403(60).mp4,camera-0403,train,BACKGROUND,SORRY,bf73ca45d51a6f52b610b98c7ee66bbe53529fec4336377723f30597290647e5,17,2400.00,usable
+amrita,32.sorry/0403(61).mp4,camera-0403,train,BACKGROUND,SORRY,0534ac91979cfcf42c3a27d1de0e93bcb8abab35df99f28fabc7ba9cf72c2b21,21,2400.00,usable
+amrita,32.sorry/KrishnarajSorry1.mp4,krishnaraj,test,BACKGROUND,SORRY,8ab8b74bc9ee2fe21fca1ea6d73527b3a4bf5e52a4392a2df0ca541b00644d30,23,2566.67,usable
+amrita,32.sorry/KrishnarajSorry2.mp4,krishnaraj,test,BACKGROUND,SORRY,4465df75864608eba0b73185ac36af57b993d44bb120916e5abf3b496e1dd134,19,2566.67,usable
+amrita,32.sorry/KrishnarajSorry3.mp4,krishnaraj,test,BACKGROUND,SORRY,0e6b3f503dc7b6974d4bb8a9fb44d19a115f7fbcbd682243e270ef0f40b6d9a7,33,3758.41,usable
+amrita,32.sorry/SORRY 1.mp4,uppercase,train,BACKGROUND,SORRY,72f717dfd0a6879d9e1d15d87aaef85cc7121b5427bbebaf8566e4350e9c0bd3,18,2167.31,usable
+amrita,32.sorry/SORRY 2.mp4,uppercase,train,BACKGROUND,SORRY,a0f8a1fbb41ec9efb1413709d24234f9e5d4da3630876a78f2a65f2d2e616549,16,2667.32,usable
+amrita,32.sorry/SORRY 3.mp4,uppercase,train,BACKGROUND,SORRY,f529db8b0e4221456d13a26f8383fda3f77ac862d1ef7183ab9fc72753149721,18,3099.35,usable
+amrita,32.sorry/Sorry -1.mp4,space-dash,train,BACKGROUND,SORRY,633a18aa495a7e7971a302d592085ec0568a70bf23cbb974d805df98f34d8b72,15,3333.33,usable
+amrita,32.sorry/Sorry -2.mp4,space-dash,train,BACKGROUND,SORRY,94c028192f9a05f41694071c90111e43167a2e92239c95ff0dc1fb8ca1afcdc7,15,3000.00,usable
+amrita,32.sorry/Sorry1.mov,mov,test,BACKGROUND,SORRY,1cc58cc49647ebf51234ba0f102f14a6b30119b1e0a002ef2e75841357fc23b1,12,1334.67,usable
+amrita,32.sorry/Sorry2.mov,mov,test,BACKGROUND,SORRY,fbb6491735f8a6c398186a43c079b9ec08fab13f1174734cec7d9e39b615f28e,10,2168.83,usable
+amrita,32.sorry/Sorry3.mov,mov,test,BACKGROUND,SORRY,59c0ce804ebb07db9001d6a23fd731d54dd2fece85f5f9b225511d41cda1b6ca,10,2002.00,usable
+amrita,32.sorry/manideepsorry-1.mp4,manideep,validation,BACKGROUND,SORRY,570dda4923121942b00cccbecc733fa8df617f2af8fd317eafa01c118bef43bc,14,1833.33,usable
+amrita,32.sorry/manideepsorry-2.mp4,manideep,validation,BACKGROUND,SORRY,44d09cacbdbf3de2a912e9c4c9a445feb1aed78424ce3cbf00dd09ad451a9d62,17,3000.00,usable
+amrita,32.sorry/manideepsorry-3.mp4,manideep,validation,BACKGROUND,SORRY,277e3411f1ce7339d728cc88aa687f308fd4f85a0aede8c6ca5160f0c30a8250,18,3433.33,usable
+amrita,33.stand/KrishnarajStand1.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,16aa7851086d1107d77382bb57ecd015b41848e1e9d716ff4dc8218dde1ff489,18,2327.54,usable
+amrita,33.stand/KrishnarajStand2.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,f78c482e21acfebf1e22919936e073b2e36f80fb9e092182871d1c68551c7e24,20,2500.00,usable
+amrita,33.stand/KrishnarajStand3.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,0d7c3364c681416f9da186c77b326c85c73e21cd208d735cad9c9e279dfa5e6f,17,2500.00,usable
+amrita,33.stand/Stand1.mov,mov,test,BACKGROUND,BACKGROUND,424ca86aef69ac33ad1b49eecdfd42001db1ec46c269aab237d02246fd807e2e,12,1901.90,usable
+amrita,33.stand/Stand2.mov,mov,test,BACKGROUND,BACKGROUND,269759ad8d97af151a9e758a973e00055e193f4a20fc75e3f7b979d33a086d46,12,2502.50,usable
+amrita,33.stand/Stand3.mov,mov,test,BACKGROUND,BACKGROUND,ac578f09f1b8aead5e03f46a84e29b45288de66db3d3893ec4b83ed6b88fd484,14,2068.73,usable
+amrita,34.stop/0403(65).mp4,camera-0403,train,BACKGROUND,STOP,59daa91049b609b2a98fafa003d1756f30a32af68729db7d9aa087d5a18d25ed,17,1733.33,usable
+amrita,34.stop/0403(66).mp4,camera-0403,train,BACKGROUND,STOP,8f3451a7fc8b5478e2614163bfe87d132eab691bbb0c59ba5b643711bdbde838,17,2233.33,usable
+amrita,34.stop/0403(67).mp4,camera-0403,train,BACKGROUND,STOP,eebbef018002e7a4064391e66353fbe5dcf0ab97989a528de841c2d35506556d,17,2233.33,usable
+amrita,34.stop/KrishnarajStop1.mp4,krishnaraj,test,BACKGROUND,STOP,d4972c021b9dbb374b2022c0f2376d584ba1c1a5f89622f432d97002c49f98ac,14,1566.67,usable
+amrita,34.stop/KrishnarajStop2.mp4,krishnaraj,test,BACKGROUND,STOP,f0f03ca522e8ca409c557b5ceacee548035484f0a41cf4e25f0929be1a84bfb2,16,2233.33,usable
+amrita,34.stop/KrishnarajStop3.mp4,krishnaraj,test,BACKGROUND,STOP,f78d8dc9ebfb6b9f113c626e65bf6299ab64e51f3268b9e96acf4f3c8263a5bb,15,1911.08,usable
+amrita,34.stop/STOP 1.mp4,uppercase,train,BACKGROUND,STOP,7fada0ab6e8bd8849c5f53caeb5e1fc7e0456cb3472176247b03ee37b6d78d6a,8,1832.68,usable
+amrita,34.stop/STOP 2.mp4,uppercase,train,BACKGROUND,STOP,d1e6c6842b5ecd8d447adf60040281bd65267b229ef8c795e62bd10d60a68f4e,12,2000.66,usable
+amrita,34.stop/STOP 3.mp4,uppercase,train,BACKGROUND,STOP,81501854aba5aaf41835460848020b013a6a96c1925a9e38a1a0e19ee23df068,10,1733.96,usable
+amrita,34.stop/Stop -1.mp4,space-dash,train,BACKGROUND,STOP,86480acb12cfb3c6d67323e708a4e00b9355480a3d1b920a150217c4130e57c0,38,3500.00,usable
+amrita,34.stop/Stop -3.mp4,space-dash,train,BACKGROUND,STOP,d2497c8a8581bd545808f53221add55effe61967aed48fda4e646f1615023402,39,3433.33,usable
+amrita,34.stop/Stop1.mov,mov,test,BACKGROUND,STOP,8033f485375473cba522d8252862a2f12a352f0d9a647b218e1ce3899dbf5cea,10,1733.33,usable
+amrita,34.stop/Stop2.mov,mov,test,BACKGROUND,STOP,5d0851c947b8f12c3571e5b2691cca07ed4628ac1efc365335f861ebaf24cdf0,10,2066.67,usable
+amrita,34.stop/Stop3.mov,mov,test,BACKGROUND,STOP,3e40c8b0a01c1cb0eb187ba9f80ab039576e7f289e455089d90972b63a0957a0,12,2066.67,usable
+amrita,34.stop/manideepstop-1.mp4,manideep,validation,BACKGROUND,STOP,ef54374bbaebe6ce1f615bc6688cf6c3ce65efcd9b179a0f6bad8e1a2dfc3b64,9,1733.33,usable
+amrita,34.stop/manideepstop-2.mp4,manideep,validation,BACKGROUND,STOP,3dd2be2729f87fd49602f7778db4149e27249bfcef38b9319fa3ac2e10248a97,7,2400.00,usable
+amrita,34.stop/manideepstop-3.mp4,manideep,validation,BACKGROUND,STOP,e54ebb398de79003c26452daa3c5d41fb60c8d09236d21b0b2ca7c118312691d,7,2400.00,usable
+amrita,35.student/KrishnarajStudent1.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,ea782c7d7bb4490f934072fd217776fdc1a50ecc0c844f1027daa853088afcbd,42,4733.33,usable
+amrita,35.student/KrishnarajStudent2.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,fb3b0ecc5f4bfe10a44d9517e3c326b25bf2efb8c64a028b7e298bcb19b6b591,31,3734.96,usable
+amrita,35.student/KrishnarajStudent3.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,1f20b04fd3fbb781b74227a02b0898445fad17fdde9e386cf25d259ecb205de4,37,3921.86,usable
+amrita,35.student/Student1.mov,mov,test,BACKGROUND,BACKGROUND,7ecd93fa88b8d006ca2ff2826e72962c3d6c9e3e1d54b4f24538cafc49cd5a2b,31,3433.33,usable
+amrita,35.student/Student2.mov,mov,test,BACKGROUND,BACKGROUND,301a506354a3bfb79b595c9ccad63e5554865ecb864bb7c9baba0eb82bb1bbc6,26,3766.67,usable
+amrita,36.study/0403(104).mp4,camera-0403,train,BACKGROUND,STUDY,5bc67df4c82421ae2648f7373a860da467d70b8af6afeeefa36d81342116a369,20,2166.67,usable
+amrita,36.study/0403(105).mp4,camera-0403,train,BACKGROUND,STUDY,f5f2aba1a3985da5cdd6c811b45260f1cb385015d37824ce89360edae1fef660,20,2766.67,usable
+amrita,36.study/0403(106).mp4,camera-0403,train,BACKGROUND,STUDY,1c58e3361aad0f43e8e44418837c4f15b24a96821f17289eee294b5e50658181,19,2666.67,usable
+amrita,36.study/KrishnarajStudy1.mp4,krishnaraj,test,BACKGROUND,STUDY,4abb06ade870b604d27e04fd5513811440488e8ad797eec5c744d136524628fa,13,1666.67,usable
+amrita,36.study/KrishnarajStudy2.mp4,krishnaraj,test,BACKGROUND,STUDY,279cc82d3616764b2d5c6fcff5c55f42d536ec03c742f2cd770a7e8b875a3d01,13,1900.00,usable
+amrita,36.study/KrishnarajStudy3.mp4,krishnaraj,test,BACKGROUND,STUDY,f9ccb60eab0f653b8d678dd0264630e5e74c90d760a91a339adc5eb0d88727e7,13,2918.67,usable
+amrita,36.study/STUDY 2.mp4,uppercase,train,BACKGROUND,STUDY,a2e505b34a8c5a452cf8778e539a9ef5e87381533941730212835d96cce1ca92,15,1932.68,usable
+amrita,36.study/STUDY 3.mp4,uppercase,train,BACKGROUND,STUDY,c353c8321bcb18661841d6a9e90f3e0930ce831e683c26736fd3b7cf271a9239,15,2233.97,usable
+amrita,36.study/Study -1.mp4,space-dash,train,BACKGROUND,STUDY,74e6638abe0cd1debbbfe0f2da37988efde910c2f223efc3ebc78605b71b2fee,22,3833.33,usable
+amrita,36.study/Study -2.mp4,space-dash,train,BACKGROUND,STUDY,bf22963e237aca312b86b4b4c8e284259cf610df217edc321b80557b6826e434,16,3000.00,usable
+amrita,36.study/Study1.mov,mov,test,BACKGROUND,STUDY,31313eb66d29f90ae3da54f75133664ae5acf28c30af88398b23b8911977bf57,16,2066.67,usable
+amrita,36.study/Study2.mov,mov,test,BACKGROUND,STUDY,13f9bbb6898ecba4f46bad87d4e13534bd4faac19bfbb7de8aea41679fd5282d,22,2500.00,usable
+amrita,36.study/Study3.mov,mov,test,BACKGROUND,STUDY,fcd1490e2ca4faaa9b80c7cd4bc28a8498ec87494266e8123c3c8c4892c9a517,18,2400.00,usable
+amrita,36.study/manideepstudy-1.mp4,manideep,validation,BACKGROUND,STUDY,b923baecf8cdee47c557120f0a1c7a5ad2cf3d5d1811e9835df591a60165d14d,10,1733.33,usable
+amrita,36.study/manideepstudy-2.mp4,manideep,validation,BACKGROUND,STUDY,f4c0db246eb4c597b4de320846caf57b0bdd4959dfc09b189a5b67733cc76553,13,2166.67,usable
+amrita,36.study/manideepstudy-3.mp4,manideep,validation,BACKGROUND,STUDY,c440dfb8f1d562e67250f9059f8bfeca2e2d3e1c33d9c9907f7a2bf32045f576,14,3333.33,usable
+amrita,37.teacher/Teacher1.mov,mov,test,BACKGROUND,BACKGROUND,bf626aa8055170e1c60e005b771520df268aba14b7863f1974ba2f92b86ae824,10,1833.33,usable
+amrita,37.teacher/Teacher2.mov,mov,test,BACKGROUND,BACKGROUND,c39d17fc801f407b78f84cfd88da82cee08de2e19e50766d7018d26840afef6d,12,1900.00,usable
+amrita,37.teacher/Teacher3.mov,mov,test,BACKGROUND,BACKGROUND,6841b6a49c6e5d46c29df3ecb27b81d88034d76158d0b0c151d83701200c397d,10,1833.33,usable
+amrita,38.thankyou/0403(110).mp4,camera-0403,train,THANKS,THANKS,3dc2ad0f3b2eab8145ba90a2122bdde18c7f9bed0291057f11fe487e76829e56,18,1833.33,usable
+amrita,38.thankyou/0403(111).mp4,camera-0403,train,THANKS,THANKS,a265732f2f4704988e8be959ae49ff870527e2fe40ed4e78b5442be050821acb,16,2666.67,usable
+amrita,38.thankyou/0403(112).mp4,camera-0403,train,THANKS,THANKS,e035b4e50bb9e814753d7ced08660a4a314d89693f977eef10a5c120ba1f08f7,13,2233.33,usable
+amrita,38.thankyou/KrishnarajThankyou1.mp4,krishnaraj,test,THANKS,THANKS,00ccd34120cfd1be1641d66dca26adc0198138f62578fae4793d41cb6f02b82e,17,1912.67,usable
+amrita,38.thankyou/KrishnarajThankyou2.mp4,krishnaraj,test,THANKS,THANKS,2eddf7f3e794b9b1d2357f08f0c4819024659e89f8a3a2aa0820f3792055db90,12,2166.67,usable
+amrita,38.thankyou/KrishnarajThankyou3.mp4,krishnaraj,test,THANKS,THANKS,97bf38f9ff52bd91d2550eccfcf2d18a5fc32ff8c730916d97d31bf81bd9d54f,16,2491.99,usable
+amrita,38.thankyou/THANKYOU 1.mp4,uppercase,train,THANKS,THANKS,4d5030002b5a72f1f12b14fe8c63f39d501db15b93ddba906301ff487888fe8d,11,1932.37,usable
+amrita,38.thankyou/THANKYOU 2.mp4,uppercase,train,THANKS,THANKS,a66ed425592f42fdece66799b1e0fdc240f5030ae0674a978c752d87242d0a3b,12,1832.68,usable
+amrita,38.thankyou/THANKYOU 3.mp4,uppercase,train,THANKS,THANKS,4daaaa9c500dbf7bbca83d3338ec4f9cac446d06995da4f78b4cb7134daeb4b8,11,2167.31,usable
+amrita,38.thankyou/ThankYou1.mov,mov,test,THANKS,THANKS,7558bb5ca1fd3f334fed21ac1a152f801412e99763f0cac15dd685988d5be089,14,1400.00,usable
+amrita,38.thankyou/ThankYou2.mov,mov,test,THANKS,THANKS,36e0409bf7a39f81f94b34f04bac5b3436414552ef2db6fa2f190adb145385e2,15,2333.33,usable
+amrita,38.thankyou/ThankYou3.mov,mov,test,THANKS,THANKS,eec005dfb7f44fd240b9b6106f3688e3dc1965a13a1fcf21957dd50a6f8ffb53,14,2333.33,usable
+amrita,38.thankyou/Thankyou -1.mp4,space-dash,train,THANKS,THANKS,efeb8bc0e4b5d82d4cfb39467307e99aa9eb7346063e4a9ba1b49f7426289dd0,20,3100.00,usable
+amrita,38.thankyou/Thankyou -2.mp4,space-dash,train,THANKS,THANKS,d25c32ed86d38b41b688083968761aeb9b71466a0ff0e699b6c7ffa8ce85efb7,14,3100.00,usable
+amrita,38.thankyou/manideepthankyou-1.mp4,manideep,validation,THANKS,THANKS,257cc70f1d9ea3e9d15430508c058b6a81f1715cf7be7a6b6a74202441a7d846,9,1666.67,usable
+amrita,38.thankyou/manideepthankyou-2.mp4,manideep,validation,THANKS,THANKS,cd7f0b5f2a90a83df0baf52e3103a0cb8b3f85266e022bbb47b967aa28327cd0,12,2066.67,usable
+amrita,38.thankyou/manideepthankyou-3.mp4,manideep,validation,THANKS,THANKS,d78c35c060a7fcb997477b4041f5c3047584c8426ec58ce4d3930e4ae6e4e003,11,2233.33,usable
+amrita,39.today/0403(116).mp4,camera-0403,train,TODAY,TODAY,4f14619d1de6b0a74394685e3db2945ca19d2fcf8d8ba6adf9c2a9affe34a03f,12,1333.33,usable
+amrita,39.today/0403(117).mp4,camera-0403,train,TODAY,TODAY,ff25e1ba336cc11ce2c28182da7bce8e8ac826a1bfc0308b099795f1ed87bebe,13,2400.00,usable
+amrita,39.today/0403(118).mp4,camera-0403,train,TODAY,TODAY,f7a0ee7d57778a7ea1e4cef739c76d1f749a6cb4f994c18f35b3f35e44cca3b0,14,2066.67,usable
+amrita,39.today/TODAY 1.mp4,uppercase,train,TODAY,TODAY,44b144de0c86d0e03e96080bd46c6bdddd20c18b4cd1258967436f11d409a2f4,8,1432.68,usable
+amrita,39.today/TODAY 2.mp4,uppercase,train,TODAY,TODAY,db2e3169b5e72a91bfb0daa98bfd293db8c5a6b56fb4c64556c68393ab6e96da,9,1567.31,usable
+amrita,39.today/TODAY 3.mp4,uppercase,train,TODAY,TODAY,932c5251b65dfcfab4b2fbf605e5d8448305e2373854aeea30931ca6d03ede2f,10,1666.04,usable
+amrita,39.today/Today -1.mp4,space-dash,train,TODAY,TODAY,20066e53b9e9da8aae67c17172cc724f9dad443ba55fd3cf21988279ceac17a6,12,3000.00,usable
+amrita,39.today/Today -2.mp4,space-dash,train,TODAY,TODAY,49e3e2aa42555274e59afb3c3c82e3de07d79a1d2d31a8ff1e50018d593ea923,21,3166.67,usable
+amrita,39.today/Today1.mov,mov,test,TODAY,TODAY,09b640e8361448f090a1dcfdde344bb14976ab80e93d8d59660b6d5d49ab095a,9,1333.33,usable
+amrita,39.today/Today2.mov,mov,test,TODAY,TODAY,5f43121641c8fe81f4a216a1bf41b7cb39414f4941112f4d2592659d833ecad4,7,1566.67,usable
+amrita,39.today/Today3.mov,mov,test,TODAY,TODAY,82632ae7fcd05a003933cfac57579ca18e5a8119cc654d710dbaaf2380ef8ecb,9,1500.00,usable
+amrita,39.today/krishnarajtoday_1.mp4,krishnaraj,test,TODAY,TODAY,53b4781ffb0bcc1b477ef9b2f674b7d683700b0481d9082bd7c99dc8049cfd45,13,1666.35,usable
+amrita,39.today/krishnarajtoday_2.mp4,krishnaraj,test,TODAY,TODAY,f72704796fa70c7ddccfe11fbe1cebe50f64f23daa72fc5075582f08699eb5d0,15,1999.67,usable
+amrita,39.today/krishnarajtoday_3.mp4,krishnaraj,test,TODAY,TODAY,29bcbbb889f98af5576674f7f3e54f2e226338756f2e39f00ad54ab255a74c57,15,1999.67,usable
+amrita,39.today/manideeptoday-1.mp4,manideep,validation,TODAY,TODAY,b29021c4f9e80f1aa7e0f0321ed5c40463b9eac87127ad13c50be2afd6b69a28,9,1900.00,usable
+amrita,39.today/manideeptoday-2.mp4,manideep,validation,TODAY,TODAY,8ff517a5b959d1da2a727184906dea91c0e2ae633aaf0f9c1cbc56d86d4be416,10,2500.00,usable
+amrita,39.today/manideeptoday-3.mp4,manideep,validation,TODAY,TODAY,d5a501446f086a19265553240b231c75fdec1f39c34b0e2d25c0e35724f2b4f2,9,2500.00,usable
+amrita,4.cow/0403(3).mp4,camera-0403,train,BACKGROUND,BACKGROUND,e370acf4b5d7cb464e7019bc41e51b876696094c8c9fc60a41a5e35930b0e22f,20,2233.33,usable
+amrita,4.cow/0403(4).mp4,camera-0403,train,BACKGROUND,BACKGROUND,85189bb24c8b2d82b7022b564f7e53f886a7f60c626637ca13fc86ee0e33e9d1,21,2666.67,usable
+amrita,4.cow/0403(5).mp4,camera-0403,train,BACKGROUND,BACKGROUND,6e87b5f22193335153987c845d5d4fb945c6969aeb4815b8bdcd9733b677f5c1,24,2833.33,usable
+amrita,4.cow/Cow -1.mp4,space-dash,train,BACKGROUND,BACKGROUND,1d744d544a1b87b3dd9e2bab5336b5cf86202d92ccf5a60b80d6a1f026343c5d,17,2833.33,usable
+amrita,4.cow/NachikethCow1.mp4,nachiketh,train,BACKGROUND,BACKGROUND,15531f9155fd08c0f53546c4bfd638c712542f4c408f9cee732b0b27fc4d8bb5,40,3667.99,usable
+amrita,4.cow/NachikethCow2.mp4,nachiketh,train,BACKGROUND,BACKGROUND,b9e90c9a967fb41bbe1675b8594967e3b6be2610ca29f5e6e6735a1fe4def834,40,3567.91,usable
+amrita,4.cow/NachikethCow3.mp4,nachiketh,train,BACKGROUND,BACKGROUND,7e8e2393172de527d1d858645ddad230246aafe0712ac5d6783fcd8c1d0f1a1d,38,3401.21,usable
+amrita,40.tommorow/Tomorrow1.mov,mov,test,BACKGROUND,BACKGROUND,1149fdaf7bf7d3dc4f87fb54f76fd07f66cf68456aed5a0cb00482b15cb32913,12,1500.00,usable
+amrita,40.tommorow/Tomorrow2.mov,mov,test,BACKGROUND,BACKGROUND,cb511bad44fcebfd3234b2335724dba32613769e8223535f39e1221da7d5978d,8,1833.33,usable
+amrita,40.tommorow/Tomorrow3.mov,mov,test,BACKGROUND,BACKGROUND,e63df673361faccf7d14d623553bb160676116d053c34ee5724337796ae68c95,11,1833.33,usable
+amrita,40.tommorow/krishnarajtommorow_1.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,4886fe2af199e08f00d7555afc63a7f636ad4cf1eb6fd611640ae3b4c2d9363f,14,2167.65,usable
+amrita,40.tommorow/krishnarajtommorow_2.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,da0d652c2acaeac94f6d70a53547e2d9b1d7dc190bdcfbbec4ea9c08d4597fb7,20,2067.65,usable
+amrita,40.tommorow/krishnarajtommorow_3.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,b804723fba054a85344c14495532ac6c9ed80715ffa103ad01ab3bac84c999dd,17,2599.35,usable
+amrita,41.welcome/0403(122).mp4,camera-0403,train,BACKGROUND,WELCOME,47da72ce31ddb59e42e27c5e6c73f285c2f6eea7d1135ce2e6aef7d9073e1235,13,1900.00,usable
+amrita,41.welcome/0403(123).mp4,camera-0403,train,BACKGROUND,WELCOME,25370083593f1bd97236207f40fb0d3ac1a05cbf100bf85a7ca4e4657bdfbd00,19,2233.33,usable
+amrita,41.welcome/0403(124).mp4,camera-0403,train,BACKGROUND,WELCOME,8eba13341a5975174e4d5ab645d18cf59d3df235def2ce6800fa8df29d93c999,14,1900.00,usable
+amrita,41.welcome/WELCOME 1.mp4,uppercase,train,BACKGROUND,WELCOME,90c25bc5645adfe36d53dc9a4af0f381d0323de195111cc50582288838cd6d50,14,1832.68,usable
+amrita,41.welcome/WELCOME 2.mp4,uppercase,train,BACKGROUND,WELCOME,629aa9a1d5a0da6ef343adc847fa108b32a798ad363b9080342f07c75f4d4af5,13,1999.35,usable
+amrita,41.welcome/WELCOME 3.mp4,uppercase,train,BACKGROUND,WELCOME,8c4e49e275ab8c525435dc22fe604b7e29a94cc3e9cc9da43d56c24ae4066129,13,1932.37,usable
+amrita,41.welcome/Welcome -1.mp4,space-dash,train,BACKGROUND,WELCOME,ad7583d461c303179d28349b36bc049d21c9020eb514951cfd716ac58e0dbfee,13,2166.67,usable
+amrita,41.welcome/Welcome -2.mp4,space-dash,train,BACKGROUND,WELCOME,1162b436e41722b548554cc5d8b35047688f09f3e122a75f2b25290a314918b8,16,2833.33,usable
+amrita,41.welcome/Welcome1.mov,mov,test,BACKGROUND,WELCOME,05a706a1667778790b51f9941ea797ef9f3d95b42d1ce0983d2ed0fc80b2becd,18,2333.33,usable
+amrita,41.welcome/Welcome2.mov,mov,test,BACKGROUND,WELCOME,f16efac93e7adcc0844d03f4b94d4b6d570f23be536389e0ca14acee8f06cb68,17,2233.33,usable
+amrita,41.welcome/Welcome3.mov,mov,test,BACKGROUND,WELCOME,1d540fb472beebd5a3b3d686c053acbf86468e24f9fce614245cebb055139ea0,20,2066.67,usable
+amrita,41.welcome/krishnarajwelcome_1.mp4,krishnaraj,test,BACKGROUND,WELCOME,0939c0bed60f8327be4c1f75566997a28491fe39c6a80eefc971b45c063b70fb,13,1999.67,usable
+amrita,41.welcome/krishnarajwelcome_2.mp4,krishnaraj,test,BACKGROUND,WELCOME,718cfac944b31a8c0e9196ff7c983a509292dd66a7da83670f75f0186a71cd7f,15,2499.67,usable
+amrita,41.welcome/krishnarajwelcome_3.mp4,krishnaraj,test,BACKGROUND,WELCOME,af5c229068a10029abb87fb56b221d00bbaca5e0dff77033878a1727842e8046,14,2333.01,usable
+amrita,41.welcome/manideepwelcome-1.mp4,manideep,validation,BACKGROUND,WELCOME,011ad0b89a05ad94a0bf44b8311ae4aa52efa63771a2c4b384e35752c9fa2835,16,2500.00,usable
+amrita,41.welcome/manideepwelcome-2.mp4,manideep,validation,BACKGROUND,WELCOME,43d314c31637bc2f8d9146b747f6af4fc8b66fd18d742e85d78e69226f2d617c,17,2833.33,usable
+amrita,41.welcome/manideepwelcome-3.mp4,manideep,validation,BACKGROUND,WELCOME,ab0abd9026b3bb8aed206597713ae7f08c7e903cbc97d5a74235d86d8513c6ca,21,2933.33,usable
+amrita,42.work/Work1.mov,mov,test,BACKGROUND,BACKGROUND,20eadadf7d4d8081a1d76140481765f1f63e5b680cc25f3063a9254420e1bb1e,9,1400.00,usable
+amrita,42.work/Work2.mov,mov,test,BACKGROUND,BACKGROUND,087cbe9668b4a4e6ef492f37efd96c4e52d76f8bea67bce4b6e384f579919c48,8,1666.67,usable
+amrita,42.work/Work3.mov,mov,test,BACKGROUND,BACKGROUND,c08c8b1c2ab37e51a82add334539ecf53fe6ff4578a600c587d50ce2b721ff53,10,1666.67,usable
+amrita,42.work/krishnarajwork_1.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,b7f47393a1f9fe6a977f2d5e1d7e47813b7e61cd918fa14d7ec309982128f667,16,2400.96,usable
+amrita,42.work/krishnarajwork_2.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,86f29da20607a3b01911b944eb7891867a7297746b34290ea2503cb9b41d5bdb,18,2499.67,usable
+amrita,42.work/krishnarajwork_3.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,244c0fa3a028dfe45bfd76a3b7706a8185e7dcd36b51cc0a7a7185cedd13ecca,20,2266.34,usable
+amrita,43.yesterday/Yesterday1.mov,mov,test,BACKGROUND,BACKGROUND,65cba868dd8a2833f30fae95a5e0499cb104ab1be25dd1c7f2ff2f0f1ca15bb4,8,1333.33,usable
+amrita,43.yesterday/Yesterday2.mov,mov,test,BACKGROUND,BACKGROUND,df708e104f24db5c90a425205182d797df4901661c6dfababb7c1032665a318c,9,1500.00,usable
+amrita,43.yesterday/Yesterday3.mov,mov,test,BACKGROUND,BACKGROUND,fc5047f287bc477e7a092f53493ccc9a74c63568638e4df8d4fe18bcaca00c24,9,1900.00,usable
+amrita,43.yesterday/krishnarajyesterday_1.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,d13ed3ee2c7a5dde23d749b8f096efd5c1b41e2c1ad96f33dcbf55fddbb05219,20,2099.35,usable
+amrita,43.yesterday/krishnarajyesterday_2.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,c37086e98cdb298bfece48d505699e18ede29e2ec8fe22fb8d593dede07c57a1,22,3166.34,usable
+amrita,43.yesterday/krishnarajyesterday_3.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,ed3bd1dd784ac8ac0a1e661c4d6f8dd3e2a58985d5d7b626224cdd26883fa7d4,18,2432.68,usable
+amrita,44.teeth/KrishnarajTeeth1.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,bedab56615850aee0ae173ecad1a785535421c756aa83b3468302f7db2723bcb,18,2400.00,usable
+amrita,44.teeth/KrishnarajTeeth2.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,af9bee7ac629136c442c4fac37fc6632c783d4a6c0a2b806153adcf183d61e5e,21,2666.67,usable
+amrita,44.teeth/KrishnarajTeeth3.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,76de2cbd16c3ee237c1415e48da6248638afba59fdaf6687610a516207b78d37,22,2508.22,usable
+amrita,44.teeth/Teeth1.mov,mov,test,BACKGROUND,BACKGROUND,0e895350ccfb42fb324c6059af1b0260f1ef92d898cdb45c4c319bc821ee0088,13,1500.00,usable
+amrita,44.teeth/Teeth2.mov,mov,test,BACKGROUND,BACKGROUND,3415d0a61317688866562bde5d24d5fb690d058e722ecd34dd5304d93bb1c95a,15,2166.67,usable
+amrita,44.teeth/Teeth3.mov,mov,test,BACKGROUND,BACKGROUND,1101d438e09c83605dc4d5a1e5a6c9803a753df4a354290c768f6a54ee56dea7,13,2333.33,usable
+amrita,45.hand/Hand1.mov,mov,test,BACKGROUND,BACKGROUND,f0dac0b89f408ca549763e1282062e9a5927b4fc59c175afc513a4e4e4d22565,13,1166.67,usable
+amrita,45.hand/Hand2.mov,mov,test,BACKGROUND,BACKGROUND,7783172f6fe29827c36cdd2054ff33b9264667a26193f8fbcbe174cc7ed5719c,12,1733.33,usable
+amrita,45.hand/Hand3.mov,mov,test,BACKGROUND,BACKGROUND,ab5b16482cf4f9062f2149476ea13b9f6af34fd724e6d7d43b41085ccc14509b,14,1500.00,usable
+amrita,45.hand/krishnarajhand3.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,59b8bb46d70285fe2facfbc09de4f1927f0f2bdc541f65de91d4b63838124df2,16,2334.31,usable
+amrita,45.hand/krishnarajhand_1.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,2ecb475a7b5a665f1698b149a7b4e1d8a87dd26dd5b5aed274e8f556ad2dac5b,18,2166.03,usable
+amrita,45.hand/krishnarajhand_2.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,6d96b4f907aa796a2f380067dfdd3b5afb44c0d6e0ac62dca1e24cc998602025,15,2166.03,usable
+amrita,46.write/KrishnarajWrite1.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,2895f07a54fb6c66f87b8095ccbe143a0c8f2ecf36d9944e151b280c6c7a297c,20,2566.67,usable
+amrita,46.write/KrishnarajWrite2.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,2366e008f47479a8a604e0976ec1327b62aba2520a5970e854229d5b82eec5cd,19,2500.00,usable
+amrita,46.write/Write1.mov,mov,test,BACKGROUND,BACKGROUND,f49a2a4b983983de79f7f9f1624ff9483e85059d5036c0c71f85c02fa5b1bc91,13,1233.33,usable
+amrita,46.write/Write2.mov,mov,test,BACKGROUND,BACKGROUND,876b260f796ce7c4dbd9598c157d7f0295d43e40681c001967a4120670318d41,12,1566.67,usable
+amrita,46.write/Write3.mov,mov,test,BACKGROUND,BACKGROUND,2ada62318033ad00b30e26bc6f03aaccaef83b05f6956291f90d56df9a43e13a,10,2000.00,usable
+amrita,48.ring/KrishnarajRing1.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,3d5cf75cadf4283cf987eb174c9baeec985d5f78fa71929e5a5f16219a13ca1f,22,2921.18,usable
+amrita,48.ring/KrishnarajRing2.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,9c2455e60fe2de6554e8eb657af0fc13de143ea41df2277566bbc3e471deef46,24,2755.27,usable
+amrita,48.ring/KrishnarajRing3.mp4,krishnaraj,test,BACKGROUND,BACKGROUND,befe6ef396d4005ac457a5f99a80b7843291e1501dc9d78c182a13faec130057,22,2430.09,usable
+amrita,48.ring/Ring1.mov,mov,test,BACKGROUND,BACKGROUND,a8bd5bc62f52d9e68cedfabd005cbbc6eb4deddb37715825c2954aed901fbc13,15,1733.33,usable
+amrita,48.ring/Ring2.mov,mov,test,BACKGROUND,BACKGROUND,ca4ecd62a551e89306c24623de7a352371bcdc3f1d286cff18d77f570608e1ae,14,1833.33,usable
+amrita,48.ring/Ring3.mov,mov,test,BACKGROUND,BACKGROUND,4c46a5236c14155ea234ebac26055e66e1c73fb91b85f3cc8ff8265a637efc55,15,2333.33,usable
+amrita,5.dog/0403(6).mp4,camera-0403,train,BACKGROUND,BACKGROUND,e2ad242649194113911ec5577c882174c07a5926a08aaacd70c5d448626595ca,15,1900.00,usable
+amrita,5.dog/0403(7).mp4,camera-0403,train,BACKGROUND,BACKGROUND,dcaa6b85dcdd78a4a6c699a6f6d2d8849468cdd98397c529810e93d23829a2b0,20,2500.00,usable
+amrita,5.dog/0403(8).mp4,camera-0403,train,BACKGROUND,BACKGROUND,b68fd809921a3ada10b077040c555ced896d700728215c7945c6fbd77390daf2,22,2566.67,usable
+amrita,5.dog/NachikethDog1.mov,nachiketh,train,BACKGROUND,BACKGROUND,2faf350477b80725a205f55ee93646c04df7e2a3fb67b12605d76ce7ada5c2ed,14,4000.00,usable
+amrita,5.dog/NachikethDog2.mp4,nachiketh,train,BACKGROUND,BACKGROUND,8e7aabde73db00e38b5b96b643e56df8e1772aed7a356777a149323ba04956dd,64,5401.94,usable
+amrita,5.dog/NachikethDog3.mov,nachiketh,train,BACKGROUND,BACKGROUND,405db1a8e4e5bd115dff38466787a9037624944a1b7bf03ba40d5544a3f682f5,12,3433.33,usable
+amrita,6.fish/0403(10).mp4,camera-0403,train,BACKGROUND,BACKGROUND,f6952b95d09f109a99ce5bdeef80769fff27422050850b5f1524bf749f35c37d,25,3266.67,usable
+amrita,6.fish/0403(11).mp4,camera-0403,train,BACKGROUND,BACKGROUND,8b85e6710b346053369524f485ffa63a7c8ede42d3847d65d07c5b131ad3aa31,28,3766.67,usable
+amrita,6.fish/0403(9).mp4,camera-0403,train,BACKGROUND,BACKGROUND,595ca7394aeb0fb0b3a1ed6b77149c045fbb0d628d2f5ee1b12f60f9ff8effa1,23,2833.33,usable
+amrita,6.fish/Fish -1.mp4,space-dash,train,BACKGROUND,BACKGROUND,9b94491520a0badf58d4a8d03033a68f0c44322642756950713aa7fe4b62a5cf,34,3766.67,usable
+amrita,6.fish/Fish -2.mp4,space-dash,train,BACKGROUND,BACKGROUND,9adcb847d2f2d0bf502df3b880a918d7c482e2259db6729abdd22f456251751b,25,3166.67,usable
+amrita,6.fish/Fish -3.mp4,space-dash,train,BACKGROUND,BACKGROUND,749fd064293a8ad5e9b3cdc9b4b72d734b6151b2b6a3a5ff010d31ee7937de5a,26,3266.67,usable
+amrita,6.fish/NachikethFish1.mp4,nachiketh,train,BACKGROUND,BACKGROUND,d6683ea0b76757efd85e1b3f939d2c1bba75e95333e75dd31c99733b23432934,34,2834.26,usable
+amrita,6.fish/NachikethFish2.mp4,nachiketh,train,BACKGROUND,BACKGROUND,40a4b929654b8962983c3d1cd21fcb2b013e02b8f94fa674e895fcbce5c3aacf,32,2567.50,usable
+amrita,6.fish/NachikethFish3.mp4,nachiketh,train,BACKGROUND,BACKGROUND,eec4fb0b85c1045b51c0f15d60f8776bbbd80e6c7a6924709778cd8ac8e00292,31,2734.32,usable
+amrita,9.hello/0403(18).mp4,camera-0403,train,HELLO,HELLO,8b376001d36ccf6dc0368643bace71f173533f1f3ec38f37785fad9a90cf038f,13,2333.33,usable
+amrita,9.hello/0403(19).mp4,camera-0403,train,HELLO,HELLO,86b961092ce89737b967e0a525ad3afdaa59fd683c2f76df3dfb42742efc6e29,12,2000.00,usable
+amrita,9.hello/0403(20).mp4,camera-0403,train,HELLO,HELLO,ced111f1787a955906c71a8f1b5b8c69ed9ae58de7bfcd691339acf4874d53ce,14,1900.00,usable
+amrita,9.hello/Hello -1.mp4,space-dash,train,HELLO,HELLO,05eccfec3a3ba787cf4f24d57d19033fe2a343d8510a8281f3acf56d48df52b7,17,3166.67,usable
+amrita,9.hello/Hello -2.mp4,space-dash,train,HELLO,HELLO,886c56ff783b878f481527de5c060ba61d63cc151633f1d29b6772e0f8d4fc72,19,2833.33,usable
+amrita,9.hello/Hello -3.mp4,space-dash,train,HELLO,HELLO,56cf8f9b47353889ac193912ec0c526054c086265b0b4fe111d59a20fc84d04e,16,3000.00,usable
+amrita,9.hello/NachikethHello1.mp4,nachiketh,train,HELLO,HELLO,0f05ec875c1ab0ff9be81bab8bafbd9ea311554db19bf6ecd9a36b823a1c7c3d,40,3234.47,usable
+amrita,9.hello/NachikethHello2.mp4,nachiketh,train,HELLO,HELLO,b4258fd2b992f09d59c7422a7a57b195b58a97c6a12506c3cd9ed707921e6189,41,3334.54,usable
+amrita,9.hello/Nachikethhello3.mp4,nachiketh,train,HELLO,HELLO,c37429b929cff5358f41fd583caad0b15c2fdfc964c172c2dbddec6e6865a7af,44,3567.51,usable
+amrita,9.hello/krishnarajhello.mp4,krishnaraj,test,HELLO,HELLO,408af962388a2327b984ecded19d2067154ec87e184208d18fb2a9de4a039db6,26,2499.35,usable
+amrita,9.hello/krishnarajhello_1.mp4,krishnaraj,test,HELLO,HELLO,5d826da3e0b033d607ff6d0a1474ba91e7287ff33be0a1281cf046b0bda43a22,28,2900.97,usable
+amrita,9.hello/krishnarajhello_2.mp4,krishnaraj,test,HELLO,HELLO,cf87d864ba1cc099141a4f3d10a577041af5558d8afde7dbf1ee5f8a3002954f,35,2832.67,usable
+amrita,9.hello/manideephello-1.mp4,manideep,validation,HELLO,HELLO,badd2d3640c2ade4076f72bfbc44b3fe2498694c67476a3d73484e66db84a062,35,2833.33,usable
+amrita,9.hello/manideephello-2.mp4,manideep,validation,HELLO,HELLO,f14d2fbc676bdc5cc19b46548df82501522497a40fb542a5e3355ba8d2789cef,22,1733.33,usable
+amrita,9.hello/manideephello-3.mp4,manideep,validation,HELLO,HELLO,c234cc0fdf7e0388c2da895ec234f280aba132dcca3d4c8c756d7bb0a785ef24,20,1566.67,usable
+include,Greetings_1of2/48. Hello/MVI_0030.MOV,greetings-roll-low,train,HELLO,HELLO,1dae0bc5d76aa58e67e002949dbf16507c6bd24643602d525ba738e0356d5fbe,36,2920.00,usable
+include,Greetings_1of2/48. Hello/MVI_0032.MOV,greetings-roll-low,train,HELLO,HELLO,d0dfd200a95b0094583a7e7eefbd2f228445b82d987f00ae35d85b51b0ec9e61,30,2400.00,usable
+include,Greetings_1of2/48. Hello/MVI_0037.MOV,greetings-roll-low,train,HELLO,HELLO,4d7a45162aea94748f6e34f56a389ff90aa21702480a498f534dfaa63f07d61c,24,1920.00,usable
+include,Greetings_1of2/48. Hello/MVI_0039.MOV,greetings-roll-low,train,HELLO,HELLO,6e2e022882d9e1eecc11b1e8a33370488b12eb7226409cc895e7a92ec8888f3f,22,2000.00,usable
+include,Greetings_1of2/48. Hello/MVI_0089.MOV,greetings-roll-low,train,HELLO,HELLO,27dcdf7c417145543126209022411f5f59c7853d4dcbdaf1ab5abdcc06891e88,33,2680.00,usable
+include,Greetings_1of2/48. Hello/MVI_0091.MOV,greetings-roll-low,train,HELLO,HELLO,e140e849675e28b04f03e73d2d3d871d7419a14ce2cef752945b66a1e82defde,19,3160.00,usable
+include,Greetings_1of2/48. Hello/MVI_9916.MOV,greetings-roll-99,validation,HELLO,HELLO,434250c48c90e4c98553ba21a4c7090b66bfc0c3bca470f3f554b66e4892af79,24,1920.00,usable
+include,Greetings_1of2/48. Hello/MVI_9917.MOV,greetings-roll-99,validation,HELLO,HELLO,61a50323776fe04f732aba8668a1ea8fac09c17d387af26c78a94412f003e7ff,24,1920.00,usable
+include,Greetings_1of2/48. Hello/MVI_9954.MOV,greetings-roll-99,validation,HELLO,HELLO,a3a8ea102bf8964f3a0207a4c477c802a3f17391f3ca80aa1d9affa18c2b9ad2,33,2680.00,usable
+include,Greetings_1of2/48. Hello/MVI_9956.MOV,greetings-roll-99,validation,HELLO,HELLO,3805bf30af0f2a413b5196f3063cc0d7411c2700e71e31447e8a693b95106b6c,37,3000.00,usable
+include,Greetings_1of2/48. Hello/MVI_9957.MOV,greetings-roll-99,validation,HELLO,HELLO,7c44de64b64a01761b4885e1c83f5e6455ce5ef152e3f59ab1102e832fc906d0,38,3080.00,usable
+include,Greetings_1of2/49. How are you/MVI_0034.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,ea7fe9658f3db5f91a199862ba00fd27fb9583ac8d6ed4c9dfbcc12487b5e129,39,3600.00,usable
+include,Greetings_1of2/49. How are you/MVI_0035.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,a782911a560d86ccbc1e21337a5e54705520154e6ca5fdd31a17f87ec893eb5a,41,3760.00,usable
+include,Greetings_1of2/49. How are you/MVI_0036.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,0ff139be7f08f3e8becfd2f9f8e56739c1533a782d7615649b95e6054bd85f90,40,3760.00,usable
+include,Greetings_1of2/49. How are you/MVI_0040.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,0bfb6efae8e58fd23978c5f3032de7c86326fb70f2cd2fdc6a370f3c0af5dd3d,25,2320.00,usable
+include,Greetings_1of2/49. How are you/MVI_0041.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,c5ac01f77413bc18c8c88b6f21ac50bceae33561facba05d35650a7a73f5e8b7,29,2760.00,usable
+include,Greetings_1of2/49. How are you/MVI_0042.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,24c194902492eacf9ff9297c54753281d80a58d053eac1ea648e8143918e7d83,28,2600.00,usable
+include,Greetings_1of2/49. How are you/MVI_0092.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,403a9dc67a3f1a431cdffce7bb3b3dda96ba81794f0195bc4923ee7ac5e79caa,29,3240.00,usable
+include,Greetings_1of2/49. How are you/MVI_0093.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,bcbcb60a9c311d3ac5ae225109ecb1a6dce8756a02bbfaa0ac4036b7bc99c8a1,31,3920.00,usable
+include,Greetings_1of2/49. How are you/MVI_9918.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,42860e90bcab5d70e36dab8a7b324a24e29bd9ec1c0f98f6a42a0c12f3dad2ef,28,2680.00,usable
+include,Greetings_1of2/49. How are you/MVI_9919.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,f81d8e686e4200f222cc646011889e97eac65da7f855268b2dfad9354894175a,29,2760.00,usable
+include,Greetings_1of2/49. How are you/MVI_9920.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,df8ea1dbad65cb9c7fabec6ba512bcaa2efeb37266f6b9f093c8eff9c36eb751,31,2760.00,usable
+include,Greetings_1of2/49. How are you/MVI_9921.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,cbbb2505af41d427640161cc84d50e2d2aedb081a89d198d94c3eda636fb5a2f,27,2480.00,usable
+include,Greetings_1of2/49. How are you/MVI_9961.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,31bbf4938e3cca6f2d99155c2fbf8e3f47a37df314a9d0f493dd5d7441b67700,39,3600.00,usable
+include,Greetings_1of2/49. How are you/MVI_9962.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,5e90d5718a68e8943efe0fd48252392b69505a102107949ababe46cb7f6ab429,42,3680.00,usable
+include,Greetings_1of2/49. How are you/MVI_9985.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,b8aff1cffacad956f4614aaa8578f040e009af8d74d78820ca634cc520dd138f,29,2600.00,usable
+include,Greetings_1of2/49. How are you/MVI_9986.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,77c07ce4990b3de292e864ef0c2e6d37fef00575192a29fd0daf5add4e25def6,28,2600.00,usable
+include,Greetings_1of2/49. How are you/MVI_9987.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,8aaf4d2b1467ba81223ce35f880e4c6bc554bda556598e392a5f8c61572eb656,30,2680.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_0044.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,07bb1994607309a6f1d2b555eaf52bde94df0712bd76b2509c454aed38268793,41,3320.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_0045.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,2d408fae109f75df5daff1bc5ca48a22dd8cf270d77486ad170d60563785a7fa,43,3520.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_0047.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,fe16322b28617ba1080f31ab40eeadb19a6487ed6e36e836a059ce6eb6af7561,29,2320.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_0098.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,9c22fb2be4fb378c9b2fcfab154cdf3cc96bdba06cfcad9118249d69d34be50b,12,2600.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_0099.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,9cd42c2723c21302802b3c87a71e6e050ed86fc4cb03b9db166a2ef832a401b4,13,2600.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_9932.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,39360778b21769342c1edd2209d34be69410baaf158feea76b32b6871d0346db,27,2160.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_9933.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,24e7befc414aa7af04b22994be9fe88264234c323e56bd28bde3a12fa7878e27,26,2080.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_9934.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,1ba40edc9dcc3c38635e6ae4ca52731431f4ebbce8263c702e9823d6052e2910,27,2160.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_9968.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,621e8f66effb08233a81a2bcfc8271a49dca1b056adc29f08f96223c75b35d97,34,2760.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_9970.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,1a5af6c9fd11e8eef8906cff7beca8a46df88fc53efe4e274c80eeeb6b66b8a1,40,3240.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_9971.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,7de324af4448dd28d08e7e58e8b223166674b29a47dc779bc98c2ac57b5108c2,36,2920.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_9991.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,7a074548b95a2fcf49efb672aedd9881a9dfd1e9494506346a9ee72c116d39c0,28,2240.00,usable
+include,Greetings_1of2/51. Good Morning/MVI_9992.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,f6e46541836cbadd0d500a73a9bc3b128b3d433ac83da3eb4fd896643c9c9833,28,2240.00,usable
+include,Greetings_2of2/53. Good evening/MVI_0052.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,216ed92b576af3a57b27f7c585fa74b5d3746638136c05a95fc01d3f249ecdf7,26,2080.00,usable
+include,Greetings_2of2/53. Good evening/MVI_0053.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,090d45878c6fba859dc85ed8b9154b99dc4944bc398e466b94867ca70ae78271,31,2480.00,usable
+include,Greetings_2of2/53. Good evening/MVI_0054.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,d785b774127a2c12dd1d8fec66f33328c1ec0f087b8104ba3772ae289e615655,29,2480.00,usable
+include,Greetings_2of2/53. Good evening/MVI_0055.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,3512a9d15a9a6cb9d4c5c736c9fc14b07b0005073570769b4a051bfc495c9854,41,3320.00,usable
+include,Greetings_2of2/53. Good evening/MVI_005_4 (3).MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,20a3dded2f6f80fa4aefa304640c01cea8f5d080a2d5a95b7dd54c048503cc14,46,3760.00,usable
+include,Greetings_2of2/53. Good evening/MVI_0105.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,65897b03c5ba639e82acad031ed210f6ee0d6c4dd8c4fa0e9587edba16865bdb,24,2760.00,usable
+include,Greetings_2of2/53. Good evening/MVI_0106.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,9e6b2e208e4575aac38f02b755499c9907d5aa348a5ea96912dea7fd01a4ae68,20,2920.00,usable
+include,Greetings_2of2/53. Good evening/MVI_0107.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,f57e816aed8a4d938e24c25cf5560a226543e1723046bf03071fe4a7dc2a1e40,20,2920.00,usable
+include,Greetings_2of2/53. Good evening/MVI_9940.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,0a2df8be21e639cd3581a5790e15ebf62b883cb45d9d06fc4429b12e5a0269b4,25,2240.00,usable
+include,Greetings_2of2/53. Good evening/MVI_9977.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,760f6bb91712f2e1e41efb81be785ccaa24c3fa00c80b79eff5d9570b4dcb0f2,40,3240.00,usable
+include,Greetings_2of2/53. Good evening/MVI_9978.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,298a4dc5c85879e61493b99d58f03374a277cb06a74617e977eca1df5fc7db6e,38,3080.00,usable
+include,Greetings_2of2/53. Good evening/MVI_9979.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,518b090fdaa3c96451714b8ffe720a3528d6d588b58fa22aa5269ddc7300e02a,36,2920.00,usable
+include,Greetings_2of2/53. Good evening/MVI_9998.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,e56ee02b6a48afeaac670fca3d1e16bff1173bf58439fef759b70f89d09e9bb9,26,2080.00,usable
+include,Greetings_2of2/54. Good night/MVI_0003.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,719ff0f6ac61dc41bd186df9c064b55a606c065a39d1b84a49a4fe5ba770a3e4,28,2320.00,usable
+include,Greetings_2of2/54. Good night/MVI_0055.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,bc6f108742128bf9efd76eb4157f030989abb7a0e722b95933b32bcd93342c0a,27,2160.00,usable
+include,Greetings_2of2/54. Good night/MVI_0056.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,a27c0bd84df1aef1b2240802870913cf4c97e2d0050674a75c43837281eda47e,30,2400.00,usable
+include,Greetings_2of2/54. Good night/MVI_0058.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,fb0175b6aad6be12ee3796f30114befca2f79b3d42789d21746fea89417eb9a5,44,3600.00,usable
+include,Greetings_2of2/54. Good night/MVI_0059.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,7615f9eb7f485efeae6f739a604de5a18769e1c402de077efcaf176b1afce702,45,3680.00,usable
+include,Greetings_2of2/54. Good night/MVI_005_6.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,8f58a85650c24f4ad6f5847f580b486de2311465d12e5e7a8ec5a5b0271dd442,40,3240.00,usable
+include,Greetings_2of2/54. Good night/MVI_0108.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,f39882345de2b8d76c42285b07989471c053959d8f98dacbbacde8641bb87d6f,17,2840.00,usable
+include,Greetings_2of2/54. Good night/MVI_0110.MOV,greetings-roll-low,train,BACKGROUND,BACKGROUND,c1ccf8639347f2b861ca16b6a31382fa3c73516f79044fe6cfd1d9dd9ab1cf35,9,3000.00,usable
+include,Greetings_2of2/54. Good night/MVI_9946.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,77b856940219e610ca4d2d3782e1d6c4350dffa825fc2ecdd10b53b4e53ca066,27,2160.00,usable
+include,Greetings_2of2/54. Good night/MVI_9947.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,73297ffe98a1adcfd990ed5d903bfba7be6d5691aefde3368358a0a1f550fde8,29,2320.00,usable
+include,Greetings_2of2/54. Good night/MVI_9980.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,ba3262c04f2a490e74257db8241c29d4a15d6ba475f10f35610791607c372b6c,41,3320.00,usable
+include,Greetings_2of2/54. Good night/MVI_9981.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,3e428806a10beec438bede31265546f01a8788315a5d2d44a0224d9557fa2a95,32,2600.00,usable
+include,Greetings_2of2/54. Good night/MVI_9982.MOV,greetings-roll-99,validation,BACKGROUND,BACKGROUND,cd2b9ec25474e9c5d35b86a8f91b58e371def1d49fbf3802aaf1ae2e77cf8f5d,41,3320.00,usable
+include,Greetings_2of2/55. Thank you/MVI_0007.MOV,greetings-roll-low,train,THANKS,THANKS,47eb5fb78575d04f5d48e6b3cb18e23d8a00653ae5348bcfe1035f792e956364,23,2160.00,usable
+include,Greetings_2of2/55. Thank you/MVI_0008.MOV,greetings-roll-low,train,THANKS,THANKS,f4e99f35acedebc09468004bc28c7ef9fd5c8a1fe0f8ea045abfb190e9e1d3fd,25,2240.00,usable
+include,Greetings_2of2/55. Thank you/MVI_0060_.MOV,greetings-roll-low,train,THANKS,THANKS,b496d8e7bdc4ad028dbe13dae6e698f4f978809e147e819a3dcc2681ab20917c,33,3160.00,usable
+include,Greetings_2of2/55. Thank you/MVI_0063.MOV,greetings-roll-low,train,THANKS,THANKS,b25cc1c196f795955b82501d4559c8b4ce4b40aac261ab14f2ceb0c91223869f,38,3400.00,usable
+include,Greetings_2of2/55. Thank you/MVI_0112.MOV,greetings-roll-low,train,THANKS,THANKS,1bb3f9eaba2de30883c357583c70286cb66995d9348c2d1bd71966c6a03d2610,11,2920.00,usable
+include,Greetings_2of2/55. Thank you/MVI_0113.MOV,greetings-roll-low,train,THANKS,THANKS,4eb9c5dcb47817c5487aa3c3c1b2a128e907f46bc539d53f9f8045e33f25fb99,25,3080.00,usable
+include,Greetings_2of2/55. Thank you/MVI_9948.MOV,greetings-roll-99,validation,THANKS,THANKS,916bacee008b83b3ea910a08478ce199045c438a1e05e76cb2188d9e38dcc50f,20,2080.00,usable
+include,Greetings_2of2/55. Thank you/MVI_9949.MOV,greetings-roll-99,validation,THANKS,THANKS,0f5f74e86e149b1d50475d28c9ab9c2f6c17f83d1a8a67b1d6976619a80527be,22,2240.00,usable
+include,Greetings_2of2/55. Thank you/MVI_9951.MOV,greetings-roll-99,validation,THANKS,THANKS,3d35c49642da05063dc366475c097d8c36723a519568b446e5dcd7c7690ae327,20,2080.00,usable
+include,Greetings_2of2/55. Thank you/MVI_9984.MOV,greetings-roll-99,validation,THANKS,THANKS,9a03246a951802e7a34fe19d096bdd5838884dd775dd11eb83d61546bdb9c1b2,24,2400.00,usable
+include,Greetings_2of2/55. Thank you/MVI_9986.MOV,greetings-roll-99,validation,THANKS,THANKS,1846a2b304d110c3d12cd5e05da16637a9c36d0f83e8d781c3a1adee58b7787c,20,2160.00,usable
+include,Days_and_Time_1of3/66. Sunday/MVI_4586.MOV,days-roll-4xxx,train,BACKGROUND,BACKGROUND,007a66be67c1ff46be9f275357f57bda9986d32a7fb04fed14b91eda1156e347,17,2760.00,usable
+include,Days_and_Time_1of3/66. Sunday/MVI_4588.MOV,days-roll-4xxx,train,BACKGROUND,BACKGROUND,a438409f1f6980957ccee94373baa7d51dc2c6dbd2f7347b3a0c9d7b1f3676c7,15,2680.00,usable
+include,Days_and_Time_1of3/66. Sunday/MVI_4589.MOV,days-roll-4xxx,train,BACKGROUND,BACKGROUND,8c21c2b237dfc23f962b700b6271580a2dd972322f7eb0b5629f206aed971352,11,2320.00,usable
+include,Days_and_Time_1of3/66. Sunday/MVI_4590.MOV,days-roll-4xxx,train,BACKGROUND,BACKGROUND,b04e2ddfa9fd7e9f9be43b9c6d73651826abf8c79e310d6e9f3bef92ef77f40c,8,2240.00,usable
+include,Days_and_Time_1of3/66. Sunday/MVI_5006.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,1516419afe522dd557db7408dc1e167ee24bafc64c168a69fe882cc099eb27f7,0,1920.00,insufficient
+include,Days_and_Time_1of3/66. Sunday/MVI_5008.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,46dc12bb004cfec2f3f8978a5399bf15cebc37a1cbda0e9ecdb6aa61995c84d2,1,1840.00,insufficient
+include,Days_and_Time_1of3/66. Sunday/MVI_5442.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,262b9c57353fe62a828570f0feb97a57b57f6ac735213788c1eb6ad31ce0f6d9,25,2000.00,usable
+include,Days_and_Time_1of3/66. Sunday/MVI_5445.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,415ff438921d51a88dd1c07b52317a739242b4d819c2a63008e116b244617efa,28,2240.00,usable
+include,Days_and_Time_1of3/66. Sunday/MVI_9139.MP4,days-roll-9xxx,validation,BACKGROUND,BACKGROUND,cd9597f7da4f608585fbdf7d5f876447cb7c658d7c0e0e09dc73cd673b1a9705,38,3080.00,usable
+include,Days_and_Time_1of3/66. Sunday/MVI_9140.MP4,days-roll-9xxx,validation,BACKGROUND,BACKGROUND,a34ab47e0b22d73e0af91a0fe6d9376e49a3c919e9234686616f7a923118d3f5,36,2920.00,usable
+include,Days_and_Time_1of3/73. Today/MVI_4615.MOV,days-roll-4xxx,train,TODAY,TODAY,00d418064ed24cd50a023153f2519a9bc123fa2ccc4714ce5a5c62a9a242f3d2,17,2400.00,usable
+include,Days_and_Time_1of3/73. Today/MVI_4616.MOV,days-roll-4xxx,train,TODAY,TODAY,4d21431e32446b5293e5af06cd33dcedc421e2515b7433c0930bdaf9097b0349,25,2080.00,usable
+include,Days_and_Time_1of3/73. Today/MVI_4618.MOV,days-roll-4xxx,train,TODAY,TODAY,c2c25805540ab36359da22ed63264868b63e988381767b5ae8ae938d8a84794d,13,1760.00,usable
+include,Days_and_Time_1of3/73. Today/MVI_5031.MOV,days-roll-5xxx,train,TODAY,TODAY,e3965785e2fef993cc9ac0044f0a6de533b62bd7c011ac79f918c4fef19be4eb,2,1840.00,insufficient
+include,Days_and_Time_1of3/73. Today/MVI_5032.MOV,days-roll-5xxx,train,TODAY,TODAY,1abd8aaa0f11e51e5c444effb0102bf0650a03672a430a7f5bf568ca21151df1,3,1600.00,insufficient
+include,Days_and_Time_1of3/73. Today/MVI_5033.MOV,days-roll-5xxx,train,TODAY,TODAY,30242a5064d0244610a828a686559842f34018f7181ae84bb706b78050a3e036,0,1760.00,insufficient
+include,Days_and_Time_1of3/73. Today/MVI_5470.MOV,days-roll-5xxx,train,TODAY,TODAY,fdf590ab4e4f02452e723e0bfcd67918a245a7a30550be8975c10845af185c8b,21,1680.00,usable
+include,Days_and_Time_1of3/73. Today/MVI_5471.MOV,days-roll-5xxx,train,TODAY,TODAY,13835ccb564981996d303d901cd0f0dd0f25336eb12545bc4b3cdaf2941ad850,23,1840.00,usable
+include,Days_and_Time_1of3/73. Today/MVI_9162.MP4,days-roll-9xxx,validation,TODAY,TODAY,362c3a9978c8b757b0ef0e41e23225b1e502e5f02c2af16fd73e040053bb0986,29,2320.00,usable
+include,Days_and_Time_2of3/74. Tomorrow/MVI_4619.MOV,days-roll-4xxx,train,BACKGROUND,BACKGROUND,e1f153502d4ef2410f37f4fa90fffc81682432c5b943ecc15b5fee6fd6a76fed,17,2080.00,usable
+include,Days_and_Time_2of3/74. Tomorrow/MVI_4620.MOV,days-roll-4xxx,train,BACKGROUND,BACKGROUND,d2d0ef9694491e29363f1edee6e71e77613ec65564a415159465878d09f49b4f,19,2160.00,usable
+include,Days_and_Time_2of3/74. Tomorrow/MVI_4621.MOV,days-roll-4xxx,train,BACKGROUND,BACKGROUND,e126b09f13d2eea1972acaec896f627b3950f82e3926ffc55dba2e389e4c3649,17,1920.00,usable
+include,Days_and_Time_2of3/74. Tomorrow/MVI_5034.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,9c6595e536b1919c33f079674ab6b0a2d882bdc27b0f0c2ecb735ebaf5c6a60b,0,1480.00,insufficient
+include,Days_and_Time_2of3/74. Tomorrow/MVI_5475.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,50465e50fd2c75f8650fc04814d7f9e82b5158989eb21af34287b8564b3d9e68,20,1600.00,usable
+include,Days_and_Time_2of3/74. Tomorrow/MVI_5476.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,e8c56410888d98a5bcaba38db0d5b67a7a3d650ca7c93d7abbf1dffeae365c83,22,1760.00,usable
+include,Days_and_Time_2of3/74. Tomorrow/MVI_5477.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,d9e339d6c26130c97cda4c9987ceab562976dd0b1c04be2fca75682c268394f3,20,1600.00,usable
+include,Days_and_Time_2of3/74. Tomorrow/MVI_9163.MP4,days-roll-9xxx,validation,BACKGROUND,BACKGROUND,24e40dd778f3dc140b4bb089a7b958b83b9228d24c9ec1b1cabbb4ac59f15fe3,48,3920.00,usable
+include,Days_and_Time_2of3/74. Tomorrow/MVI_9164.MP4,days-roll-9xxx,validation,BACKGROUND,BACKGROUND,61c240177b4b1b3308d6a10a27ae3ac8318c098236ffee9af4b2618d8e1c8c94,30,2400.00,usable
+include,Days_and_Time_2of3/74. Tomorrow/MVI_9165.MP4,days-roll-9xxx,validation,BACKGROUND,BACKGROUND,a9bce10613acbd257c0a2b603bbc34fe1861d61aa6763e09d056e67b421c79f9,39,3160.00,usable
+include,Days_and_Time_3of3/82. Morning/MVI_4653.MOV,days-roll-4xxx,train,BACKGROUND,BACKGROUND,15820ab0d61abdae62cb8b283a9926752d4593985b4f1b4a9968b6337f3be08d,21,2080.00,usable
+include,Days_and_Time_3of3/82. Morning/MVI_4654.MOV,days-roll-4xxx,train,BACKGROUND,BACKGROUND,f5215872e3f79c0177f8171d103fb46b01afd8c1eb6f98db7284c60fe42c12e1,17,1760.00,usable
+include,Days_and_Time_3of3/82. Morning/MVI_5060.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,5fbe9693c5d9499f679bb790e9d3b678be72f990a6410d9973f44e7fee9322b9,8,1680.00,usable
+include,Days_and_Time_3of3/82. Morning/MVI_5061.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,fce1b4fb4a61f761367dea7786ed35bcec9a04389fd3cac42436ac16933b870d,9,1680.00,usable
+include,Days_and_Time_3of3/82. Morning/MVI_5062.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,33c74fe4fb6a490ec30b2711d5a9f5d52a981c0c004bc3876af5740ab545f7a3,7,1680.00,usable
+include,Days_and_Time_3of3/82. Morning/MVI_5507.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,d66f639dac482b41473f8840ab970c640f83127210ad3a2cb3d92b07de14fa93,19,1480.00,usable
+include,Days_and_Time_3of3/82. Morning/MVI_5508.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,0af660cb55f35f2dc531fe8f43e26ce8d4b7da28cf1b7955b50109a62e1e1329,20,1600.00,usable
+include,Days_and_Time_3of3/82. Morning/MVI_5509.MOV,days-roll-5xxx,train,BACKGROUND,BACKGROUND,d52f37479b46fe5bdb54357c744225616a450ef83a2adc93944c785f5423b625,19,1480.00,usable
+include,Days_and_Time_3of3/82. Morning/MVI_9188.MP4,days-roll-9xxx,validation,BACKGROUND,BACKGROUND,eed20bea58abf5dd724df09411aa64010de2310477f577cd7c0eca20985bb4f1,29,2320.00,usable
+include,Days_and_Time_3of3/82. Morning/MVI_9190.MP4,days-roll-9xxx,validation,BACKGROUND,BACKGROUND,d9220e57a314b2298d8751809f511e0b43ebbeca96014e664cfdb89f5d5ab893,34,2760.00,usable
+include,Days_and_Time_3of3/85. Night/MVI_4663.MOV,days-roll-4xxx,train,NIGHT,NIGHT,1b1665a2dca13a451710976f4a9ed5514f9e6cbb18fda4430bf55b65e73cce79,20,2080.00,usable
+include,Days_and_Time_3of3/85. Night/MVI_4664.MOV,days-roll-4xxx,train,NIGHT,NIGHT,8270438a456e866a7bf966158f49595e8826321b3907df198134481040794693,27,2160.00,usable
+include,Days_and_Time_3of3/85. Night/MVI_4666.MOV,days-roll-4xxx,train,NIGHT,NIGHT,993dbb4d15875e05772a6e1b336e146e08224f2ceae4a380be5797542ae2bd4b,15,2000.00,usable
+include,Days_and_Time_3of3/85. Night/MVI_5073.MOV,days-roll-5xxx,train,NIGHT,NIGHT,65679febdaf7795d34a2a173849b72055b2273d41e9e643cdaa958be1e1ea932,4,1680.00,insufficient
+include,Days_and_Time_3of3/85. Night/MVI_5520.MOV,days-roll-5xxx,train,NIGHT,NIGHT,a6f455e7a7e12faa2c97f6153951fee1a51dd0786b800e2e394b4f28c193043c,19,1480.00,usable
+include,Days_and_Time_3of3/85. Night/MVI_5521.MOV,days-roll-5xxx,train,NIGHT,NIGHT,4e36b3f51bcb1a82d85c01c7f85780d2deca9f6b70f11e0f6b022cd0b1270092,17,1320.00,usable
+include,Days_and_Time_3of3/85. Night/MVI_5522.MOV,days-roll-5xxx,train,NIGHT,NIGHT,7bb62965ab27ea1caef9bae9a4c65612407c3947a7d84680bba24726a831319b,18,1400.00,usable
+include,Days_and_Time_3of3/85. Night/MVI_9197.MP4,days-roll-9xxx,validation,NIGHT,NIGHT,a5af56e815f7c6952b2d05a492876594b0854c61cb56350fc1b6e33a28461525,30,2400.00,usable
+include,Days_and_Time_3of3/85. Night/MVI_9198.MP4,days-roll-9xxx,validation,NIGHT,NIGHT,4de1b46b191bacbb515f541cc2e704d7d69f636842e556c213ace6f2319ca1dd,31,2480.00,usable
+include,Days_and_Time_3of3/85. Night/MVI_9200.MP4,days-roll-9xxx,validation,NIGHT,NIGHT,4553034cafa802cdf8c0dcc9df1989709a291bd1111bd636989dab57d4641ef2,31,2480.00,usable

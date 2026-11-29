@@ -1,128 +1,114 @@
-import { useEffect, useRef } from "react";
-import * as THREE from "three";
-import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader";
+import { useEffect, useRef, useState } from 'react'
+import * as THREE from 'three'
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 
-export default function AvatarPlayer({ sign }) {
-  const mountRef = useRef(null);
-  const mixerRef = useRef(null);
-  const rendererRef = useRef(null);
-  const sceneRef = useRef(null);
-  const clockRef = useRef(new THREE.Clock());
+function disposeModel(model) {
+  const resources = new Set()
+  model.traverse(object => {
+    if (object.geometry) resources.add(object.geometry)
+    for (const material of [object.material].flat().filter(Boolean)) {
+      resources.add(material)
+      for (const value of Object.values(material)) if (value?.isTexture) resources.add(value)
+    }
+    if (object.skeleton) resources.add(object.skeleton)
+  })
+  for (const resource of resources) resource.dispose()
+}
+
+export default function AvatarPlayer({ clip, onEnd, speed, paused }) {
+  const container = useRef(null)
+  const playback = useRef({ paused, speed })
+  const end = useRef(onEnd)
+  const [error, setError] = useState('')
+  useEffect(() => { playback.current = { paused, speed }; end.current = onEnd }, [paused, speed, onEnd])
 
   useEffect(() => {
-    if (!mountRef.current || !sign) return;
+    const host = container.current
+    let renderer
+    try {
+      renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'low-power' })
+    } catch {
+      const callback = setTimeout(() => setError('3D playback requires WebGL 2.'), 0)
+      return () => clearTimeout(callback)
+    }
+    const scene = new THREE.Scene()
+    scene.background = new THREE.Color('#121b2a')
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x838fb4, 2))
+    const light = new THREE.DirectionalLight(0xffffff, 2)
+    light.position.set(2, 4, 4)
+    scene.add(light)
+    const camera = new THREE.PerspectiveCamera(34, 1, .01, 100)
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
+    host.append(renderer.domElement)
+    renderer.domElement.setAttribute('aria-hidden', 'true')
 
-    /* ---------- CLEAN OLD RENDER ---------- */
-    mountRef.current.innerHTML = "";
-
-    /* ---------- SCENE ---------- */
-    const scene = new THREE.Scene();
-    scene.background = new THREE.Color("#0b1220");
-    sceneRef.current = scene;
-
-    /* ---------- CAMERA ---------- */
-    const camera = new THREE.PerspectiveCamera(
-      35,
-      mountRef.current.clientWidth / mountRef.current.clientHeight,
-      0.1,
-      100
-    );
-    camera.position.set(0, 1.55, 4.2);
-    camera.lookAt(0, 1.25, 0);
-
-    /* ---------- RENDERER ---------- */
-    const renderer = new THREE.WebGLRenderer({
-      antialias: true,
-      alpha: true,
-    });
-    renderer.setSize(
-      mountRef.current.clientWidth,
-      mountRef.current.clientHeight
-    );
-    renderer.setPixelRatio(window.devicePixelRatio);
-    rendererRef.current = renderer;
-    mountRef.current.appendChild(renderer.domElement);
-
-    /* ---------- LIGHTING ---------- */
-    scene.add(new THREE.AmbientLight(0xffffff, 0.7));
-
-    const dirLight = new THREE.DirectionalLight(0xffffff, 0.9);
-    dirLight.position.set(3, 6, 4);
-    scene.add(dirLight);
-
-    /* ---------- LOAD MODEL ---------- */
-    const loader = new GLTFLoader();
-
-    loader.load(
-      `/avatars/${sign}.glb`,
-      (gltf) => {
-        const model = gltf.scene;
-
-        /* CENTER MODEL */
-        const box = new THREE.Box3().setFromObject(model);
-        const size = box.getSize(new THREE.Vector3());
-        const center = box.getCenter(new THREE.Vector3());
-
-        model.position.sub(center);
-        model.position.y += size.y / 2.15; // full body visible
-        model.scale.set(1.15, 1.15, 1.15);
-
-        scene.add(model);
-
-        /* ---------- ANIMATION ---------- */
-        mixerRef.current = new THREE.AnimationMixer(model);
-
-        if (gltf.animations.length > 0) {
-          const action = mixerRef.current.clipAction(gltf.animations[0]);
-
-          const speedMap = {
-            HELLO: 0.7,
-            YES: 0.90,
-            NO: 0.90,       // fixed (was too fast)
-            THANKYOU: 0.65,
-            SORRY: 0.6,
-          };
-
-          action.reset();
-          action.setLoop(THREE.LoopRepeat);
-          action.clampWhenFinished = false;
-          action.timeScale = speedMap[sign] ?? 0.7;
-          action.play();
-        }
-      },
-      undefined,
-      (err) => {
-        console.error("Avatar load error:", err);
+    let model, mixer, disposed, action
+    let height = 1.8
+    let previousTime
+    const frame = () => {
+      const width = Math.max(host.clientWidth, 1)
+      const availableHeight = Math.max(host.clientHeight, 1)
+      camera.aspect = width / availableHeight
+      camera.position.set(0, height * .63, height * Math.max(1.5, 1.15 / camera.aspect))
+      camera.lookAt(0, height * .58, 0)
+      camera.updateProjectionMatrix()
+      renderer.setSize(width, availableHeight)
+    }
+    const observer = new ResizeObserver(frame)
+    observer.observe(host)
+    const missing = () => {
+      if (!disposed) setError('The avatar clip could not be played.')
+    }
+    new GLTFLoader().load(`${import.meta.env.BASE_URL}avatar-previews/${clip}.glb`, ({ scene: asset, animations }) => {
+      if (disposed) {
+        disposeModel(asset)
+        return
       }
-    );
-
-    /* ---------- RENDER LOOP ---------- */
-    const animate = () => {
-      requestAnimationFrame(animate);
-      if (mixerRef.current) {
-        mixerRef.current.update(clockRef.current.getDelta());
+      const clip = animations[0]
+      model = asset
+      const bounds = new THREE.Box3().setFromObject(model)
+      const center = bounds.getCenter(new THREE.Vector3())
+      const size = bounds.getSize(new THREE.Vector3())
+      height = size.y || 1.8
+      model.position.sub(new THREE.Vector3(center.x, bounds.min.y, center.z))
+      scene.add(model)
+      frame()
+      if (!clip) {
+        missing()
+        return
       }
-      renderer.render(scene, camera);
-    };
-    animate();
+      mixer = new THREE.AnimationMixer(model)
+      mixer.addEventListener('finished', () => end.current())
+      action = mixer.clipAction(clip)
+      action.setLoop(THREE.LoopOnce, 1)
+      action.clampWhenFinished = true
+      action.play()
+    }, undefined, missing)
 
-    /* ---------- CLEANUP ---------- */
+    renderer.setAnimationLoop(time => {
+      if (action && !playback.current.paused && previousTime !== undefined) {
+        mixer.update(Math.min((time - previousTime) / 1000, .05) * playback.current.speed)
+      }
+      previousTime = time
+      renderer.render(scene, camera)
+    })
+    const handleLoss = event => { event.preventDefault(); missing() }
+    renderer.domElement.addEventListener('webglcontextlost', handleLoss)
     return () => {
-      renderer.dispose();
-      mixerRef.current = null;
-      sceneRef.current = null;
-    };
-  }, [sign]);
+      disposed = true
+      observer.disconnect()
+      renderer.setAnimationLoop(null)
+      renderer.domElement.removeEventListener('webglcontextlost', handleLoss)
+      renderer.dispose()
+      renderer.forceContextLoss()
+      renderer.domElement.remove()
+      if (model) {
+        mixer?.stopAllAction()
+        mixer?.uncacheRoot(model)
+        disposeModel(model)
+      }
+    }
+  }, [clip])
 
-  return (
-    <div
-      ref={mountRef}
-      style={{
-        width: "100%",
-        height: "100%",
-        borderRadius: "16px",
-        overflow: "hidden",
-      }}
-    />
-  );
+  return <><div className="avatar" ref={container} />{error && <p role="alert">{error}</p>}</>
 }

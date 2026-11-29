@@ -22,3 +22,19 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Generated same-origin runtime assets
+/public/mediapipe/
+__pycache__/
+.venv/
+/public/avatar-previews/
+/dist-avatar/
+/ml/assets/hand_landmarker.task
+/dist-full/
+/server/models/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.sample

@@ -1,0 +1,22 @@
+# Original ISL collection protocol
+
+Recruit **30 fluent adult Deaf ISL signers** through paid community partners across at least three sites, including a Telugu-speaking region. Record each participant in three sessions on separate days, with distinct camera and environment combinations. Seek a mix of ages, dominant hands, signing backgrounds and sites. Do not use language spoken in the participant's region as a substitute for observed ISL variants.
+
+## Sessions and annotation
+
+- Each 45-minute visit captures six repetitions of each of the four pilot meanings and three repetitions of 12 close or nonsign control categories. This yields 2,160 prompted target clips and 3,240 negatives over 90 visits. Also record one minute of consented natural interaction or nonsign movement per visit for false-trigger frequency.
+- Use four candidate meanings first: Hello, Night, Thank you and Today. The community team creates elicitation cards that allow the participant's natural equivalent, with no required motion. Tag a duplicate take of any exemplar separately when it is used in a teaching or cueing role. Distinguish natural regional variants, two-hand and one-hand Night forms, alternate meanings and annotation ambiguity.
+- Control cases include Good morning, Good night, Tonight, Yesterday, Tomorrow and Evening, along with ordinary wave, fidget, adjust glasses, hold an object, idle start/stop and somebody entering the frame. Ask two fluent Deaf reviewers to confirm candidate lexical variants and annotate handedness, motion boundaries, visibility, near-neighbor and background status. A third reviewer adjudicates disagreement. Keep unresolved clips flagged and preserve both reviewers' raw annotations.
+- Vary phone and laptop cameras, seated and standing framing, close and far distance, background, overhead/backlighting, clothing and 0°/30°/45° viewpoints. Record device and recording site/session IDs, consent scope, elicitation prompt, frame times, dropped frames and tracking failures. Audit clip integrity and duplicates using content hashes and frame perceptual hashes. Remove identifying location metadata from released clips.
+
+## Consent and independent evaluation
+
+Have a paid Deaf advisory group approve the consent video and written versions in ISL-friendly format, English, Hindi and Telugu before recruitment. Separate internal analysis, release of video, release of derived landmarks, and public playback in the consent options. Explain facial visibility, how footage and labels will be used, the intended audience, compensation, withdrawal cutoff and any limits once a derivative or public release is distributed. Store identifiers separately using encryption and a restricted access list. Agree on retention and deletion before collection. Raw collection should remain private unless participants expressly consent to the specific release.
+
+Before fitting, assign all sessions from each person together. An initial 16/6/8 participant train/calibration/final allocation gives 1,152/432/576 positive clips and 1,728/648/864 negatives. Keep demographics, distinct sessions and camera conditions represented without moving anybody after results. Hold one recording configuration entirely outside development and treat a differently recruited site as a separate external check. Gate the system on known recognition, unsupported false acceptance, per-variant recall, interval estimates clustered by person, and false triggers per minute. Recovery mode and control results remain part of the test. Lock thresholds, temporal segmentation and release criteria before revealing the final panel, and preserve final-only keys.
+
+## Resources and decision
+
+90 visits require 67.5 participant hours, plus recruitment, setup, review and data management. At a planning allowance of ₹1,000 per visit the participant honoraria are ₹90,000. Budget approximately ₹90,000–₹160,000 for facilitation and double annotation and ₹35,000–₹75,000 for travel, accessible materials, rooms and secure storage. Allow roughly ₹2.15–₹3.25 lakh total before institutional overhead. Confirm local rates with partners and compensate review, interpretation and preparation separately.
+
+The public sources and checkpoints tested do not establish a reliable release. Keep recorded playback as the broad working product. Revisit recognition promotion once independent multi-site tests support the recall, false-acceptance and live latency targets. This protocol estimates pilot resources and does not imply a guaranteed statistical result.

@@ -1,0 +1,10 @@
+.git
+node_modules
+dist
+public/mediapipe
+.venv
+__pycache__
+public/avatar-previews
+dist-avatar
+dist-full
+server/models

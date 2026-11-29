@@ -1,0 +1,744 @@
+{
+  "HOSPITAL": {
+    "labels": [
+      "Hospital",
+      "अस्पताल",
+      "ఆసుపత్రి"
+    ],
+    "category": "Places",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Places_3of4.zip",
+    "member": "Places/30. Hospital/MVI_3315.MOV",
+    "sha256": "77a79024c72f962abdb9c2ca4a9846d510af7b19d8ff7c064696ecb3c4881c1f",
+    "encoded_sha256": "622823b83b098d2bbcce31e219e923ccf37da363a6be0e9d36b79ba5b5e07450"
+  },
+  "SCHOOL": {
+    "labels": [
+      "School",
+      "स्कूल|विद्यालय",
+      "పాఠశాల|బడి"
+    ],
+    "category": "Places",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Places_2of4.zip",
+    "member": "Places/24. School/MVI_3290.MOV",
+    "sha256": "808eb8f7be870991841873750fa0a937b3c9220cbba110eb3d17bc364c66f139",
+    "encoded_sha256": "10fe29e50b0f38d55fd9b0bccb2bfd4d4f86f1b1f9dd74298ec379f50d731e85"
+  },
+  "OFFICE": {
+    "labels": [
+      "Office",
+      "दफ़्तर|कार्यालय",
+      "కార్యాలయం"
+    ],
+    "category": "Places",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Places_2of4.zip",
+    "member": "Places/25. Office/MVI_3294.MOV",
+    "sha256": "94ac92e3880be81ef07156e07982d0ecd9b1b4763520c362f04c60d2c915aa60",
+    "encoded_sha256": "310302320adf2451dd89d0249a4a1ebcfb7df1970d49a438ad04b627daeb6f2b"
+  },
+  "LIBRARY": {
+    "labels": [
+      "Library",
+      "पुस्तकालय",
+      "గ్రంథాలయం"
+    ],
+    "category": "Places",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Places_3of4.zip",
+    "member": "Places/29. Library/MVI_3311.MOV",
+    "sha256": "559ee499a8952bde13e40445d0be56cc974ec23e816f203234c5df94d7706b00",
+    "encoded_sha256": "9a18936d3e7ab196ae3f82167a084ae6dbb65514c6ab8abbcf903c78443ff273"
+  },
+  "PARK": {
+    "labels": [
+      "Park",
+      "उद्यान|पार्क",
+      "ఉద్యానవనం|పార్కు"
+    ],
+    "category": "Places",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Places_2of4.zip",
+    "member": "Places/27. Park/MVI_3302.MOV",
+    "sha256": "46c994169bd9cb86e723c4e4aa5789f38dc98246ead6f551957b0d61a60b042d",
+    "encoded_sha256": "03d268cdf1e03f4fc35b371e7e67ff21a3acd876095edd53787e8d8802b95a40"
+  },
+  "MARKET": {
+    "labels": [
+      "Market",
+      "बाज़ार|बाजार",
+      "మార్కెట్"
+    ],
+    "category": "Places",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Places_3of4.zip",
+    "member": "Places/32. Market/MVI_3323.MOV",
+    "sha256": "1406d3ac250daa5e8592ba9f08d7849672e0a60357b8554d6776e424760a9f01",
+    "encoded_sha256": "c1f8c0feaed466f351ba0890d7c009fdac3c764016c60c39cf8f94c11a708ab4"
+  },
+  "HOUSE": {
+    "labels": [
+      "House|Home",
+      "घर",
+      "ఇల్లు"
+    ],
+    "category": "Places",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Places_1of4.zip",
+    "member": "Places/19. House/MVI_3267.MOV",
+    "sha256": "372faca4604bc86b3ebebfd135f9dd1d7d2bea73803cb926016bb20ea7e5f495",
+    "encoded_sha256": "eb166af6d6617a7aafb5e06ef7c70b4e4088242aafab3fc60011658128a89b67"
+  },
+  "BANK": {
+    "labels": [
+      "Bank",
+      "बैंक",
+      "బ్యాంకు"
+    ],
+    "category": "Places",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Places_4of4.zip",
+    "member": "Places/35. Bank/MVI_3335.MOV",
+    "sha256": "f4920e5dee5fc778eb2b552d225b36d4f41714de88ae8ee0de396fc0ce0e58e3",
+    "encoded_sha256": "a9d991c2aed0a061381b8e076008744a82245dbd4cecb323efbb7d0a42f6e97b"
+  },
+  "RESTAURANT": {
+    "labels": [
+      "Restaurant",
+      "रेस्तराँ",
+      "రెస్టారెంట్"
+    ],
+    "category": "Places",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Places_1of4.zip",
+    "member": "Places/22. Restaurant/MVI_3280.MOV",
+    "sha256": "bd4d96170df829bc664463903646f92b892b92a7af031b26d212aba89f44d73f",
+    "encoded_sha256": "9bcf15a7b78f46925ab8481fc8b67a80ded3344e1b03a8767ad02de34eb36d8c"
+  },
+  "INDIA": {
+    "labels": [
+      "India",
+      "भारत",
+      "భారతదేశం"
+    ],
+    "category": "Places",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Places_4of4.zip",
+    "member": "Places/33. India/MVI_3327.MOV",
+    "sha256": "8d2776a22b70ef37293987601a4527c6e2b5fb50d9c8d0b3cb0edb887dd7509c",
+    "encoded_sha256": "8b1c551f9ce0dda540e62e52bab082b5005f39b95ed5cdfe13110cdd1c7e2298"
+  },
+  "DOCTOR": {
+    "labels": [
+      "Doctor",
+      "डॉक्टर|चिकित्सक",
+      "డాక్టర్|వైద్యుడు"
+    ],
+    "category": "People",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Jobs_1of2.zip",
+    "member": "Jobs/87. Doctor/MVI_4470.MOV",
+    "sha256": "f2d065806f2fc23959294a32d9247ff1d18529027916a5551428cca97b141f60",
+    "encoded_sha256": "c29e02523ca1209e2913894ac24159cf46ac10c1cf5840d4249c66e08843fdd0"
+  },
+  "PATIENT": {
+    "labels": [
+      "Patient",
+      "मरीज़|रोगी",
+      "రోగి"
+    ],
+    "category": "People",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Jobs_1of2.zip",
+    "member": "Jobs/88. Patient/MVI_4474.MOV",
+    "sha256": "d069ce67c92105cd7826b81bc1c57d7be03fc36a672ffe66f2f4ccac73316fe8",
+    "encoded_sha256": "cf01ddd8845d26655fb6a501a379f7b9a2ab48eea7a1d3bbdb7d103fddf17619"
+  },
+  "POLICE": {
+    "labels": [
+      "Police",
+      "पुलिस",
+      "పోలీసు"
+    ],
+    "category": "People",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Jobs_2of2.zip",
+    "member": "Jobs/92. Police/MVI_4491.MOV",
+    "sha256": "0749c61dd43c7935882034c0c64cb87fc676427f725409a8bfaee69cfccb4422",
+    "encoded_sha256": "2f90d2a08bb067d1af23780c0fa072758abd282986a1569276faf97625693ecf"
+  },
+  "SISTER": {
+    "labels": [
+      "Sister",
+      "बहन",
+      "అక్క|చెల్లి|సోదరి"
+    ],
+    "category": "People",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "People_2of5.zip",
+    "member": "People/67. Sister/MVI_3782.MOV",
+    "sha256": "9ac9c2e2dfcb40cefde3a33cf40f33e71a8c341166ebfb3ec35ab49d944813d0",
+    "encoded_sha256": "d4d85d1ba338921e4b2d3f66450427baa78628133fd5f4df8b14b0c63cb50318"
+  },
+  "FAMILY": {
+    "labels": [
+      "Family",
+      "परिवार",
+      "కుటుంబం"
+    ],
+    "category": "People",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "People_3of5.zip",
+    "member": "People/68. Family/MVI_3787.MOV",
+    "sha256": "7e103f4cd73693b9537b40235d560a2e8b72751a187cec7b34d36a9d2b0d34f3",
+    "encoded_sha256": "c70722ee65e1967820d38dda9939ef5f3f53e625d3722dbbbda4b6bd97c1ddc9"
+  },
+  "BABY": {
+    "labels": [
+      "Baby",
+      "शिशु|नन्हा बच्चा",
+      "శిశువు"
+    ],
+    "category": "People",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "People_2of5.zip",
+    "member": "People/63. Baby/MVI_3769.MOV",
+    "sha256": "706856429a100a6b880defc339abf54577f580a3c6fbef8ba316126cbaec4ad7",
+    "encoded_sha256": "845834633c0c82ce9148312c7f87e610b6a4ebf1a06bb0d4d4074cf1cb01ef0c"
+  },
+  "CHILD": {
+    "labels": [
+      "Child",
+      "बच्चा",
+      "చిన్నారి"
+    ],
+    "category": "People",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "People_5of5.zip",
+    "member": "People/79. Child/MVI_3820.MOV",
+    "sha256": "c12d1b38474ef705361283fd02fba123a08b350c91a51178cf17cb52c42cf3f8",
+    "encoded_sha256": "b154f2b7d75dce5264b1bacbb90550e33113f10254963abdf735b07861c75a3e"
+  },
+  "TABLE": {
+    "labels": [
+      "Table",
+      "मेज़|मेज",
+      "బల్ల"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Home_1of4.zip",
+    "member": "Home/24. Table/MVI_4344.MOV",
+    "sha256": "fe4032f0e91a2f82b3a404b1787b568eb1c2ef4766a7d35f1b03411497f7f26a",
+    "encoded_sha256": "fd51a9e1a9d813553d54dacc54169da7dd019bbfc887f046eb811fbf34a85301"
+  },
+  "CHAIR": {
+    "labels": [
+      "Chair",
+      "कुर्सी",
+      "కుర్చీ"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Home_1of4.zip",
+    "member": "Home/25. Chair/MVI_4348.MOV",
+    "sha256": "760b1e757e12468288fbe73721933c6aa2910de435de7c329c8c9322f2a892ad",
+    "encoded_sha256": "041372f2fa12e8b739f88d91d1e9f8b849bcd4677198a2f9be57e960e906601e"
+  },
+  "DOOR": {
+    "labels": [
+      "Door",
+      "दरवाज़ा|दरवाजा",
+      "తలుపు"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Home_1of4.zip",
+    "member": "Home/29. Door/MVI_4366.MOV",
+    "sha256": "6f11574a95a80b2b75d2efc8c15ffa6f4d198fe9a4e52807efd4f14b7476f7cf",
+    "encoded_sha256": "77aea8e4fd2fa9d36f2782f4840311ea153cbbe96e9236cd00577e85884e5f23"
+  },
+  "WINDOW": {
+    "labels": [
+      "Window",
+      "खिड़की",
+      "కిటికీ"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Home_1of4.zip",
+    "member": "Home/28. Window/MVI_4362.MOV",
+    "sha256": "ad78124066aa6490ff6b230e3a60285a4d63cb82cb5f115df88d9dcc8f228d26",
+    "encoded_sha256": "7957e0aa93c431f60903714b57e86b5a838a769e0d13233f1f96f19e5154b6b8"
+  },
+  "BOOK": {
+    "labels": [
+      "Book",
+      "किताब|पुस्तक",
+      "పుస్తకం"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Home_2of4.zip",
+    "member": "Home/37. Book/MVI_4399.MOV",
+    "sha256": "b0eef8d75757c5ea7bcdbc2afbe8333eb87f66f43f3410987ea07ce734908d76",
+    "encoded_sha256": "58925cd6252876133641b9e00dd315d25d1e0180c0715646cecfd5302e9e9062"
+  },
+  "PENCIL": {
+    "labels": [
+      "Pencil",
+      "पेंसिल",
+      "పెన్సిల్"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Home_2of4.zip",
+    "member": "Home/33. Pencil/MVI_4383.MOV",
+    "sha256": "3b79f04b960020ac8ee9d51a283e0fc4c1b437b6144f510988fc1e39a20bac34",
+    "encoded_sha256": "bd9f7e7122f34db8dc0b5a74e010766d71ff3850885d51908f258fbfff7097ec"
+  },
+  "SOAP": {
+    "labels": [
+      "Soap",
+      "साबुन",
+      "సబ్బు"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Home_2of4.zip",
+    "member": "Home/36. Soap/MVI_4395.MOV",
+    "sha256": "fe57ec9df0cfc673387c1f26ce3acb3147ae2fa81465940feea45d1fcbc333bd",
+    "encoded_sha256": "8f8dec756991272507a2c5936c3c48e69558107acb2d763fd824eeb76d358bd2"
+  },
+  "BAG": {
+    "labels": [
+      "Bag",
+      "बैग|थैला",
+      "సంచి|బ్యాగు"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Home_3of4.zip",
+    "member": "Home/45. Bag/MVI_4432.MOV",
+    "sha256": "0516701114c7bfd5bc7f7b2ff185507365b91babb54148e91764bfdde6a8e1ad",
+    "encoded_sha256": "2c5864e7011bcd0d90ecddd12c9e4ac784b27662cf14872d98626bc57d76fec2"
+  },
+  "KEY": {
+    "labels": [
+      "Key",
+      "चाबी",
+      "తాళంచెవి"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Home_3of4.zip",
+    "member": "Home/39. Key/MVI_4408.MOV",
+    "sha256": "f30ebdaf7d36406bf35324e38ad538743a64e85e0f63257c38eac82a536475b6",
+    "encoded_sha256": "ca45e641dbbac956dc737ca01c9c2b5bf217cd15850eb87ae5ca4b4be3205882"
+  },
+  "CLOCK": {
+    "labels": [
+      "Clock",
+      "घड़ी",
+      "గడియారం"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Electronics_1of2.zip",
+    "member": "Electronics/51. Clock/MVI_4524.MOV",
+    "sha256": "e4eeaba42ac9bb77c73d46f164a3f232ad6af1d85fb3b52fc9b01731e1fedfc7",
+    "encoded_sha256": "f9c6eb0a7b701db61f288005e3b5bed8c57efeda7ba255434dc3401991567be0"
+  },
+  "CAMERA": {
+    "labels": [
+      "Camera",
+      "कैमरा",
+      "కెమెరా"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Electronics_2of2.zip",
+    "member": "Electronics/58. Camera/MVI_4553.MOV",
+    "sha256": "97a08274e118aa87b12c6f110ac21acb94a4b9e56d1e9586ec61ad50737b07f3",
+    "encoded_sha256": "e88e7c20a05625351c3a1d1c3beed332be8de5bd56e8548fc4a116ec97545ae5"
+  },
+  "COMPUTER": {
+    "labels": [
+      "Computer",
+      "कंप्यूटर",
+      "కంప్యూటర్"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Electronics_1of2.zip",
+    "member": "Electronics/55. Computer/MVI_4541.MOV",
+    "sha256": "f81aa568408a4d24c5e7c09ff7853342137bcdf86f0f7db06ff0b0de77fb08f4",
+    "encoded_sha256": "93487c25879a3bfec56197095e5e34cd81adf61fbfec696b10854b744107cddc"
+  },
+  "PHONE": {
+    "labels": [
+      "Cell phone|Mobile phone",
+      "मोबाइल फ़ोन|मोबाइल फोन",
+      "మొబైల్ ఫోన్"
+    ],
+    "category": "Objects",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Electronics_1of2.zip",
+    "member": "Electronics/54. Cell phone/MVI_4537.MOV",
+    "sha256": "052571c2dc1ef3d1bf91d815f9e343afbe37cdd6492292525e4d6af5b750181c",
+    "encoded_sha256": "44e24253e16b61f2d7df396c4390ef3b1c1f121f013c198220d4f6d3f440ac50"
+  },
+  "MEDICINE": {
+    "labels": [
+      "Medicine",
+      "दवा",
+      "మందు"
+    ],
+    "category": "Everyday",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Society_1of3.zip",
+    "member": "Society/3. Medicine/MVI_4259.MOV",
+    "sha256": "dd8f1d8df8db4219a5f2631de4e2dfe754a2b697d5de572421b06cb621a4db77",
+    "encoded_sha256": "94f15ced490839e12420ff83e512d88a048a74d6e2e8bf6929de529876451902"
+  },
+  "MONEY": {
+    "labels": [
+      "Money",
+      "पैसे|धन",
+      "డబ్బు"
+    ],
+    "category": "Everyday",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Society_1of3.zip",
+    "member": "Society/4. Money/MVI_4263.MOV",
+    "sha256": "7b217a70066c16be2a48f40fab4845a37beb8c389bda6f9dd35f79cda32f0e40",
+    "encoded_sha256": "57350be81abf566d7098f56bce4cb9b2ae92ec565be39da3aaca523fef3cebae"
+  },
+  "EXERCISE": {
+    "labels": [
+      "Exercise",
+      "व्यायाम",
+      "వ్యాయామం"
+    ],
+    "category": "Everyday",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Society_3of3.zip",
+    "member": "Society/18. Exercise/MVI_4320.MOV",
+    "sha256": "72e936691dc2e083c6976490c997c87b875d4e9cfa8c524b7c95adf0ccf3228c",
+    "encoded_sha256": "08e2e9918784750573cafc9d18c4d1c01aca26beaae0be9c19724f802bbebd02"
+  },
+  "CAR": {
+    "labels": [
+      "Car",
+      "कार",
+      "కారు"
+    ],
+    "category": "Travel",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Means_of_Transportation_1of2.zip",
+    "member": "Means_of_Transportation/11. Car/MVI_3116.MOV",
+    "sha256": "4bc5a53418557d9e21bb9c7ac8aba0eeb3424d74f4713b480270c54024058414",
+    "encoded_sha256": "3803dda094c8acde09a975a1f590a459ba254ba582f1869d6c5d0720c04ce00a"
+  },
+  "TRAIN": {
+    "labels": [
+      "Train",
+      "रेलगाड़ी|ट्रेन",
+      "రైలు"
+    ],
+    "category": "Travel",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Means_of_Transportation_1of2.zip",
+    "member": "Means_of_Transportation/9. Train/MVI_3110.MOV",
+    "sha256": "68056a590ab6df8cca12e2074c5a277bb8564c89aa282ce57b091a6d2e266486",
+    "encoded_sha256": "e870005370bee0094c5054cbaada2666eb3d0bdce0845999efa1675b68f7637e"
+  },
+  "BUS": {
+    "labels": [
+      "Bus",
+      "बस",
+      "బస్సు"
+    ],
+    "category": "Travel",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Means_of_Transportation_2of2.zip",
+    "member": "Means_of_Transportation/14. Bus/MVI_3126.MOV",
+    "sha256": "d3382a54d2eae88a3e3cb438ba56db968d2c81311958ec8194f7894b9ee5608c",
+    "encoded_sha256": "d2bd09618dd7111c5e44678d378681ea93b05b136a158153ac4b42f0b206f296"
+  },
+  "BICYCLE": {
+    "labels": [
+      "Bicycle",
+      "साइकिल",
+      "సైకిలు"
+    ],
+    "category": "Travel",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Means_of_Transportation_1of2.zip",
+    "member": "Means_of_Transportation/13. Bicycle/MVI_3122.MOV",
+    "sha256": "8e26855616ee67e843e652075df822f829c5df6e9e3e27b76e873d9dd51c2bd0",
+    "encoded_sha256": "841cd9354e6ed12309a7c66a8c1f8a1d2cc8b33197a04c06307136f43f8599f0"
+  },
+  "PLANE": {
+    "labels": [
+      "Plane|Airplane",
+      "हवाई जहाज़|विमान",
+      "విమానం"
+    ],
+    "category": "Travel",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Means_of_Transportation_1of2.zip",
+    "member": "Means_of_Transportation/10. Plane/MVI_3113.MOV",
+    "sha256": "ea7d81d08bf897caf16e589f07f1437f03b8cbe10d9197ec7153532e7b2a4e72",
+    "encoded_sha256": "dfda6dfda2532e806ce3932207e03ec17f4d5fdedd9e93958141abd9f02e3282"
+  },
+  "BLUE": {
+    "labels": [
+      "Blue",
+      "नीला|नीली",
+      "నీలం"
+    ],
+    "category": "Colours",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Colours_1of2.zip",
+    "member": "Colours/49. Blue/MVI_3725.MOV",
+    "sha256": "e76ddb05019e59fe80f1296ff32bffd16d9d35150cc5efbcb4588a4f8a43e36c",
+    "encoded_sha256": "f19ff0312f791a4470a0ed6558a3455e14bd1ede2f0a50136cd1954a840a2bf0"
+  },
+  "GREEN": {
+    "labels": [
+      "Green",
+      "हरा|हरी",
+      "ఆకుపచ్చ"
+    ],
+    "category": "Colours",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Colours_1of2.zip",
+    "member": "Colours/48. Green/MVI_3722.MOV",
+    "sha256": "d1b5827d7b9b95e85c564c209113c572e990196622e6b5a53e06197e18eaeff1",
+    "encoded_sha256": "42561745c111018960a01878da33daf8c8f02a91baeca020db458b8485db86b5"
+  },
+  "RED": {
+    "labels": [
+      "Red",
+      "लाल",
+      "ఎరుపు"
+    ],
+    "category": "Colours",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Colours_1of2.zip",
+    "member": "Colours/47. Red/MVI_3719.MOV",
+    "sha256": "8cdf25f0b10af7783cea28d0126f2876be84449c93be5cca969b8009818547ba",
+    "encoded_sha256": "bd976e901e294b9864e4aef29f7e242e5585f449805aeddb35dbf732dbe1b22d"
+  },
+  "YELLOW": {
+    "labels": [
+      "Yellow",
+      "पीला|पीली",
+      "పసుపు రంగు"
+    ],
+    "category": "Colours",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Colours_1of2.zip",
+    "member": "Colours/50. Yellow/MVI_3728.MOV",
+    "sha256": "cbd7e067db7b2d14a63968958675a00649aad022e08c731f0897c5a3057fdc64",
+    "encoded_sha256": "8cf37c0ddb903f6379c1e5eb68cb3442aa8f98d37955520a5a5da563ddd990db"
+  },
+  "WHITE": {
+    "labels": [
+      "White",
+      "सफ़ेद|सफेद",
+      "తెలుపు"
+    ],
+    "category": "Colours",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Colours_2of2.zip",
+    "member": "Colours/55. White/MVI_3743.MOV",
+    "sha256": "0de42fc2912df305eb44d8e10f6b040e911dde505841039a31be9c7330628260",
+    "encoded_sha256": "b4c2560b9a62f7ebedd2d70813eef5be57418b3af332cc1295a968078e256afc"
+  },
+  "HAPPY": {
+    "labels": [
+      "Happy",
+      "खुश|प्रसन्न",
+      "సంతోషం"
+    ],
+    "category": "Everyday",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Adjectives_1of8.zip",
+    "member": "Adjectives/3. happy/MVI_5183.MOV",
+    "sha256": "5b1a2c7663547235ad27236185a4515723a5247a6ed163dfb57a0f74e2f9bd40",
+    "encoded_sha256": "947c07cb4e53865b6cf59ac8a401b7173913ab0ee6db0502a5e00a061a8d1ad0"
+  },
+  "SAD": {
+    "labels": [
+      "Sad",
+      "उदास",
+      "విచారం"
+    ],
+    "category": "Everyday",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Adjectives_1of8.zip",
+    "member": "Adjectives/4. sad/MVI_9565.MOV",
+    "sha256": "a7a691c9677405ee709b49bfd64c5671fe886844604d431a93046541b14a7995",
+    "encoded_sha256": "2db92930af24888b041e9277f2082a330addbfe7d03cfe802f84ab2dc9f5fc99"
+  },
+  "CLEAN": {
+    "labels": [
+      "Clean",
+      "साफ़|साफ",
+      "శుభ్రం"
+    ],
+    "category": "Everyday",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Adjectives_3of8.zip",
+    "member": "Adjectives/29. clean/MVI_9679.MOV",
+    "sha256": "d91b261e71bb14f847dcea18dcc13657b7e9e5a1321fa912a2a80b8089623ef8",
+    "encoded_sha256": "09549a1d740f7a914620e9caaedc2877e56f2bb929da82097463309a34485080"
+  },
+  "SICK": {
+    "labels": [
+      "Sick",
+      "बीमार",
+      "అనారోగ్యం"
+    ],
+    "category": "Everyday",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Adjectives_8of8.zip",
+    "member": "Adjectives/98. sick/MVI_5170.MOV",
+    "sha256": "ddaca6d0a6c517692cf4c4b614897b9a1683a261edc3f4b4ca54bd0308e74e12",
+    "encoded_sha256": "85804cbbece6df538c09b4a2acd5e998524521d5a3f3cf76f152801aca78547d"
+  },
+  "MONDAY": {
+    "labels": [
+      "Monday",
+      "सोमवार",
+      "సోమవారం"
+    ],
+    "category": "Time",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Days_and_Time_1of3.zip",
+    "member": "Days_and_Time/67. Monday/MVI_4591.MOV",
+    "sha256": "31f0d81c5234ead0d0b6295d98c645adb2ed1c6d6f0a8dde6b0087d97963c530",
+    "encoded_sha256": "5b9894fd28c9e46dce5f7c6490b53497426a4940564945f1380cbae920a7fd45"
+  },
+  "FRIDAY": {
+    "labels": [
+      "Friday",
+      "शुक्रवार",
+      "శుక్రవారం"
+    ],
+    "category": "Time",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Days_and_Time_1of3.zip",
+    "member": "Days_and_Time/71. Friday/MVI_4607.MOV",
+    "sha256": "0aff0a5f0ac37c57cfda3ba347c71f5a510209c7bb4bd302dd4d6362dda063eb",
+    "encoded_sha256": "dfe6a29aaf6408ea75b852ff2c2d8ac24d895ee109de53958bc39e4dfb9bc0eb"
+  },
+  "WEEK": {
+    "labels": [
+      "Week",
+      "सप्ताह|हफ़्ता",
+      "వారం"
+    ],
+    "category": "Time",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Days_and_Time_2of3.zip",
+    "member": "Days_and_Time/76. Week/MVI_4627.MOV",
+    "sha256": "3e3ca1b427729de152336485e03c9b929fca1a88aebba0136123cc5629f4f5d6",
+    "encoded_sha256": "95d90016422e505ea30f820db5b061a13f908d1217258c4f289c4b85427f3a46"
+  },
+  "TIME": {
+    "labels": [
+      "Time",
+      "समय|वक़्त",
+      "సమయం"
+    ],
+    "category": "Time",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Days_and_Time_3of3.zip",
+    "member": "Days_and_Time/86. Time/MVI_4667.MOV",
+    "sha256": "7cbc8762c7f7db79864b1f2b79e2106d4025e62a20e6d292abf253094689a974",
+    "encoded_sha256": "1db156e96215ba2594f79f210a745bb6885782d5c7945a069f5ad765b73a64a9"
+  },
+  "SUMMER": {
+    "labels": [
+      "Summer",
+      "गर्मी का मौसम|ग्रीष्म ऋतु",
+      "వేసవి కాలం|వేసవి"
+    ],
+    "category": "Time",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Seasons_1of1.zip",
+    "member": "Seasons/61. Summer/MVI_4565.MOV",
+    "sha256": "f7c7444ddac427e2ead6acee807f507c464db2fa7b363f630842ef6b3a53c457",
+    "encoded_sha256": "1a96216a3bcfaa8004e7dfea791711460acef64ceaece7cb6ebdd50524c90993"
+  },
+  "WINTER": {
+    "labels": [
+      "Winter",
+      "सर्दी का मौसम|शीत ऋतु",
+      "చలికాలం"
+    ],
+    "category": "Time",
+    "dataset": "INCLUDE",
+    "license": "CC BY 4.0",
+    "archive": "Seasons_1of1.zip",
+    "member": "Seasons/63. Winter/MVI_4573.MOV",
+    "sha256": "243f953191f3817ba1cca481a6147942f14175a13db3b8b641252a5b22d5a63a",
+    "encoded_sha256": "4d2fccf4d98135980ec51949548b0623db6d5136fdfa19d2b27490ed547e6adc"
+  }
+}

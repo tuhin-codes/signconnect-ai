@@ -1,0 +1,7 @@
+{
+  "selection": "mixed-transfer-distance-energy",
+  "model_sha256": "2e970280434a8ccc35a8fb54cf434765ebecea63b9d5ab5350b1b110822b3f5c",
+  "training_selection_sha256": "7d47899b05ab50e0283268b24d336919923f0494036c552d15869b7c9a1cbfc9",
+  "final_manifest_sha256": "d6badce472de7fd8cd919477cc53ab7be68b96df295dac2779d46189df47088d",
+  "final_protocol": "Four known and six unsupported glosses for each of 15 published ISL500 participant groups. No final media or embeddings were used in training, calibration, decision thresholds, hybrid selection, or vocabulary selection."
+}

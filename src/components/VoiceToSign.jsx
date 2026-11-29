@@ -1,151 +1,94 @@
-import { useState, useRef } from "react";
-import AvatarPlayer from "./Avatar/AvatarPlayer";
+import { useEffect, useRef, useState } from 'react'
+import { useApp } from '../context/useApp'
+import SignPlayback from './SignPlayback'
 
 export default function VoiceToSign() {
-  const [listening, setListening] = useState(false);
-  const [spokenText, setSpokenText] = useState("");
-  const [activeSign, setActiveSign] = useState("IDLE");
-  const [playId, setPlayId] = useState(0);
+  const { language } = useApp()
+  const microphone = useRef(null)
+  const [text, setText] = useState('')
+  const [consent, setConsent] = useState(false)
+  const [recording, setRecording] = useState(false)
+  const [status, setStatus] = useState('')
+  const Speech = globalThis.SpeechRecognition ?? globalThis.webkitSpeechRecognition
 
-  const recognitionRef = useRef(null);
+  useEffect(() => () => {
+    const active = microphone.current
+    microphone.current = null
+    active?.abort()
+  }, [])
 
-  // SAME animation list as TextToSign
-  const signs = [
-    "HELLO",
-    "YES",
-    "NO",
-    "OKAY",
-    "OK",              // ✅ ADDED
-    "WHAT",
-    "YOU",
-    "THANKYOU",
-    "THANKS",          // ✅ ADDED
-    "PLEASE",
-    "ANGRY",
-    "WHERE",
-    "SURPRISED",
-    "THINKING",
-    "LOOKAROUND",
-    "IDLE",            // ✅ ADDED
-  ];
-
-  // ✅ ADDED — speech normalization helper
-  const normalizeSpeech = (text) => {
-    if (text.includes("THANK")) return "THANKS";
-    if (text.includes("OK")) return "OKAY";
-    return text;
-  };
-
-  const startListening = () => {
-    if (!("webkitSpeechRecognition" in window)) {
-      alert("Speech Recognition not supported in this browser");
-      return;
-    }
-
-    const recognition = new window.webkitSpeechRecognition();
-    recognition.lang = "en-US";
-    recognition.continuous = false;
-    recognition.interimResults = false;
-
-    recognition.onstart = () => {
-      setListening(true);
-      setSpokenText("");
-    };
-
-    recognition.onresult = (event) => {
-      const text = event.results[0][0].transcript.toUpperCase();
-      const normalizedText = normalizeSpeech(text); // ✅ ADDED
-
-      setSpokenText(text);
-
-      let found = "IDLE";
-      for (let s of signs) {
-        if (normalizedText.includes(s)) { // ✅ uses normalized text
-          found = s;
-          break;
-        }
+  function start() {
+    if (!Speech || microphone.current || !consent) return
+    try {
+      const recognition = new Speech()
+      microphone.current = recognition
+      recognition.lang = language
+      recognition.continuous = false
+      recognition.interimResults = false
+      recognition.onstart = () => {
+        if (microphone.current === recognition) setStatus('Listening…')
       }
+      recognition.onresult = event => {
+        if (microphone.current !== recognition) return
+        setText(event.results[event.resultIndex][0].transcript.slice(0, 300))
+        setStatus('Review the transcript, then play the signs.')
+      }
+      recognition.onerror = event => {
+        if (microphone.current !== recognition) return
+        const messages = {
+          'not-allowed': 'Microphone access was denied.',
+          'audio-capture': 'No microphone is available.',
+          'no-speech': 'No speech was detected.',
+          'language-not-supported': 'This browser does not support speech recognition in the selected language.',
+          network: 'The browser speech service is unreachable.',
+        }
+        setStatus(messages[event.error] ?? 'Speech recognition ended before a transcript was available.')
+      }
+      recognition.onend = () => {
+        if (microphone.current !== recognition) return
+        microphone.current = null
+        setRecording(false)
+        setStatus(previous => previous === 'Listening…' || previous === 'Opening microphone…' ? 'Microphone stopped.' : previous)
+      }
+      recognition.start()
+      setRecording(true)
+      setStatus('Opening microphone…')
+    } catch {
+      microphone.current = null
+      setRecording(false)
+      setStatus('The microphone could not start. You can type below.')
+    }
+  }
 
-      setActiveSign(found);
-      setPlayId((p) => p + 1);
-    };
-
-    recognition.onend = () => {
-      setListening(false);
-    };
-
-    recognition.start();
-    recognitionRef.current = recognition;
-  };
-
-  const stopAnimation = () => {
-    setActiveSign("IDLE");
-    setPlayId((p) => p + 1);
-  };
+  function cancel() {
+    const active = microphone.current
+    microphone.current = null
+    active?.abort()
+    setRecording(false)
+    setStatus('Microphone stopped.')
+  }
 
   return (
-    <div style={{ textAlign: "center" }}>
-      <h2>Voice → Sign</h2>
-
-      <div
-        style={{
-          display: "flex",
-          justifyContent: "center",
-          gap: "14px",
-          marginTop: "12px",
-          flexWrap: "wrap",
-        }}
-      >
-        <button
-          onClick={startListening}
-          disabled={listening}
-          style={{
-            padding: "10px 16px",
-            borderRadius: "8px",
-            border: "none",
-            background: listening ? "#475569" : "#16a34a",
-            color: "#fff",
-            fontWeight: "600",
-            cursor: "pointer",
-          }}
-        >
-          🎤 {listening ? "Listening..." : "Start Voice"}
-        </button>
-
-        <button
-          onClick={stopAnimation}
-          style={{
-            padding: "10px 16px",
-            borderRadius: "8px",
-            border: "none",
-            background: "#dc2626",
-            color: "#fff",
-            fontWeight: "600",
-            cursor: "pointer",
-          }}
-        >
-          ⏹ Stop
-        </button>
-      </div>
-
-      {spokenText && (
-        <p style={{ marginTop: "12px", opacity: 0.8 }}>
-          Heard: <b>{spokenText}</b>
-        </p>
-      )}
-
-      <div
-        style={{
-          width: "360px",
-          height: "460px",
-          margin: "30px auto",
-          borderRadius: "16px",
-          background: "#0b1220",
-          border: "1px solid rgba(255,255,255,0.1)",
-        }}
-      >
-        <AvatarPlayer key={playId} sign={activeSign} />
-      </div>
-    </div>
-  );
+    <>
+      <h2>Voice to sign</h2>
+      <SignPlayback source="Voice / edited text" text={text} setText={setText}>
+        {Speech && globalThis.isSecureContext ? (
+          <>
+            <label className="check">
+              <input type="checkbox" checked={consent} onChange={event => {
+                setConsent(event.target.checked)
+                if (!event.target.checked && microphone.current) cancel()
+              }} />
+              Allow the browser speech service to process microphone audio. Your browser may send audio to its provider.
+            </label>
+            <div className="actions">
+              <button type="button" disabled={!consent || recording} onClick={start}>Start microphone</button>
+              <button type="button" className="secondary" onClick={cancel} disabled={!recording}>Stop microphone</button>
+            </div>
+          </>
+        ) : <p>Speech input is unavailable in this browser or on this connection. Type your message below.</p>}
+        <p role="status">{status}</p>
+      </SignPlayback>
+    </>
+  )
 }

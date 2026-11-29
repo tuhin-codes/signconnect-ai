@@ -1,0 +1,311 @@
+{
+  "dataset": "Amrita SLR v1 (10.17632/dtg9s785v8.1)",
+  "signer_groups": {
+    "train": [
+      "camera-0403",
+      "nachiketh",
+      "space-dash",
+      "uppercase"
+    ],
+    "validation": [
+      "manideep"
+    ],
+    "test": [
+      "krishnaraj",
+      "mov"
+    ]
+  },
+  "counts": {
+    "train/camera-0403/NIGHT": 3,
+    "test/krishnaraj/NIGHT": 3,
+    "train/space-dash/NIGHT": 3,
+    "test/mov/NIGHT": 3,
+    "validation/manideep/NIGHT": 3,
+    "train/camera-0403/SORRY": 3,
+    "test/krishnaraj/SORRY": 3,
+    "train/uppercase/SORRY": 3,
+    "train/space-dash/SORRY": 3,
+    "test/mov/SORRY": 3,
+    "validation/manideep/SORRY": 3,
+    "train/camera-0403/STOP": 3,
+    "test/krishnaraj/STOP": 3,
+    "train/uppercase/STOP": 3,
+    "train/space-dash/STOP": 3,
+    "test/mov/STOP": 3,
+    "validation/manideep/STOP": 3,
+    "train/camera-0403/STUDY": 3,
+    "test/krishnaraj/STUDY": 3,
+    "train/uppercase/STUDY": 2,
+    "train/space-dash/STUDY": 3,
+    "test/mov/STUDY": 3,
+    "validation/manideep/STUDY": 3,
+    "train/camera-0403/THANKS": 3,
+    "test/krishnaraj/THANKS": 3,
+    "train/uppercase/THANKS": 3,
+    "test/mov/THANKS": 3,
+    "train/space-dash/THANKS": 3,
+    "validation/manideep/THANKS": 3,
+    "train/camera-0403/TODAY": 3,
+    "train/uppercase/TODAY": 3,
+    "train/space-dash/TODAY": 3,
+    "test/mov/TODAY": 3,
+    "test/krishnaraj/TODAY": 3,
+    "validation/manideep/TODAY": 3,
+    "train/camera-0403/WELCOME": 3,
+    "train/uppercase/WELCOME": 3,
+    "train/space-dash/WELCOME": 3,
+    "test/mov/WELCOME": 3,
+    "test/krishnaraj/WELCOME": 3,
+    "validation/manideep/WELCOME": 3,
+    "train/camera-0403/HELLO": 3,
+    "train/space-dash/HELLO": 3,
+    "train/nachiketh/HELLO": 3,
+    "test/krishnaraj/HELLO": 3,
+    "validation/manideep/HELLO": 3
+  },
+  "augmented_train_examples": 321,
+  "thresholds": [
+    0.75,
+    0.25
+  ],
+  "validation": {
+    "clips": 24,
+    "feature_coverage": 0.5833333333333334,
+    "accuracy_all_clips": 0.3333333333333333,
+    "macro_f1_all_clips": 0.3875,
+    "coverage": 0.3333333333333333,
+    "accuracy_when_accepted": 1.0,
+    "labels": [
+      "ABSTAIN",
+      "HELLO",
+      "NIGHT",
+      "SORRY",
+      "STOP",
+      "STUDY",
+      "THANKS",
+      "TODAY",
+      "WELCOME"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "test": {
+    "clips": 45,
+    "feature_coverage": 0.8444444444444444,
+    "accuracy_all_clips": 0.5333333333333333,
+    "macro_f1_all_clips": 0.5625,
+    "coverage": 0.5555555555555556,
+    "accuracy_when_accepted": 0.96,
+    "labels": [
+      "ABSTAIN",
+      "HELLO",
+      "NIGHT",
+      "SORRY",
+      "STOP",
+      "STUDY",
+      "THANKS",
+      "TODAY",
+      "WELCOME"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ]
+  }
+}

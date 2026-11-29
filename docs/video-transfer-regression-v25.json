@@ -1,0 +1,798 @@
+{
+  "known_total": 45,
+  "known_correct": 5,
+  "known_accuracy": 0.1111111111111111,
+  "known_abstentions": 39,
+  "known_abstention_rate": 0.8666666666666667,
+  "known_macro_f1": 0.11108193277310924,
+  "unsupported_total": 76,
+  "unsupported_false_accepts": 13,
+  "unsupported_false_acceptance_rate": 0.17105263157894737,
+  "per_class": {
+    "HELLO": {
+      "correct": 0,
+      "total": 3,
+      "recall": 0.0
+    },
+    "NIGHT": {
+      "correct": 0,
+      "total": 6,
+      "recall": 0.0
+    },
+    "SORRY": {
+      "correct": 1,
+      "total": 6,
+      "recall": 0.16666666666666666
+    },
+    "STOP": {
+      "correct": 0,
+      "total": 6,
+      "recall": 0.0
+    },
+    "STUDY": {
+      "correct": 0,
+      "total": 6,
+      "recall": 0.0
+    },
+    "THANKS": {
+      "correct": 0,
+      "total": 6,
+      "recall": 0.0
+    },
+    "TODAY": {
+      "correct": 3,
+      "total": 6,
+      "recall": 0.5
+    },
+    "WELCOME": {
+      "correct": 1,
+      "total": 6,
+      "recall": 0.16666666666666666
+    }
+  },
+  "confusion_labels": [
+    "BACKGROUND",
+    "HELLO",
+    "NIGHT",
+    "SORRY",
+    "STOP",
+    "STUDY",
+    "THANKS",
+    "TODAY",
+    "WELCOME",
+    "ABSTAIN"
+  ],
+  "confusion": [
+    [
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      8,
+      0,
+      63
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      5
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "candidate": "video-transfer-support",
+  "model_sha256": "722d1ee560856797f3ed7e33d75557d6a66236fd5cf49fcd4eee0fc94679d75a",
+  "model_bytes": 190536,
+  "batch_mean_ms": 0.5750964545475368,
+  "predictions": [
+    {
+      "file": "27.Night/KrishnarajNight1.mp4",
+      "expected": "NIGHT",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "27.Night/KrishnarajNight2.mp4",
+      "expected": "NIGHT",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "27.Night/KrishnarajNight3.mp4",
+      "expected": "NIGHT",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "27.Night/Night1.mov",
+      "expected": "NIGHT",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "27.Night/Night2.mov",
+      "expected": "NIGHT",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "27.Night/Night3.mov",
+      "expected": "NIGHT",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "28.Music/Music1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "28.Music/Music2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "28.Music/Music3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "29.nose/KrishnarajNose1.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "TODAY"
+    },
+    {
+      "file": "29.nose/KrishnarajNose2.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "TODAY"
+    },
+    {
+      "file": "29.nose/KrishnarajNose3.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "29.nose/Nose1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "29.nose/Nose2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "29.nose/Nose3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "30.sleep/KrishnarajSleep1.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "30.sleep/KrishnarajSleep2.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "30.sleep/KrishnarajSleep3.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "30.sleep/Sleep1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "30.sleep/Sleep2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "30.sleep/Sleep3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "31.sit/KrishnarajSit1.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "31.sit/KrishnarajSit2.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "31.sit/KrishnarajSit3.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "31.sit/Sit1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "31.sit/Sit2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "31.sit/Sit3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "32.sorry/KrishnarajSorry1.mp4",
+      "expected": "SORRY",
+      "prediction": "SORRY"
+    },
+    {
+      "file": "32.sorry/KrishnarajSorry2.mp4",
+      "expected": "SORRY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "32.sorry/KrishnarajSorry3.mp4",
+      "expected": "SORRY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "32.sorry/Sorry1.mov",
+      "expected": "SORRY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "32.sorry/Sorry2.mov",
+      "expected": "SORRY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "32.sorry/Sorry3.mov",
+      "expected": "SORRY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "33.stand/KrishnarajStand1.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "STOP"
+    },
+    {
+      "file": "33.stand/KrishnarajStand2.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "33.stand/KrishnarajStand3.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "STOP"
+    },
+    {
+      "file": "33.stand/Stand1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "33.stand/Stand2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "33.stand/Stand3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "34.stop/KrishnarajStop1.mp4",
+      "expected": "STOP",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "34.stop/KrishnarajStop2.mp4",
+      "expected": "STOP",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "34.stop/KrishnarajStop3.mp4",
+      "expected": "STOP",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "34.stop/Stop1.mov",
+      "expected": "STOP",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "34.stop/Stop2.mov",
+      "expected": "STOP",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "34.stop/Stop3.mov",
+      "expected": "STOP",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "35.student/KrishnarajStudent1.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "STUDY"
+    },
+    {
+      "file": "35.student/KrishnarajStudent2.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "35.student/KrishnarajStudent3.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "35.student/Student1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "35.student/Student2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "36.study/KrishnarajStudy1.mp4",
+      "expected": "STUDY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "36.study/KrishnarajStudy2.mp4",
+      "expected": "STUDY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "36.study/KrishnarajStudy3.mp4",
+      "expected": "STUDY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "36.study/Study1.mov",
+      "expected": "STUDY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "36.study/Study2.mov",
+      "expected": "STUDY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "36.study/Study3.mov",
+      "expected": "STUDY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "37.teacher/Teacher1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "37.teacher/Teacher2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "37.teacher/Teacher3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "38.thankyou/KrishnarajThankyou1.mp4",
+      "expected": "THANKS",
+      "prediction": "STUDY"
+    },
+    {
+      "file": "38.thankyou/KrishnarajThankyou2.mp4",
+      "expected": "THANKS",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "38.thankyou/KrishnarajThankyou3.mp4",
+      "expected": "THANKS",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "38.thankyou/ThankYou1.mov",
+      "expected": "THANKS",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "38.thankyou/ThankYou2.mov",
+      "expected": "THANKS",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "38.thankyou/ThankYou3.mov",
+      "expected": "THANKS",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "39.today/Today1.mov",
+      "expected": "TODAY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "39.today/Today2.mov",
+      "expected": "TODAY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "39.today/Today3.mov",
+      "expected": "TODAY",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "39.today/krishnarajtoday_1.mp4",
+      "expected": "TODAY",
+      "prediction": "TODAY"
+    },
+    {
+      "file": "39.today/krishnarajtoday_2.mp4",
+      "expected": "TODAY",
+      "prediction": "TODAY"
+    },
+    {
+      "file": "39.today/krishnarajtoday_3.mp4",
+      "expected": "TODAY",
+      "prediction": "TODAY"
+    },
+    {
+      "file": "40.tommorow/Tomorrow1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "40.tommorow/Tomorrow2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "40.tommorow/Tomorrow3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "40.tommorow/krishnarajtommorow_1.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "TODAY"
+    },
+    {
+      "file": "40.tommorow/krishnarajtommorow_2.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "40.tommorow/krishnarajtommorow_3.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "TODAY"
+    },
+    {
+      "file": "41.welcome/Welcome1.mov",
+      "expected": "WELCOME",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "41.welcome/Welcome2.mov",
+      "expected": "WELCOME",
+      "prediction": "WELCOME"
+    },
+    {
+      "file": "41.welcome/Welcome3.mov",
+      "expected": "WELCOME",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "41.welcome/krishnarajwelcome_1.mp4",
+      "expected": "WELCOME",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "41.welcome/krishnarajwelcome_2.mp4",
+      "expected": "WELCOME",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "41.welcome/krishnarajwelcome_3.mp4",
+      "expected": "WELCOME",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "42.work/Work1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "42.work/Work2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "42.work/Work3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "42.work/krishnarajwork_1.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "42.work/krishnarajwork_2.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "42.work/krishnarajwork_3.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "43.yesterday/Yesterday1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "43.yesterday/Yesterday2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "TODAY"
+    },
+    {
+      "file": "43.yesterday/Yesterday3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "43.yesterday/krishnarajyesterday_1.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "43.yesterday/krishnarajyesterday_2.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "43.yesterday/krishnarajyesterday_3.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "44.teeth/KrishnarajTeeth1.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "TODAY"
+    },
+    {
+      "file": "44.teeth/KrishnarajTeeth2.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "TODAY"
+    },
+    {
+      "file": "44.teeth/KrishnarajTeeth3.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "SORRY"
+    },
+    {
+      "file": "44.teeth/Teeth1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "44.teeth/Teeth2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "TODAY"
+    },
+    {
+      "file": "44.teeth/Teeth3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "45.hand/Hand1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "45.hand/Hand2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "45.hand/Hand3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "45.hand/krishnarajhand3.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "45.hand/krishnarajhand_1.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "45.hand/krishnarajhand_2.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "46.write/KrishnarajWrite1.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "46.write/KrishnarajWrite2.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "46.write/Write1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "46.write/Write2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "46.write/Write3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "48.ring/KrishnarajRing1.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "48.ring/KrishnarajRing2.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "STUDY"
+    },
+    {
+      "file": "48.ring/KrishnarajRing3.mp4",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "48.ring/Ring1.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "48.ring/Ring2.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "48.ring/Ring3.mov",
+      "expected": "BACKGROUND",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "9.hello/krishnarajhello.mp4",
+      "expected": "HELLO",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "9.hello/krishnarajhello_1.mp4",
+      "expected": "HELLO",
+      "prediction": "ABSTAIN"
+    },
+    {
+      "file": "9.hello/krishnarajhello_2.mp4",
+      "expected": "HELLO",
+      "prediction": "ABSTAIN"
+    }
+  ]
+}

@@ -1,141 +1,43 @@
-# SignConnect 🤟
-### Breaking communication barriers through AI-powered sign language translation
+# SignConnect V3.0
 
-> 🔗 **🌐 LIVE WEBSITE: [Visit SignConnect](https://YOUR-VERCEL-URL.vercel.app)**
+SignConnect is an Indian Sign Language communication prototype. Its searchable dictionary contains **103 licensed isolated-sign glosses**. Users can play signs from English, Hindi, or Telugu typed or transcribed input, review recognition suggestions, and assemble an editable message before saving or speaking it.
 
-SignConnect is an AI-powered, bidirectional communication platform designed to bridge the communication gap between sign-language users and people who communicate through speech or text.
+[Open the public demo](https://signconnect-v3-demo.purpleanchovy4.chatgpt.site/)
 
-Our goal is to make everyday communication more accessible, inclusive, and independent.
+## Run locally
 
-## ✨ Key Features
-
-- 🤟 **Sign to Text & Voice** — Converts supported sign-language inputs into readable text and spoken output.
-- 🗣️ **Text & Voice to Sign** — Converts text or voice input into corresponding sign animations using a 3D avatar for supported signs.
-- 🔄 **Bidirectional Communication** — Supports communication in both directions through a unified interface.
-- 🌐 **Multilingual Interface** — Designed to support English, Hindi, and Telugu.
-- 📹 **Camera-Based Input** — Uses camera input for sign recognition.
-- ♿ **Accessibility-Focused Design** — Simple interface designed to support inclusive communication.
-
-## 🎯 The Problem
-
-Deaf and hard-of-hearing people can face communication barriers in education, healthcare, public services, workplaces, and everyday social interactions.
-
-SignConnect aims to reduce these barriers by providing a digital platform that helps sign-language users and non-signers communicate more effectively.
-
-## 💡 Our Solution
-
-SignConnect brings two communication workflows together:
-
-**1. Sign Language → Text & Voice**
-- Capture signs through the camera.
-- Recognize supported gestures.
-- Display the corresponding text.
-- Generate spoken output.
-
-**2. Text & Voice → Sign Avatar**
-- Enter text or provide voice input.
-- Process the input.
-- Display corresponding sign animations through a 3D avatar for supported content.
-
-## 🛠️ Technology Stack
-
-| Component | Technologies |
-|---|---|
-| Frontend | React, TypeScript, Vite |
-| Styling | Tailwind CSS |
-| Backend / AI | Python-based services and sign-recognition models |
-| Hand Tracking | MediaPipe, OpenCV |
-| Machine Learning | TensorFlow |
-| Database / Authentication | Supabase |
-| Avatar Rendering | Three.js |
-| Deployment | Vercel |
-
-*The technologies listed reflect the intended project stack; individual components may vary between prototype versions.*
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js and npm
-- Git
-- Python, if running the AI backend locally
-- Supabase credentials, if required by your configuration
-
-### Installation
-
-**1. Clone the repository**
+Use Node.js 22.12 or later and npm.
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd SignConnect
+git clone https://github.com/tuhin-codes/signconnect-ai.git
+cd signconnect-ai
+npm ci
+npm start
 ```
 
-**2. Install dependencies**
+Open <http://127.0.0.1:8080>. The first build prepares the pinned MediaPipe runtime and Hand Landmarker. The browser workflow needs no API credentials.
+
+To enable the optional OpenHands Python inference backend, use Docker and Compose.
 
 ```bash
-npm install
+docker compose up --build
 ```
 
-**3. Configure environment variables**
+The first combined startup downloads and verifies the official OpenHands checkpoint. The checkpoint and generated model files stay out of Git. See the [deployment guide](docs/deployment-v30.md) for direct Python setup, HTTPS requirements, and testing.
 
-Create a `.env` file in the project root and add the variables required by your application.
+## Features and limitations
 
-Example for a Vite frontend using Supabase:
+- Search 103 glosses in English, Hindi, and Telugu. The library includes 104 recordings with an alternate Hello example.
+- Typed and spoken input plays matched isolated signs in input order. Voice input depends on the browser speech service. Spoken output uses installed local voices.
+- On-device and optional server recognition start disabled. Review, correct, or skip each suggestion before adding it to the draft. Speech requires a separate action.
+- Recognition can return confident errors, including on replayed camera footage. Continuous ISL translation and validated assistive use remain outside this release.
+- The public demo serves the browser frontend. The Python backend passed local integration. Docker startup and physical-device checks remain open. The optional 3D avatar uses inherited animations and is excluded from the public demo.
 
-```env
-VITE_SUPABASE_URL=your_supabase_project_url
-VITE_SUPABASE_ANON_KEY=your_supabase_publishable_key
-```
+## Documentation
 
-Use the variable names expected by your codebase. Never commit secret keys or private credentials.
-
-**4. Start the development server**
-
-```bash
-npm run dev
-```
-
-**5. Build for production**
-
-```bash
-npm run build
-```
-
-## ⚠️ Current Limitations
-
-- Sign recognition is limited to the vocabulary and gestures supported by the current model.
-- Recognition performance may vary with lighting, camera quality, background, and hand position.
-- Avatar output depends on the available sign animations.
-- Broader signer testing, accuracy evaluation, and language coverage improvements are needed.
-
-SignConnect is a developing prototype and should not be treated as a certified or fully reliable sign-language interpreter.
-
-## 🗺️ Future Roadmap
-
-- Expand the supported sign vocabulary.
-- Improve sentence-level sign recognition.
-- Enhance translation accuracy and response speed.
-- Develop richer 3D sign animations.
-- Conduct real-world testing with sign-language users.
-- Improve accessibility, privacy, and deployment reliability.
-
-## 🤝 Contributing
-
-Contributions, feedback, and ideas are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Open a pull request describing your improvements.
-
-## ❤️ Our Mission
-
-**Communication is a basic human need, not a privilege.**
-
-SignConnect aims to help create a world where communication barriers are reduced and more people can participate independently in everyday life.
-
----
-
-<p align="center">
-  Built with ❤️ to make communication more inclusive.
-</p>
+- [Demonstration guide](docs/demo-v30-final.md)
+- [Final audit](docs/final-audit-v30.md)
+- [Physical-device checklist](docs/physical-device-checklist-v30.md)
+- [Research, accuracy, and dataset provenance](docs/research-v30.md)
+- [Recorded-sign and software attribution](public/ATTRIBUTION.md)
+- [30-signer validation protocol](docs/collection-protocol-v27.md)

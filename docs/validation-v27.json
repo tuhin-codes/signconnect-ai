@@ -1,0 +1,2161 @@
+{
+  "selected": "frozen-variants-distance-energy",
+  "experiments": {
+    "frozen-shared": {
+      "confidence": {
+        "policy": {
+          "temperature": 1.3,
+          "score": 0.65,
+          "margin": 0.4,
+          "distance": null,
+          "energy": null
+        },
+        "domains": {
+          "amrita": {
+            "known_total": 12,
+            "known_correct": 12,
+            "known_abstained": 0,
+            "unsupported_total": 33,
+            "unsupported_false_accepts": 1,
+            "macro_f1": 0.9642857142857143,
+            "per_class": {
+              "HELLO": {
+                "correct": 3,
+                "total": 3
+              },
+              "NIGHT": {
+                "correct": 3,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 3,
+                "total": 3
+              },
+              "TODAY": {
+                "correct": 3,
+                "total": 3
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                32
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "include": {
+            "known_total": 14,
+            "known_correct": 7,
+            "known_abstained": 7,
+            "unsupported_total": 34,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.39285714285714285,
+            "per_class": {
+              "HELLO": {
+                "correct": 2,
+                "total": 5
+              },
+              "NIGHT": {
+                "correct": 0,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 5,
+                "total": 5
+              },
+              "TODAY": {
+                "correct": 0,
+                "total": 1
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                34
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "distance": {
+        "policy": {
+          "temperature": 1.3,
+          "score": 0.65,
+          "margin": 0.4,
+          "distance": 1.0,
+          "energy": null
+        },
+        "domains": {
+          "amrita": {
+            "known_total": 12,
+            "known_correct": 12,
+            "known_abstained": 0,
+            "unsupported_total": 33,
+            "unsupported_false_accepts": 1,
+            "macro_f1": 0.9642857142857143,
+            "per_class": {
+              "HELLO": {
+                "correct": 3,
+                "total": 3
+              },
+              "NIGHT": {
+                "correct": 3,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 3,
+                "total": 3
+              },
+              "TODAY": {
+                "correct": 3,
+                "total": 3
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                32
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "include": {
+            "known_total": 14,
+            "known_correct": 7,
+            "known_abstained": 7,
+            "unsupported_total": 34,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.39285714285714285,
+            "per_class": {
+              "HELLO": {
+                "correct": 2,
+                "total": 5
+              },
+              "NIGHT": {
+                "correct": 0,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 5,
+                "total": 5
+              },
+              "TODAY": {
+                "correct": 0,
+                "total": 1
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                34
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "distance-energy": {
+        "policy": {
+          "temperature": 1.3,
+          "score": 0.65,
+          "margin": 0.4,
+          "distance": 1.0,
+          "energy": 1.727124864165385
+        },
+        "domains": {
+          "amrita": {
+            "known_total": 12,
+            "known_correct": 12,
+            "known_abstained": 0,
+            "unsupported_total": 33,
+            "unsupported_false_accepts": 1,
+            "macro_f1": 0.9642857142857143,
+            "per_class": {
+              "HELLO": {
+                "correct": 3,
+                "total": 3
+              },
+              "NIGHT": {
+                "correct": 3,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 3,
+                "total": 3
+              },
+              "TODAY": {
+                "correct": 3,
+                "total": 3
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                32
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "include": {
+            "known_total": 14,
+            "known_correct": 7,
+            "known_abstained": 7,
+            "unsupported_total": 34,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.39285714285714285,
+            "per_class": {
+              "HELLO": {
+                "correct": 2,
+                "total": 5
+              },
+              "NIGHT": {
+                "correct": 0,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 5,
+                "total": 5
+              },
+              "TODAY": {
+                "correct": 0,
+                "total": 1
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                34
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "frozen-variants": {
+      "confidence": {
+        "policy": {
+          "temperature": 1.3,
+          "score": 0.65,
+          "margin": 0.4,
+          "distance": null,
+          "energy": null
+        },
+        "domains": {
+          "amrita": {
+            "known_total": 12,
+            "known_correct": 12,
+            "known_abstained": 0,
+            "unsupported_total": 33,
+            "unsupported_false_accepts": 1,
+            "macro_f1": 0.9642857142857143,
+            "per_class": {
+              "HELLO": {
+                "correct": 3,
+                "total": 3
+              },
+              "NIGHT": {
+                "correct": 3,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 3,
+                "total": 3
+              },
+              "TODAY": {
+                "correct": 3,
+                "total": 3
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                32
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "include": {
+            "known_total": 14,
+            "known_correct": 7,
+            "known_abstained": 7,
+            "unsupported_total": 34,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.39285714285714285,
+            "per_class": {
+              "HELLO": {
+                "correct": 2,
+                "total": 5
+              },
+              "NIGHT": {
+                "correct": 0,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 5,
+                "total": 5
+              },
+              "TODAY": {
+                "correct": 0,
+                "total": 1
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                34
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "distance": {
+        "policy": {
+          "temperature": 1.3,
+          "score": 0.65,
+          "margin": 0.4,
+          "distance": 1.0,
+          "energy": null
+        },
+        "domains": {
+          "amrita": {
+            "known_total": 12,
+            "known_correct": 12,
+            "known_abstained": 0,
+            "unsupported_total": 33,
+            "unsupported_false_accepts": 1,
+            "macro_f1": 0.9642857142857143,
+            "per_class": {
+              "HELLO": {
+                "correct": 3,
+                "total": 3
+              },
+              "NIGHT": {
+                "correct": 3,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 3,
+                "total": 3
+              },
+              "TODAY": {
+                "correct": 3,
+                "total": 3
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                32
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "include": {
+            "known_total": 14,
+            "known_correct": 7,
+            "known_abstained": 7,
+            "unsupported_total": 34,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.39285714285714285,
+            "per_class": {
+              "HELLO": {
+                "correct": 2,
+                "total": 5
+              },
+              "NIGHT": {
+                "correct": 0,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 5,
+                "total": 5
+              },
+              "TODAY": {
+                "correct": 0,
+                "total": 1
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                34
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "distance-energy": {
+        "policy": {
+          "temperature": 1.3,
+          "score": 0.65,
+          "margin": 0.4,
+          "distance": 1.0,
+          "energy": 1.7964607770108536
+        },
+        "domains": {
+          "amrita": {
+            "known_total": 12,
+            "known_correct": 12,
+            "known_abstained": 0,
+            "unsupported_total": 33,
+            "unsupported_false_accepts": 1,
+            "macro_f1": 0.9642857142857143,
+            "per_class": {
+              "HELLO": {
+                "correct": 3,
+                "total": 3
+              },
+              "NIGHT": {
+                "correct": 3,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 3,
+                "total": 3
+              },
+              "TODAY": {
+                "correct": 3,
+                "total": 3
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                32
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "include": {
+            "known_total": 14,
+            "known_correct": 7,
+            "known_abstained": 7,
+            "unsupported_total": 34,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.39285714285714285,
+            "per_class": {
+              "HELLO": {
+                "correct": 2,
+                "total": 5
+              },
+              "NIGHT": {
+                "correct": 0,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 5,
+                "total": 5
+              },
+              "TODAY": {
+                "correct": 0,
+                "total": 1
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                34
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "tuned-variants": {
+      "confidence": {
+        "policy": {
+          "temperature": 1.3,
+          "score": 0.85,
+          "margin": 0.4,
+          "distance": null,
+          "energy": null
+        },
+        "domains": {
+          "amrita": {
+            "known_total": 12,
+            "known_correct": 11,
+            "known_abstained": 1,
+            "unsupported_total": 33,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.95,
+            "per_class": {
+              "HELLO": {
+                "correct": 3,
+                "total": 3
+              },
+              "NIGHT": {
+                "correct": 3,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 3,
+                "total": 3
+              },
+              "TODAY": {
+                "correct": 2,
+                "total": 3
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                33
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "include": {
+            "known_total": 14,
+            "known_correct": 7,
+            "known_abstained": 7,
+            "unsupported_total": 34,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.39285714285714285,
+            "per_class": {
+              "HELLO": {
+                "correct": 2,
+                "total": 5
+              },
+              "NIGHT": {
+                "correct": 0,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 5,
+                "total": 5
+              },
+              "TODAY": {
+                "correct": 0,
+                "total": 1
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                34
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "distance": {
+        "policy": {
+          "temperature": 1.3,
+          "score": 0.85,
+          "margin": 0.4,
+          "distance": 0.75,
+          "energy": null
+        },
+        "domains": {
+          "amrita": {
+            "known_total": 12,
+            "known_correct": 11,
+            "known_abstained": 1,
+            "unsupported_total": 33,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.95,
+            "per_class": {
+              "HELLO": {
+                "correct": 3,
+                "total": 3
+              },
+              "NIGHT": {
+                "correct": 3,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 3,
+                "total": 3
+              },
+              "TODAY": {
+                "correct": 2,
+                "total": 3
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                33
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "include": {
+            "known_total": 14,
+            "known_correct": 7,
+            "known_abstained": 7,
+            "unsupported_total": 34,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.39285714285714285,
+            "per_class": {
+              "HELLO": {
+                "correct": 2,
+                "total": 5
+              },
+              "NIGHT": {
+                "correct": 0,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 5,
+                "total": 5
+              },
+              "TODAY": {
+                "correct": 0,
+                "total": 1
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                34
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "distance-energy": {
+        "policy": {
+          "temperature": 1.3,
+          "score": 0.85,
+          "margin": 0.4,
+          "distance": 0.75,
+          "energy": 1.4580013179570699
+        },
+        "domains": {
+          "amrita": {
+            "known_total": 12,
+            "known_correct": 11,
+            "known_abstained": 1,
+            "unsupported_total": 33,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.95,
+            "per_class": {
+              "HELLO": {
+                "correct": 3,
+                "total": 3
+              },
+              "NIGHT": {
+                "correct": 3,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 3,
+                "total": 3
+              },
+              "TODAY": {
+                "correct": 2,
+                "total": 3
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                33
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "include": {
+            "known_total": 14,
+            "known_correct": 7,
+            "known_abstained": 7,
+            "unsupported_total": 34,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.39285714285714285,
+            "per_class": {
+              "HELLO": {
+                "correct": 2,
+                "total": 5
+              },
+              "NIGHT": {
+                "correct": 0,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 5,
+                "total": 5
+              },
+              "TODAY": {
+                "correct": 0,
+                "total": 1
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                34
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "contrastive-variants": {
+      "confidence": {
+        "policy": {
+          "temperature": 1.3,
+          "score": 0.85,
+          "margin": 0.4,
+          "distance": null,
+          "energy": null
+        },
+        "domains": {
+          "amrita": {
+            "known_total": 12,
+            "known_correct": 11,
+            "known_abstained": 1,
+            "unsupported_total": 33,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.95,
+            "per_class": {
+              "HELLO": {
+                "correct": 3,
+                "total": 3
+              },
+              "NIGHT": {
+                "correct": 3,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 3,
+                "total": 3
+              },
+              "TODAY": {
+                "correct": 2,
+                "total": 3
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                33
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "include": {
+            "known_total": 14,
+            "known_correct": 7,
+            "known_abstained": 7,
+            "unsupported_total": 34,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.39285714285714285,
+            "per_class": {
+              "HELLO": {
+                "correct": 2,
+                "total": 5
+              },
+              "NIGHT": {
+                "correct": 0,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 5,
+                "total": 5
+              },
+              "TODAY": {
+                "correct": 0,
+                "total": 1
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                34
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "distance": {
+        "policy": {
+          "temperature": 1.3,
+          "score": 0.85,
+          "margin": 0.4,
+          "distance": 0.75,
+          "energy": null
+        },
+        "domains": {
+          "amrita": {
+            "known_total": 12,
+            "known_correct": 11,
+            "known_abstained": 1,
+            "unsupported_total": 33,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.95,
+            "per_class": {
+              "HELLO": {
+                "correct": 3,
+                "total": 3
+              },
+              "NIGHT": {
+                "correct": 3,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 3,
+                "total": 3
+              },
+              "TODAY": {
+                "correct": 2,
+                "total": 3
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                33
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "include": {
+            "known_total": 14,
+            "known_correct": 7,
+            "known_abstained": 7,
+            "unsupported_total": 34,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.39285714285714285,
+            "per_class": {
+              "HELLO": {
+                "correct": 2,
+                "total": 5
+              },
+              "NIGHT": {
+                "correct": 0,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 5,
+                "total": 5
+              },
+              "TODAY": {
+                "correct": 0,
+                "total": 1
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                34
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "distance-energy": {
+        "policy": {
+          "temperature": 1.3,
+          "score": 0.85,
+          "margin": 0.4,
+          "distance": 0.75,
+          "energy": 1.8771014880065464
+        },
+        "domains": {
+          "amrita": {
+            "known_total": 12,
+            "known_correct": 11,
+            "known_abstained": 1,
+            "unsupported_total": 33,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.95,
+            "per_class": {
+              "HELLO": {
+                "correct": 3,
+                "total": 3
+              },
+              "NIGHT": {
+                "correct": 3,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 3,
+                "total": 3
+              },
+              "TODAY": {
+                "correct": 2,
+                "total": 3
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                33
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "include": {
+            "known_total": 14,
+            "known_correct": 7,
+            "known_abstained": 7,
+            "unsupported_total": 34,
+            "unsupported_false_accepts": 0,
+            "macro_f1": 0.39285714285714285,
+            "per_class": {
+              "HELLO": {
+                "correct": 2,
+                "total": 5
+              },
+              "NIGHT": {
+                "correct": 0,
+                "total": 3
+              },
+              "THANKS": {
+                "correct": 5,
+                "total": 5
+              },
+              "TODAY": {
+                "correct": 0,
+                "total": 1
+              }
+            },
+            "axes": [
+              "BACKGROUND",
+              "HELLO",
+              "NIGHT",
+              "THANKS",
+              "TODAY",
+              "ABSTAIN"
+            ],
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                34
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

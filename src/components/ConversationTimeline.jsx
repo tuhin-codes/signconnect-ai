@@ -1,24 +1,22 @@
-import { useApp } from "../context/AppContext";
+import { useApp } from '../context/useApp'
 
 export default function ConversationTimeline() {
-  const { timeline } = useApp();
-
+  const { timeline, clearTimeline } = useApp()
   return (
-    <div className="conversation-box">
-      <h3 className="timeline-title">Conversation Timeline</h3>
-
-      {timeline.length === 0 ? (
-        <p className="empty-text">No conversation yet</p>
-      ) : (
-        <ul className="timeline-list">
-          {timeline.map((item) => (
-            <li key={item.id} className="timeline-item">
-              <span className="sign">{item.text}</span>
-              <span className="time">{item.time}</span>
-            </li>
-          ))}
-        </ul>
-      )}
-    </div>
-  );
+    <section className="panel" aria-labelledby="timeline-title">
+      <div className="heading-row">
+        <h2 id="timeline-title">Conversation</h2>
+        <button type="button" className="secondary" onClick={clearTimeline} disabled={!timeline.length}>Clear history</button>
+      </div>
+      {timeline.length === 0 && <p className="muted">Confirmed messages appear here for this session.</p>}
+      <ol className="timeline">
+        {timeline.map(({ id, text, source, time, locale }) => (
+          <li key={id}>
+            <p lang={locale}>{text}</p>
+            <span>{source} · <time dateTime={time.toISOString()}>{time.toLocaleTimeString()}</time></span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
 }

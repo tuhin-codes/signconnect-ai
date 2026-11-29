@@ -1,0 +1,3104 @@
+{
+  "selected": "mixed-transfer-distance-energy",
+  "candidates": [
+    {
+      "name": "amrita-only-confidence",
+      "parameters": {
+        "temperature": 1.0,
+        "score": 0.85,
+        "margin": 0.4,
+        "distance": null,
+        "energy": null
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 9,
+          "known_abstained": 3,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.8,
+          "per_class": {
+            "HELLO": {
+              "correct": 1,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 3,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 2,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9
+      }
+    },
+    {
+      "name": "amrita-only-distance",
+      "parameters": {
+        "temperature": 1.0,
+        "score": 0.85,
+        "margin": 0.4,
+        "distance": 1.85,
+        "energy": null
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 9,
+          "known_abstained": 3,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.8,
+          "per_class": {
+            "HELLO": {
+              "correct": 1,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 3,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 2,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9
+      }
+    },
+    {
+      "name": "amrita-only-distance-energy",
+      "parameters": {
+        "temperature": 1.0,
+        "score": 0.85,
+        "margin": 0.4,
+        "distance": 1.85,
+        "energy": 1.8565768973136962
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 9,
+          "known_abstained": 3,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.8,
+          "per_class": {
+            "HELLO": {
+              "correct": 1,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 3,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 2,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9
+      }
+    },
+    {
+      "name": "include-only-confidence",
+      "parameters": {
+        "temperature": 1.0,
+        "score": 0.75,
+        "margin": 0.4,
+        "distance": null,
+        "energy": null
+      },
+      "calibration": {
+        "include": {
+          "known_total": 14,
+          "known_correct": 6,
+          "known_abstained": 8,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.3214285714285714,
+          "per_class": {
+            "HELLO": {
+              "correct": 1,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              33
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "include-only-distance",
+      "parameters": {
+        "temperature": 1.0,
+        "score": 0.65,
+        "margin": 0.4,
+        "distance": 1.0,
+        "energy": null
+      },
+      "calibration": {
+        "include": {
+          "known_total": 14,
+          "known_correct": 6,
+          "known_abstained": 8,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.375,
+          "per_class": {
+            "HELLO": {
+              "correct": 3,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              34
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "include-only-distance-energy",
+      "parameters": {
+        "temperature": 1.0,
+        "score": 0.65,
+        "margin": 0.4,
+        "distance": 1.0,
+        "energy": 1.761593079908845
+      },
+      "calibration": {
+        "include": {
+          "known_total": 14,
+          "known_correct": 6,
+          "known_abstained": 8,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.375,
+          "per_class": {
+            "HELLO": {
+              "correct": 3,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              34
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "mixed-base-confidence",
+      "parameters": {
+        "temperature": 1.3,
+        "score": 0.75,
+        "margin": 0.4,
+        "distance": null,
+        "energy": null
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 9,
+          "known_abstained": 3,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.8500000000000001,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 2,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 2,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              33
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "include": {
+          "known_total": 14,
+          "known_correct": 7,
+          "known_abstained": 7,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.375,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              33
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9,
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "mixed-base-distance",
+      "parameters": {
+        "temperature": 1.3,
+        "score": 0.75,
+        "margin": 0.4,
+        "distance": 1.85,
+        "energy": null
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 9,
+          "known_abstained": 3,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.8500000000000001,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 2,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 2,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              33
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "include": {
+          "known_total": 14,
+          "known_correct": 7,
+          "known_abstained": 7,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.375,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              33
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9,
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "mixed-base-distance-energy",
+      "parameters": {
+        "temperature": 1.3,
+        "score": 0.75,
+        "margin": 0.4,
+        "distance": 1.85,
+        "energy": 1.5160620123074158
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 9,
+          "known_abstained": 3,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.8500000000000001,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 2,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 2,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              33
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "include": {
+          "known_total": 14,
+          "known_correct": 7,
+          "known_abstained": 7,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.375,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              33
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9,
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "mixed-normalized-confidence",
+      "parameters": {
+        "temperature": 1.3,
+        "score": 0.75,
+        "margin": 0.4,
+        "distance": null,
+        "energy": null
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 6,
+          "known_abstained": 6,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.625,
+          "per_class": {
+            "HELLO": {
+              "correct": 1,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 2,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 2,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 1,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "include": {
+          "known_total": 14,
+          "known_correct": 7,
+          "known_abstained": 7,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.39285714285714285,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              34
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9,
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "mixed-normalized-distance",
+      "parameters": {
+        "temperature": 1.3,
+        "score": 0.75,
+        "margin": 0.4,
+        "distance": 1.55,
+        "energy": null
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 6,
+          "known_abstained": 6,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.625,
+          "per_class": {
+            "HELLO": {
+              "correct": 1,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 2,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 2,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 1,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "include": {
+          "known_total": 14,
+          "known_correct": 7,
+          "known_abstained": 7,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.39285714285714285,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              34
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9,
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "mixed-normalized-distance-energy",
+      "parameters": {
+        "temperature": 1.3,
+        "score": 0.75,
+        "margin": 0.4,
+        "distance": 1.55,
+        "energy": 0.998980045978979
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 6,
+          "known_abstained": 6,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.625,
+          "per_class": {
+            "HELLO": {
+              "correct": 1,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 2,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 2,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 1,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "include": {
+          "known_total": 14,
+          "known_correct": 7,
+          "known_abstained": 7,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.39285714285714285,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              34
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9,
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "mixed-transfer-confidence",
+      "parameters": {
+        "temperature": 1.3,
+        "score": 0.55,
+        "margin": 0.4,
+        "distance": null,
+        "energy": null
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 12,
+          "known_abstained": 0,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.9642857142857143,
+          "per_class": {
+            "HELLO": {
+              "correct": 3,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 3,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 3,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "include": {
+          "known_total": 14,
+          "known_correct": 7,
+          "known_abstained": 7,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.39285714285714285,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              34
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9,
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "mixed-transfer-distance",
+      "parameters": {
+        "temperature": 1.3,
+        "score": 0.55,
+        "margin": 0.4,
+        "distance": 3.0,
+        "energy": null
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 12,
+          "known_abstained": 0,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.9642857142857143,
+          "per_class": {
+            "HELLO": {
+              "correct": 3,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 3,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 3,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "include": {
+          "known_total": 14,
+          "known_correct": 7,
+          "known_abstained": 7,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.39285714285714285,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              34
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9,
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "mixed-transfer-distance-energy",
+      "parameters": {
+        "temperature": 1.3,
+        "score": 0.55,
+        "margin": 0.4,
+        "distance": 3.0,
+        "energy": 1.8873800531750384
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 12,
+          "known_abstained": 0,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.9642857142857143,
+          "per_class": {
+            "HELLO": {
+              "correct": 3,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 3,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 3,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "include": {
+          "known_total": 14,
+          "known_correct": 7,
+          "known_abstained": 7,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.39285714285714285,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              34
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9,
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "mixed-hard-negative-confidence",
+      "parameters": {
+        "temperature": 1.3,
+        "score": 0.55,
+        "margin": 0.28,
+        "distance": null,
+        "energy": null
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 12,
+          "known_abstained": 0,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.9642857142857143,
+          "per_class": {
+            "HELLO": {
+              "correct": 3,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 3,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 3,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "include": {
+          "known_total": 14,
+          "known_correct": 7,
+          "known_abstained": 7,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.39285714285714285,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              34
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9,
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "mixed-hard-negative-distance",
+      "parameters": {
+        "temperature": 1.3,
+        "score": 0.55,
+        "margin": 0.28,
+        "distance": 3.0,
+        "energy": null
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 12,
+          "known_abstained": 0,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.9642857142857143,
+          "per_class": {
+            "HELLO": {
+              "correct": 3,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 3,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 3,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "include": {
+          "known_total": 14,
+          "known_correct": 7,
+          "known_abstained": 7,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.39285714285714285,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              34
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9,
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    },
+    {
+      "name": "mixed-hard-negative-distance-energy",
+      "parameters": {
+        "temperature": 1.3,
+        "score": 0.55,
+        "margin": 0.28,
+        "distance": 3.0,
+        "energy": 1.7294777149157774
+      },
+      "calibration": {
+        "amrita": {
+          "known_total": 12,
+          "known_correct": 12,
+          "known_abstained": 0,
+          "unsupported_total": 33,
+          "unsupported_false_accepts": 1,
+          "macro_f1": 0.9642857142857143,
+          "per_class": {
+            "HELLO": {
+              "correct": 3,
+              "total": 3
+            },
+            "NIGHT": {
+              "correct": 3,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 3,
+              "total": 3
+            },
+            "TODAY": {
+              "correct": 3,
+              "total": 3
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "include": {
+          "known_total": 14,
+          "known_correct": 7,
+          "known_abstained": 7,
+          "unsupported_total": 34,
+          "unsupported_false_accepts": 0,
+          "macro_f1": 0.39285714285714285,
+          "per_class": {
+            "HELLO": {
+              "correct": 2,
+              "total": 5
+            },
+            "NIGHT": {
+              "correct": 0,
+              "total": 3
+            },
+            "THANKS": {
+              "correct": 5,
+              "total": 5
+            },
+            "TODAY": {
+              "correct": 0,
+              "total": 1
+            }
+          },
+          "axes": [
+            "BACKGROUND",
+            "HELLO",
+            "NIGHT",
+            "THANKS",
+            "TODAY",
+            "ABSTAIN"
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              34
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "training_counts": {
+        "amrita:BACKGROUND": 136,
+        "amrita:NIGHT": 5,
+        "amrita:THANKS": 8,
+        "amrita:TODAY": 8,
+        "amrita:HELLO": 9,
+        "include:HELLO": 6,
+        "include:BACKGROUND": 52,
+        "include:THANKS": 6,
+        "include:TODAY": 8,
+        "include:NIGHT": 7
+      }
+    }
+  ],
+  "leave_one_dataset_out": {
+    "amrita-only-distance-energy": {
+      "target": "include",
+      "metric": {
+        "known_total": 14,
+        "known_correct": 3,
+        "known_abstained": 11,
+        "unsupported_total": 34,
+        "unsupported_false_accepts": 4,
+        "macro_f1": 0.17424242424242425,
+        "per_class": {
+          "HELLO": {
+            "correct": 2,
+            "total": 5
+          },
+          "NIGHT": {
+            "correct": 0,
+            "total": 3
+          },
+          "THANKS": {
+            "correct": 1,
+            "total": 5
+          },
+          "TODAY": {
+            "correct": 0,
+            "total": 1
+          }
+        },
+        "axes": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "THANKS",
+          "TODAY",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            30
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "include-only-distance-energy": {
+      "target": "amrita",
+      "metric": {
+        "known_total": 12,
+        "known_correct": 2,
+        "known_abstained": 10,
+        "unsupported_total": 33,
+        "unsupported_false_accepts": 0,
+        "macro_f1": 0.2,
+        "per_class": {
+          "HELLO": {
+            "correct": 2,
+            "total": 3
+          },
+          "NIGHT": {
+            "correct": 0,
+            "total": 3
+          },
+          "THANKS": {
+            "correct": 0,
+            "total": 3
+          },
+          "TODAY": {
+            "correct": 0,
+            "total": 3
+          }
+        },
+        "axes": [
+          "BACKGROUND",
+          "HELLO",
+          "NIGHT",
+          "THANKS",
+          "TODAY",
+          "ABSTAIN"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            33
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "selection_manifest_sha256": "fd680e8e45b59b195be4f61cb228d79ca67bd5a5ea0f34cb441f403e232bc948"
+}
